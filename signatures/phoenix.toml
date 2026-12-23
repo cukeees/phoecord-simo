@@ -1,0 +1,395 @@
+# Desktop Phoenix signatures, public (owner's ruling 2026-11-27, task 2.2.10). Compiled into the
+# loader and `phoecord`; a file in %LOCALAPPDATA%\PhoeCord\signatures with the same build key
+# replaces this table (hot-fix, `phoecord signatures install`). Format: signatures/README.md.
+# Context menus (2.3.5, 2.3.11), checked with `phoecord check` on 0.1.0.2208.
+[build."0.1.0.2208"]
+message_menu_push         = { aob = "E8 ?? ?? ?? ?? 90 88 9D 17 11 00 00 88 9D 16 11 00 00 E8 ?? ?? ?? ?? 90 84 C0 0F 84", rip = 1 }
+message_menu_after_anchor = { aob = "90 88 9D 17 11 00 00 88 9D 16 11 00 00 E8 ?? ?? ?? ?? 90 84 C0 0F 84 ?? ?? ?? ?? 48 8D 05 ?? ?? ?? ?? 48 89 85 C0 0C 00 00" }
+message_menu_build_call   = { aob = "E8 ?? ?? ?? ?? 90 48 8D 4D C0 48 89 19 48 8B 85 68 03 00 00 48 89 41 08 48 8B 85 70 03 00 00" }
+user_menu_push            = { aob = "E8 ?? ?? ?? ?? 90 8A 85 BF 11 00 00 0A 85 D0 10 00 00 A8 01 48", rip = 1 }
+user_menu_after_anchor    = { aob = "90 48 8B 9D 70 12 00 00 48 8B 85 E8 01 00 00 48" }
+channel_menu_push         = { aob = "E8 ?? ?? ?? ?? 90 48 8D B5 A0 07 00 00 48 C7 06 04 00 00 00 48", rip = 1 }
+channel_menu_after_anchor = { aob = "90 80 BD E7 15 00 00 01 0F 85 DE 00 00 00 48 8D" }
+server_menu_push          = { aob = "E8 ?? ?? ?? ?? 90 48 8D 75 B0 48 C7 06 04 00 00 00 4C 8D A5 A0", rip = 1 }
+server_menu_after_anchor  = { aob = "90 48 8D 75 B0 48 C7 06 04 00 00 00 4C 8D A5 A0" }
+
+# Network hooks (2.2.2-2.2.4, in-process transport of 2.2.7), checked with `phoecord check` on 0.1.0.2208.
+http_send                 = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 58 0C 00 00 48 8D AC 24 80 00 00 00 48 C7 85 D0 0B 00 00 FE FF FF FF 48 89 CE 4C 8B BA B0 00 00 00" }
+rust_alloc                = { aob = "56 57 48 83 EC 28 48 89 D7 48 89 CE E8 ?? ?? ?? ?? 84 C0 74 26 48 8D 0D ?? ?? ?? ?? 48 89 FA 49 89 F0 E8 ?? ?? ?? ?? 48 85 C0 75 11 48 8D 0D ?? ?? ?? ?? 48 89 F2 E8 ?? ?? ?? ?? 31 C0 48 83 C4 28 5F 5E C3 CC" }
+rust_dealloc              = { aob = "56 48 83 EC 20 48 89 D6 48 89 CA 48 8D 0D ?? ?? ?? ??" }
+http_poll                 = { aob = "B9 18 06 00 00 48 89 C7 48 8B 75 F0 F3 A4 48 8D 15 ?? ?? ?? ??", rip = 17 }
+bytes_static_vtable       = { aob = "48 8D 05 ?? ?? ?? ?? 48 89 06 48 89 F0 48 83 C4 58 5B", rip = 3 }
+gateway_send              = { aob = "55 56 57 48 81 EC D0 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 48 01 00 00 FE FF FF FF 48 89 D7 48 89 CE 48 8D 0D ?? ?? ?? ??" }
+gateway_send_text         = { aob = "55 56 57 48 83 EC 70 48 8D 6C 24 70 48 C7 45 F8 FE FF FF FF 48 89 D7 48 89 CE 49 8B 48 08 4C 89 45 E8 49 8B 50 10 C6 45 ?? ?? ?? ??" }
+gateway_frame             = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 20 02 00 00 FE FF FF FF 4C 89 CF 49 89 D4 49 89 CE 48 8B 82 38 04 00 00" }
+client_state              = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 08 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 80 00 00 00 FE FF FF FF 48 89 D7 48 89 CE 4C 8B 72 40 31 C0 49 83 FE FF" }
+gateway_inflate           = { aob = "55 56 57 53 48 81 EC C8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 40 FE FF FF FF 48 89 D7 48 89 CE 0F 10 02 0F 29 45 F0" }
+
+# AlwaysTrust's link and download checks (2.3.20), checked with `phoecord check` on 0.1.0.2208.
+link_website_trusted      = { aob = "55 56 53 48 81 EC 90 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 08 FE FF FF FF 48 89 CE 48 8D 4D F0 E8 ?? ?? ?? ?? B9 58 06 00 00" }
+link_protocol_trusted     = { aob = "55 56 57 53 48 83 EC 78 48 8D 6C 24 70 48 C7 45 00 FE FF FF FF 4C 89 C6 48 89 D7 48 89 CA 48 8D 4D B8 E8 ?? ?? ?? ?? 90 48 8D 4D E8 48 89 FA 49 89 F0" }
+link_suspicious_download  = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC 80 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 F8 00 00 00 FE FF FF FF 4D 89 C1 49 89 D0 48 89 CE 48 C7 45 E0 00 00 00 00" }
+
+# Render functions of the views the UI surfaces hook (2.3.15, 2.3.17-2.3.19, 2.3.23), checked
+# with `phoecord check` on 0.1.0.2208.
+composer_render           = { aob = "56 48 83 EC 30 48 89 D0 48 89 CE 80 7A 20 00 74 17 4C 89 44 24 20 48 89" }
+account_panel_render      = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC B8 0E 00 00 48 8D AC 24 80 00 00 00 48 C7 85 30 0E 00 00 FE FF FF FF 4D 89 CF 4D 89 C6" }
+media_viewer_render       = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 88 09 00 00 48 8D AC 24 80 00 00 00 44 0F 29 BD F0" }
+video_view_render         = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC 00 04 00 00 48 8D AC 24 80 00 00 00 48 C7 85 78 03 00 00 FE FF FF FF 48 8B BA 20" }
+rail_view_render          = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC 40 02 00 00 48 8D AC 24 80 00 00 00 66 0F 29" }
+rail_tile_render          = { aob = "55 41 57 41 56 56 57 53 48 81 EC C8 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 40 01 00 00 FE FF FF FF 4D 89 C6 48 89 D3 48 89 CE 48 8D 4A 20 49" }
+rail_folder_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC A8 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 20 01 00 00 FE FF FF FF 4C 89 C3 49 89 D7" }
+rail_dm_render            = { aob = "55 41 57 41 56 56 57 53 48 81 EC 88 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 00 01 00 00 FE FF FF FF 4D 89 CF 4C 89 C7" }
+rail_action_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC 98 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 10 01 00 00 FE FF FF FF 4C 89 CB 4C 89 C7 48 89 CE 0F" }
+channel_list_render       = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC 80 06 00 00 48 8D AC 24 80 00 00 00 66 0F 29" }
+channel_row_render        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC C8 06 00 00 48 8D AC 24 80 00 00 00 48 C7 85 40 06 00 00 FE FF FF FF 4D 89 CF 4C 89 C3" }
+dm_row_render             = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 68 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 E0 01 00 00 FE FF FF FF 4D 89 CF 4D 89 C6 49 89 D5 48" }
+guild_header_render       = { aob = "55 41 57 41 56 56 57 53 48 81 EC 28 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 A0 00 00 00 FE FF FF FF 4C 89 CB 4C 89 C7" }
+member_row_render         = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 88 0A 00 00 48 8D AC 24 80 00 00 00 48 C7 85 00 0A 00 00 FE FF FF FF 4C 89 CE 4D 89 C6" }
+window_chrome_render      = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 58 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 D0 01 00 00 FE FF FF FF 4D 89 CC 4D 89 C6 49 89 D7 48 89 CB 48 81" }
+# The two list orders (2.3.19), found live with a probe (re-2-3-19-list-ids-2026-12-05.md) and unique
+# in `.text` of 0.1.0.2208. `rail_items_clone` is the `to_vec` the rail's sync makes of the shared
+# rail items before it builds its rows; the item size (0x48) and alignment (8) it passes on are left
+# unmasked on purpose: PhoeCord hands it a reordered copy of those items, so a build that changes
+# them has to miss. `dm_list_ids` returns the DM list's channel ids, read from the selectors model
+# at `+0xb40` of the list's state (unmasked for the same reason). `rail_items_clone`'s stack size and
+# frame slot are masked (2.4.25); the masked pattern is still unique on 0.1.0.2208.
+rail_items_clone          = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 45 ?? FE FF FF FF 4C 89 C6 48 89 D3 48 89 4D 10 6A 08 5A 6A 48 41 58 48 89 F1 E8 ?? ?? ?? ??" }
+dm_list_ids               = { aob = "48 83 EC 28 48 81 C1 40 0B 00 00 E8 ?? ?? ?? ?? 48 8B 40 20 48 85 C0 74 0E" }
+# `chat::typing::TypingIndicator`'s render (2.3.15): the head reads the view's two flags at
+# +0x408/+0x409. Unique on 0.1.0.2208 (RVA 0x5914e8b), hit live by the 2.3.15 probe.
+typing_render             = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 0F 29 BD ?? ?? ?? ?? 0F 29 B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 85 ?? ?? ?? ?? 48 89 D3 8A 82 09 04 00 00 0A 82 08 04 00 00" }
+# The profile view's render function (2.3.14), checked with `phoecord check` on 0.1.0.2208.
+profile_render            = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CF 4D 89 C4 49 89 D6 48 89 CB C6 82 ?? ?? ?? ?? 00 80 BA ?? ?? ?? ?? 00 0F 85 ?? ?? ?? ?? 4C 89 F1 4C 89 FA E8 ?? ?? ?? ?? 3C 02" }
+# GPUI's div(), the push of a child onto a Div and Div's into_any_element (2.3.14), checked with
+# `phoecord check` on 0.1.0.2208. The last one has a twin, so it is read from one call of it.
+element_div               = { aob = "55 56 57 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? ?? ?? FE FF FF FF 48 89 CE 31 C9" }
+element_push_child        = { aob = "55 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 45 ?? FE FF FF FF 48 89 D7 48 89 CE 0F 10 02 0F 10 4A ?? 0F 29 45 ?? 0F 29 4D ?? 48 8B 5D ??" }
+element_into_any          = { aob = "E8 ?? ?? ?? ?? 90 4C 8B 15 ?? ?? ?? ?? C6 45 ?? 00 4C 8D 4D ?? 48 89 D9 4C 89 FA 4D 89 F0 4C 89 E0 41 FF D2", rip = 1 }
+# The client's root view, `DiscordApp::render` (2.3.21, the overlay), checked with `phoecord check`
+# on 0.1.0.2208.
+app_render                = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CE 4C 89 C7 49 89 D5" }
+# The message row (2.3.4, `chat::row_view::RowView`), checked with `phoecord check` on 0.1.0.2208.
+# Fifteen renders share its first 43 bytes; only the branch at the end of the pattern is its own.
+message_row_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 ?? FE FF FF FF 4C 89 CF 4D 89 C6 48 89 D3 48 89 CE 48 8B 05 ?? ?? ?? ?? 48 8B 00 48 83 C0 FE 48 83 F8 03 76 ?? 48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 84 C0 74 ?? 48 8B 0D ?? ?? ?? ?? 89 C2 E8 ?? ?? ?? ?? 84 C0 74 ?? 48 8B 15 ?? ?? ?? ?? 48 8D 42 ?? 4C 8D 45 ?? 49 C7 00 01 00 00 00 49 C7 40 08 08 00 00 00 49 83 60 10 00 49 89 40 18 4C 8D 7D ?? 4C 89 F9 E8 ?? ?? ?? ?? 49 83 3F 02 74 ?? 48 8D 55 ?? 48 8D 4D ?? E8 ?? ?? ?? ?? 90 EB ?? 48 C7 45 ?? 02 00 00 00 48 83 65 ?? 00 48 8B 45 ?? 48 89 45 ?? 48 8B 45 ?? 48 8B 4D ?? 0F 10 45 ?? 0F 29 45 ?? 48 89 45 ?? 48 89 4D ?? 80 BB ?? ?? ?? ?? 00 74 ?? 4C 89 74 24 ?? 48 89 F1 B2 03 49 89 F8 49 89 D9 E8" }
+# The layer host, `nav::overlays::LayerHost::render` (2.3.12): draws the window's layer stack, the
+# modals with their scrim included. Checked with `phoecord check` on 0.1.0.2208. The frame size and
+# every `[rbp+disp32]` are masked; the sentinel and the argument moves after the xmm saves are
+# what tell it from the renders that share its prologue.
+layer_host_render         = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 44 0F 29 A5 ?? ?? ?? ?? 44 0F 29 9D ?? ?? ?? ?? 44 0F 29 95 ?? ?? ?? ?? 44 0F 29 8D ?? ?? ?? ?? 44 0F 29 85 ?? ?? ?? ?? 0F 29 BD ?? ?? ?? ?? 0F 29 B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CC 4D 89 C5 48 89 D6" }
+# `mana_gpui::components::avatar::Avatar` (2.4.16, ViewIcons' click on a profile picture): the
+# closure GPUI's cached component path calls to render one avatar, `(out, &RefCell<Option<Avatar>>,
+# window, cx) -> out`, which takes the avatar out, renders it and writes an `AnyElement` to `out`.
+# Found with phoecord-sigs' view survey and checked with `phoecord check` on 0.1.0.2208. The frame
+# size and the stack offsets are masked; the avatar's size (`mov r8d, 0x170`, its copy) is what
+# tells it from the other components' closures of the same shape, so it stays literal: a build
+# whose avatar is laid out otherwise (0.1.0.2498: 0x178) must miss, as the hook reads its fields.
+avatar_render             = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? 00 00 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? 00 00 FE FF FF FF 4C 8B 3A 49 83 3F 00 75 ?? 49 C7 07 FF FF FF FF 4D 8B 77 08 49 C7 47 08 FE FF FF FF 49 83 FE FE 74 ?? 4C 89 CF 4C 89 C3 48 89 CE 49 8D 57 10 48 8D 4D ?? 41 B8 70 01 00 00 E8" }
+# ViewIcons' banner click (P.1): the three closures rendering `BaseUserProfileBanner`, ken's own
+# static RE on 0.1.0.2208 (0x149c44710, 0x149c44780, 0x1505d62b0). Two take a bare
+# `Option<Banner>` and are byte-identical but for the render call's displacement, which stays
+# literal so each matches once; the third takes a `RefCell`, as all three do on 0.1.0.2498 (found
+# structurally there, `banner_render*`). The banner's 0x8c-byte copy is left unmasked on purpose.
+banner_render             = { aob = "56 57 53 48 81 EC D0 00 00 00 48 8B 32 8B 06 C7 06 02 00 00 00 83 F8 02 74 41 48 89 CB 48 83 C6 04 48 8D 7C 24 44 89 47 FC B9 8C 00 00 00 F3 A4 48 8D 74 24 20 48 8D 54 24 40 48 89 F1 E8 1D 70 34 FC" }
+banner_render_2           = { aob = "56 57 53 48 81 EC D0 00 00 00 48 8B 32 8B 06 C7 06 02 00 00 00 83 F8 02 74 41 48 89 CB 48 83 C6 04 48 8D 7C 24 44 89 47 FC B9 8C 00 00 00 F3 A4 48 8D 74 24 20 48 8D 54 24 40 48 89 F1 E8 AD 6F 34 FC" }
+banner_render_3           = { aob = "55 56 57 53 48 81 EC E8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 60 FE FF FF FF 4C 8B 12 49 83 3A 00 75 ?? 49 83 0A FF 41 8B 52 08 41 C7 42 08 02 00 00 00 83 FA 02 74 ?? 48 89 CB 49 8D 72 0C 48 8D 45 AC B9 8C 00 00 00 48 89 C7 F3 A4 49 83 22 00 89 50 FC 48 8D 75 38 48 8D 55 A8 48 89 F1 E8" }
+# PermissionsViewer's button beside the role pills (P.1): the profile's roles section builder,
+# the one function loading "Collapse Roles" (0x14b7ff2da), ken's own static RE on 0.1.0.2208; its
+# frame size and stack offsets are masked, the roles list's offset (`[r8+0x470]`) is not.
+profile_roles_render      = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? 00 00 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? 00 00 FE FF FF FF 4D 89 CE 4C 89 C3 49 89 D7 48 89 CE 49 8B B8 70 04 00 00" }
+# GPUI's text element, into_any_element of a SharedString, checked with `phoecord check` on
+# 0.1.0.2208.
+element_text              = { aob = "55 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 45 ?? FE FF FF FF 48 89 D7 48 89 CE 31 C9 E8 ?? ?? ?? ?? 80 38 00 0F 84 ?? ?? ?? ?? 48 8B 47 10 48 89 45 ?? 0F 10 07 0F 29 45 ??" }
+# The client's image element (2.4.12; ken's own RE, static then live, 0.1.0.2208): its constructor
+# (whole: the source's offset 0x2e0 and the style's size 0x280 are left unmasked on purpose, PhoeCord
+# sizes that style, so a build that moves them has to miss), `ImageSource` from a `&str` (a twin
+# copy exists, so it is read from one call of it, the one right before a constructor call) and the
+# element's into_any_element (its 0x320-byte move unmasked). Unique on 0.1.0.2208.
+element_image             = { aob = "55 56 57 53 48 81 EC D8 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 50 02 00 00 FE FF FF FF 48 89 D6 48 89 CB C6 85 28 02 00 00 18 4C 89 85 30 02 00 00 4C 89 8D 38 02 00 00 C6 85 20 02 00 00 02 48 89 95 48 02 00 00 48 8D 4D A0 E8 ?? ?? ?? ?? 90 0F 57 C0 0F 11 83 E8 02 00 00 0F 10 85 20 02 00 00 0F 10 8D 30 02 00 00 0F 11 83 B8 02 00 00 0F 11 8B C8 02 00 00 48 8B 85 40 02 00 00 48 89 83 D8 02 00 00 48 89 B3 E0 02 00 00 48 8D 75 A0 B9 80 02 00 00 48 89 DF F3 A4" }
+element_image_source      = { aob = "E8 ?? ?? ?? ?? 4C 8D 05 ?? ?? ?? ?? 48 8D BC 24 40 03 00 00 41 B9 0C 00 00 00 48 89 F9 48 89 C2 E8 ?? ?? ?? ??", rip = 1 }
+element_image_into_any    = { aob = "56 48 81 EC 00 06 00 00 48 89 CE 48 8D 4C 24 38 41 B8 20 03 00 00 E8 ?? ?? ?? ??" }
+# A Div's base style, its interactivity (the call in its `.group()` setter, which also fixes the
+# group's offset) and StyleRefinement::default (one call of it, with the style's size before it),
+# for MessageLogger's rows (2.3.4), checked with `phoecord check` on 0.1.0.2208. The two struct
+# offsets and the size are left unmasked on purpose: PhoeCord writes there, so a build that moves
+# them has to miss.
+element_style             = { aob = "48 83 EC ?? 48 8B 01 48 85 C0 74 ?? 80 78 10 00 74 ?? 48 8B 41 08 48 8B 80 10 04 00 00 48 83 C4 ?? C3" }
+element_group             = { aob = "55 56 48 83 EC ?? 48 8D 6C 24 ?? 48 C7 45 ?? FE FF FF FF 48 89 CE 49 8B 40 10 48 89 45 ?? 41 0F 10 00 0F 29 45 ?? C6 45 ?? 01 48 89 55 ?? 48 89 D1 E8 ?? ?? ?? ?? 90 48 8D 88 B8 03 00 00", rip = 50 }
+element_style_default     = { aob = "B9 80 02 00 00 BA 08 00 00 00 E8 ?? ?? ?? ?? 48 85 C0 0F 84 ?? ?? ?? ?? 48 89 85 ?? ?? ?? ?? 48 8D 4D ?? E8 ?? ?? ?? ??", rip = 36 }
+# PhoeCord's own blocks (2.3.24), checked with `phoecord check` on 0.1.0.2208. `element_layout` is the
+# whole of StyleRefinement::default: it names the offset and the unset value of every field PhoeCord
+# writes, so a build that moves one has to miss. `element_click` is `click_listeners` being taken out
+# of a Div's interactivity at paint, `element_id` the read of its id at layout; offsets unmasked.
+element_layout            = { aob = "48 83 EC 28 48 89 C8 0F 57 C0 0F 11 44 24 18 C7 81 08 01 00 00 02 00 00 00 C7 81 C8 01 00 00 FE FF FF FF C7 81 D0 01 00 00 FE FF FF FF C7 81 D8 01 00 00 FE FF FF FF C7 81 E0 01 00 00 FE FF FF FF C7 81 E8 01 00 00 FE FF FF FF C7 81 F0 01 00 00 FE FF FF FF C7 81 F8 01 00 00 FE FF FF FF C7 81 00 02 00 00 FE FF FF FF C7 81 08 02 00 00 FE FF FF FF C7 81 10 02 00 00 FE FF FF FF C7 81 E8 00 00 00 00 00 00 00 C7 81 18 02 00 00 FE FF FF FF C7 81 20 02 00 00 FE FF FF FF C7 81 28 02 00 00 FE FF FF FF C7 81 30 02 00 00 FE FF FF FF C7 81 98 01 00 00 FF FF FF FF C7 81 A0 01 00 00 FF FF FF FF C7 81 A8 01 00 00 FF FF FF FF C7 81 B0 01 00 00 FF FF FF FF C7 81 10 01 00 00 02 00 00 00 C7 81 18 01 00 00 02 00 00 00 C7 81 20 01 00 00 02 00 00 00 C7 81 28 01 00 00 02 00 00 00 C7 81 B8 01 00 00 FF FF FF FF C7 81 C0 01 00 00 FF FF FF FF 48 B9 FF FF 02 02 02 02 FF FF 48 89 88 70 02 00 00 C7 80 78 02 00 00 FF FF FF FF C6 80 7C 02 00 00 FF C7 80 38 02 00 00 FE FF FF FF C7 80 F0 00 00 00 00 00 00 00 C7 80 F8 00 00 00 00 00 00 00 C7 80 54 01 00 00 02 00 00 00 C7 80 50 02 00 00 00 00 00 00 C7 80 64 02 00 00 02 00 00 00 C7 80 30 01 00 00 02 00 00 00 C7 80 38 01 00 00 02 00 00 00 C7 80 40 01 00 00 02 00 00 00 C7 80 48 01 00 00 02 00 00 00 48 C7 80 D0 00 00 00 FF FF FF FF 48 C7 00 00 00 00 00 48 C7 40 10 FF FF FF FF C7 40 30 00 00 00 00 C7 40 38 02 00 00 00 C7 40 40 02 00 00 00 C7 40 58 FF FF FF FF C6 40 60 FF 0F 10 44 24 01 0F 10 4C 24 11 0F 11 40 61 0F 11 48 71 48 8B 4C 24 20 48 89 88 80 00 00 00 C7 80 88 00 00 00 00 00 00 00 C7 80 9C 00 00 00 00 00 00 00 C7 80 B0 00 00 00 02 00 00 00 66 C7 80 CC 00 00 00 FF FF C6 80 CE 00 00 00 FF C6 80 7D 02 00 00 FF C7 80 00 01 00 00 00 00 00 00 C6 80 6A 02 00 00 FF C6 80 6E 02 00 00 FF 66 C7 80 40 02 00 00 FF FF 48 83 C4 28 C3" }
+element_click             = { aob = "48 8B 83 F8 02 00 00 48 89 45 ?? 0F 10 83 E8 02 00 00 0F 29 45 ?? 48 C7 83 E8 02 00 00 00 00 00 00 48 C7 83 F0 02 00 00 08 00 00 00 48 C7 83 F8 02 00 00 00 00 00 00" }
+element_id                = { aob = "48 8B 93 88 00 00 00 80 BA 90 03 00 00 FF 74 ?? 48 81 C2 90 03 00 00 48 8D 4D ?? E8 ?? ?? ?? ??" }
+# A text field of PhoeCord's own (2.3.24), checked with `phoecord check` on 0.1.0.2208. The
+# constructor and the two reads are copies made per type, so each is taken from a call of it:
+# `element_input_new` from where one of the client's pages makes an empty field (a `FieldState`),
+# `element_input_read` and `_value` from one place that reads a field and takes its text.
+element_input_new         = { aob = "55 41 57 41 56 56 57 53 48 83 EC 48 48 8D 6C 24 40 48 C7 45 00 FE FF FF FF 4C 89 CB 4D 89 C6 48 89 D7 48 89 CE 49 8B 11 4C 8D 7D E0 4C 89 F9 E8 ?? ?? ?? ??", rip = 48 }
+element_input_read        = { aob = "55 56 57 48 83 EC 40 48 8D 6C 24 40 48 C7 45 F8 FE FF FF FF 48 89 CE 48 8D 4A 50 4C 89 C2 E8 ?? ?? ?? ?? 48 8D 7D E0 48 89 F9 48 89 C2 E8 ?? ?? ?? ?? 90 48 89 F9 E8 ?? ?? ?? ?? 90 48 89 C1 E8 ?? ?? ?? ?? 90 49 89 D0 48 89 F1 48 89 C2 E8 ?? ?? ?? ?? 90 48 8D 4D E0 E8 C7 ?? ?? ??", rip = 31 }
+element_input_value       = { aob = "55 56 57 48 83 EC 40 48 8D 6C 24 40 48 C7 45 F8 FE FF FF FF 48 89 CE 48 8D 4A 50 4C 89 C2 E8 ?? ?? ?? ?? 48 8D 7D E0 48 89 F9 48 89 C2 E8 ?? ?? ?? ?? 90 48 89 F9 E8 ?? ?? ?? ?? 90 48 89 C1 E8 ?? ?? ?? ?? 90 49 89 D0 48 89 F1 48 89 C2 E8 ?? ?? ?? ?? 90 48 8D 4D E0 E8 C7 ?? ?? ??", rip = 46 }
+element_input_bar         = { aob = "56 48 83 EC 20 48 89 CE 48 81 C1 80 00 00 00 E8 ?? ?? ?? ?? C6 46 28 FF C6 46 50 FF C6 46 68 FF 48 C7 06 00 00 00 00 48 B8 00 00 00 00 00 01 02 02 48 89 86 D8 00 00 00 48 C7 86 A0 00 00 00 00 00 00 00 C6 86 E0 00 00 00 02 48 C7 86 C8 00 00 00 00 00 00 00 48 C7 46 10 00 00 00 00 0F 57 C0 0F 11 86 B0 00 00 00 48 C7 46 18 08 00 00 00 48 C7 46 20 00 00 00 00 48 89 F0 48 83 C4 20 5E C3" }
+element_input_into_any    = { aob = "56 48 81 EC C0 03 00 00 48 89 CE 48 8D 4C 24 30 41 B8 E8 00 00 00 E8 ?? ?? ?? ?? C7 84 24 A8 03 00 00 00 00 00 00 48 C7 84 24 18 01 00 00 02 00 00 00 48 C7 84 24 B0 03 00 00 00 00 00 00 48 C7 44 24 20 00 00 00 00 C6 84 24 B8 03 00 00 00 48 8D 05 ?? ?? ?? ?? 48 89 84 24 98 03 00 00 48 C7 84 24 A0 03 00 00 28 00 00 00 48 8D 54 24 20 48 89 F1 E8 ?? ?? ?? ?? 48 89 F0 48 81 C4 C0 03 00 00 5E C3" }
+# Motion on PhoeCord's own elements (2.4.9; ken's own RE, static, 0.1.0.2208): `frame_schedule` puts
+# a boxed callback on a window's next-frame list and wakes the platform; `app_notify` marks an
+# entity's views dirty. The next-frame list's offset in the window (0x3070), its RefCell's borrow
+# flag and the closure's size (0x10) are left unmasked on purpose: PhoeCord writes into that list,
+# so a build that moves them has to miss. Unique on 0.1.0.2208 (checked by a scan of `.text`).
+frame_schedule            = { aob = "55 41 56 56 57 53 48 83 EC ?? 48 8D 6C 24 ?? 48 C7 45 ?? FE FF FF FF 48 89 D7 48 89 CE E8 ?? ?? ?? ?? 4C 8B B6 70 30 00 00 49 83 7E 10 00 0F 85 ?? ?? ?? ?? 89 C3 49 C7 46 10 FF FF FF FF E8 ?? ?? ?? ?? B9 10 00 00 00 BA 08 00 00 00 E8" }
+app_notify                = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 ?? FE FF FF FF 45 89 C1 41 89 D0 48 89 CF 89 55 ?? 44 89 4D ?? 48 8D B1 ?? ?? ?? ?? 48 8D 4D ?? 48 89 F2 E8" }
+# VolumeBooster's two clamps (2.3.16), checked with `phoecord check` on 0.1.0.2208. The ceiling is
+# loaded 22 bytes into each match.
+volume_user_ceiling       = { aob = "48 89 0B 45 84 FF 0F 85 ?? ?? ?? ?? 0F 57 C9 0F 57 C0 F3 0F 5F C6 F3 0F 10 35" }
+volume_stream_ceiling     = { aob = "49 89 0E 45 84 FF 0F 85 ?? ?? ?? ?? 0F 57 C9 0F 57 C0 F3 0F 5F C6 F3 0F 10 35" }
+
+# Picture URL functions of the media library (2.3.8, 2.3.9), checked with `phoecord check` on
+# 0.1.0.2208.
+picture_url_avatar        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 20 FE FF FF FF 48 89 D7 48 89 CE 4C 89 45 D8 4D 85 C9" }
+picture_url_user_banner   = { aob = "55 41 57 41 56 56 57 53 48 81 EC C8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 40 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE" }
+picture_url_guild_banner  = { aob = "55 41 57 41 56 56 57 53 48 81 EC B8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 30 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 4C 8D 75 F0" }
+picture_url_channel_icon  = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC C8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 40 FE FF FF FF 48 89 CE 4C 89 45 18 4D 85" }
+picture_url_guild_icon    = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 20 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 4C 8D 65 F8 4D 89 04 24 4C 8D 45 C0 4D 89 20 4C 8D 2D ?? ?? ?? ?? 4D 89 68 08 48 8D 15 ?? ?? ?? ?? 4C 8D 75 E0 4C 89 F1 E8 ?? ?? ?? ?? 4D 8B 7E 08 4D 8B 76 10 49 89 E8 4D 89 20 4D 89 68 08 48 8D 15 ?? ?? ?? ?? 48 8D 4D C0 E8 ?? ?? ?? ?? 90 8A 85 A0 00" }
+picture_url_decoration    = { aob = "41 56 56 57 53 48 83 EC 78 48 89 D7 48 89 CE 48 8B 9C 24 C0 00 00 00 4C" }
+picture_size_first        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 48 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 C0 00 00 00 FE FF FF FF 4C 89 4D 78 4D 89" }
+picture_size_second       = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 78 01 00 00 48 8D AC 24 80 00 00 00 66 44 0F 29 95" }
+picture_attachment_url    = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 08 01 00 00 48 8D AC 24 80 00 00 00 44 0F 29 45 70 66 0F 29 7D 60 66 0F 29 75 50 48 C7 45 48 FE FF FF FF 4D 89 CF 4C 89 C7 48 89 D3 48 89 CE 48 89 55 C8 4C 89 45 D0 48 89 D1 4C 89 C2 E8 ?? ?? ?? ??" }
+
+# VolumeBooster's engine clamp and sliders (2.3.16), checked with `phoecord check` on 0.1.0.2208.
+# Twins of these places use other values: the code around each tells them apart, and the loader
+# checks the value it reads. The menu slider's function has identical twins, so it is found at its
+# one call.
+volume_engine_ceiling     = { aob = "F3 0F 10 35 ?? ?? ?? ?? EB ?? 0F 57 C9 F3 0F 5F C8 F3 0F 10 35" }
+volume_menu_slider_call   = { aob = "4C 8D 85 ?? ?? ?? ?? F3 41 0F 11 00 48 8D 4D ?? 4C 89 FA E8" }
+volume_stream_slider_drag = { aob = "4C 89 F1 48 89 FA E8 ?? ?? ?? ?? 49 89 C6 49 89 D7 F3 0F 59 35" }
+volume_stream_slider_fill = { aob = "0F 57 C9 0F 2E C8 41 BD A6 02 00 00 44 0F 42 E8 F3 0F 5E 05" }
+volume_stream_slider_keys = { aob = "0F 28 F0 45 84 FF 74 ?? F3 0F 58 35 ?? ?? ?? ?? F3 0F 5D 35" }
+
+# NoUnblockToJump's check (2.3.20), checked with `phoecord check` on 0.1.0.2208.
+jump_rejection            = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 ?? FE FF FF FF 4C 89 C7 48 89 D3 48 89 CE 48 89 D1 4C 89 C2 E8 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ?? 48 8B 87 ?? ?? ?? ?? 48 8B 48 40 F0 48 FF 01" }
+
+# MessageLogger's edit-last patch (2.4.11): the predicate the "last editable message of a
+# channel" scan calls on each message, newest first (ken's static RE, 2026-12-03), checked with
+# `phoecord check` on 0.1.0.2208.
+last_editable_pick        = { aob = "56 48 83 EC 20 80 7A 08 00 74 04 31 C0 EB 22 48 8B 01 48 8B 32 48 83 C6 10 48 8B 00 48 8B 10 48 89 F1 E8 ?? ?? ?? ?? 89 C1 31 C0 84 C9 48 0F 45 C6 48 83 C4 20 5E C3" }
+
+# MessageLogger's `+:emoji:` patch (2.4.11): the reaction call, and the step of the composer
+# command's future that leads to it (a click on a reaction takes another path); found live with a
+# stack probe (ken, 2026-12-03), checked with `phoecord check` on 0.1.0.2208.
+reaction_add              = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 20 04 00 00 FE FF FF FF 48 8D 45 B0" }
+reaction_command_step     = { aob = "55 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 B0 00 00 00 FE FF FF FF 48 89 CB 0F B6 42 38" }
+
+# The modifier-state writer ShowAllMessageButtons detoured until 1.4.4 (2.3.20; no hook uses it
+# now, see `phoecord-sigs/src/locate/message_buttons.rs`): on a key event, reads ctrl/alt/shift/win
+# with `GetKeyState` and keeps them in the platform window's last-reported cache (`+0xe6f..+0xe72`);
+# found live (int3 attach plus a hardware read-watchpoint on the shift byte) and checked with
+# `phoecord check` on 0.1.0.2208 (`re-2-3-20-shift-probe-2026-12-01.md`). It has a near-identical
+# twin 0x2d0 further on (the sibling key event), told apart only by the output tag this one writes
+# last (`C7 06 08 00 00 00`), so the match runs through that write. Masked: the frame size, every
+# `rel32` (calls and jumps) and every `rip`-relative `disp32` (the `GetKeyState` IAT loads and
+# calls). The cache offsets stay literal on purpose: the patch writes `+0xe71`, so a build that
+# moves them must miss. The masked form has not been re-run through `phoecord check` (the literal
+# one was unique); it only widens the literal match at its `??`, and the twin's tag stays literal.
+modifier_update           = { aob = "41 57 41 56 41 55 41 54 56 57 55 53 48 81 EC ?? ?? ?? ?? 4C 89 CF 4C 89 C3 49 89 D6 48 89 CE 4C 8B 2D ?? ?? ?? ?? B9 11 00 00 00 41 FF D5 41 89 C7 B9 12 00 00 00 41 FF D5 89 C5 B9 10 00 00 00 41 FF D5 41 89 C4 B9 5B 00 00 00 41 FF D5 66 85 C0 78 15 B9 5C 00 00 00 FF 15 ?? ?? ?? ?? 44 0F B7 E8 41 C1 ED 0F EB 03 41 B5 01 45 0F B7 FF 41 C1 EF 0F 45 0F B7 E4 41 C1 EC 0F 0F B7 ED C1 ED 0F 41 0F B7 C6 83 F8 5A 7E 23 8D 48 A5 83 F9 02 72 27 8D 88 5C FF FF FF 83 F9 02 72 1C 3D E7 00 00 00 0F 84 ?? ?? ?? ?? E9 ?? ?? ?? ?? 8D 48 F0 83 F9 03 0F 83 ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 89 C3 44 0F B6 87 6F 0E 00 00 41 80 F8 02 75 5D 44 88 BF 6F 0E 00 00 40 88 AF 70 0E 00 00 44 88 A7 71 0E 00 00 44 88 AF 72 0E 00 00 C6 87 73 0E 00 00 00 48 89 9F 74 0E 00 00 B9 14 00 00 00 FF 15 ?? ?? ?? ?? 24 01 C7 06 09 00 00 00 44 88 7E 04 40 88 6E 05 44 88 66 06 44 88 6E 07 C6 46 08 00 88 46 09 48 89 5E 0A E9 ?? ?? ?? ?? 40 38 AF 70 0E 00 00 0F 94 C2 44 38 A7 71 0E 00 00 0F 94 C1 44 38 AF 72 0E 00 00 0F 94 C0 45 38 F8 75 80 F3 0F 7E 87 74 0E 00 00 66 48 0F 6E CB 66 0F 74 C8 66 44 0F D7 C1 41 80 F8 FF 0F 85 ?? ?? ?? ?? 84 D2 0F 84 ?? ?? ?? ?? 84 C9 0F 84 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ?? 80 BF 73 0E 00 00 00 0F 84 ?? ?? ?? ?? E9 ?? ?? ?? ?? 83 F8 14 75 5C B9 14 00 00 00 FF 15 ?? ?? ?? ?? 0F B6 8F 7C 0E 00 00 80 F9 02 0F 94 C2 30 C1 08 D1 F6 C1 01 0F 84 ?? ?? ?? ?? 83 E0 01 88 87 7C 0E 00 00 89 C7 E8 ?? ?? ?? ?? C7 06 09 00 00 00 44 88 7E 04 40 88 6E 05 44 88 66 06 44 88 6E 07 C6 46 08 00 40 88 7E 09 48 89 46 0A E9 ?? ?? ?? ?? 41 0F B6 C5 C1 E0 18 41 C1 E4 10 41 09 C4 0F B7 C5 C1 E0 08 44 09 E0 45 0F B7 CF 49 09 C1 48 8D 4C 24 20 44 89 F2 49 89 D8 E8 ?? ?? ?? ?? 48 83 7C 24 20 FF 74 7B 48 8B 44 24 50 48 89 84 24 90 00 00 00 0F 10 44 24 20 0F 10 4C 24 30 0F 10 54 24 40 0F 29 94 24 80 00 00 00 0F 29 4C 24 70 0F 29 44 24 60 48 89 44 24 54 0F 11 54 24 44 0F 11 4C 24 34 0F 11 44 24 24 C7 06 08 00 00 00" }
+
+# PhoeCord's settings sidebar section (2.3.24), checked with `phoecord check` on 0.1.0.2208. The
+# first is the function the sidebar's render hands its finished list to; its slot in the UI
+# backend's table tells it from the wrappers around it. The row builder's vtable is read from its
+# `lea`. The item push has ten identical twins, so it is read from the call that pushes a divider.
+# The item size, the item kind and the clones' offsets are left unmasked on purpose: PhoeCord
+# writes by them.
+# The settings pane's header (reads the page byte at +0x61f, which stays unmasked) and the function
+# that turns a page into its title (a jump table over the page; the first case, the Profiles title,
+# makes it unique among 100 like it).
+settings_header           = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 03 00 00 48 8D AC 24 80 00 00 00 48 C7 85 20 03 00 00 FE FF FF FF 4D 89 CE 4C 89 C7 48 89 D3 48 89 CE 44 8A BA 1F 06 00 00 44 89 F9 E8 ?? ?? ?? ?? 3C FF 0F 84" }
+settings_title            = { aob = "56 48 83 EC 50 48 89 CE 0F B6 C2 48 8D 0D ?? ?? ?? ?? 48 63 04 81 48 01 C8 FF E0 48 8D 05 ?? ?? ?? ?? 48 8D 4C 24 30 48 89 01 48 C7 41 08 08 00 00 00 48 C7 41 10 01 00 00 00 48 83 61 18 00 48 89 4C 24 20 48 8D 15 ?? ?? ?? ?? 49 B9 BE 2E DF FA A9 40 C0 48 41 B8 16 00 00 00 E9" }
+settings_sidebar_list     = { aob = "55 41 56 56 57 53 48 81 EC B0 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 28 FE FF FF FF 4C 89 C3 48 89 CE 48 8B 0A 48 8B 42 10 48 85 C0 41 0F 94 C0 48 85 C9 41 0F 94 C2 45 08 C2 44 88 55 27 41 80 FA 01 48 89 5D 18 75 ?? 48 83 26 00 48 83 66 10 00 4C 89 C9 E8 ?? ?? ?? ?? 90 48 8B 4D 18 E8 ?? ?? ?? ?? E9 ?? ?? ?? ?? 4C 8B 9D 88 00 00 00 48 8B BD 80 00 00 00 48 8B 80 B8 01 00 00" }
+settings_sidebar_row      = { aob = "55 41 57 41 56 56 57 53 48 81 EC 08 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 80 00 00 00 FE FF FF FF 66 45 89 CE 4C 89 45 70 48 89 CB C6 45 7F 01 48 8D 4D 58 E8 ?? ?? ?? ?? 90 48 8B 4D 70 48 8B 41 10 48 89 45 30 0F 10 01 48 83 65 00 00 0F 29 45 20 C6 45 40 FF 6A 58 58" }
+settings_sidebar_row_vtable = { aob = "0F 11 43 38 48 8B 4D 50 48 89 4B 48 48 89 43 50 48 8D 05 ?? ?? ?? ?? 48 89 43 58", rip = 19 }
+settings_sidebar_push = { aob = "C7 85 ?? ?? 00 00 07 00 00 00 C6 85 ?? ?? 00 00 01 48 8D 8D ?? ?? 00 00 48 89 FA E8 ?? ?? ?? ??", rip = 28 }
+settings_sidebar_clone_context = { aob = "83 3A 01 75 12 48 8B 42 08 F0 48 FF 00 41 B8 01 00 00 00 7F ?? EB ?? 48 8B 42 08 F0 48 FF 00 7E ?? 45 31 C0 4C 8B 4A 20 F0 49 FF 01 7E ?? 4C 8B 52 28 4C 8B 5A 10 48 8B 52 18 4C 89 01 48 89 41 08 4C 89 49 20 4C 89 51 28 4C 89 59 10 48 89 51 18 48 89 C8 C3" }
+settings_sidebar_clone_weak = { aob = "F2 0F 10 02 48 8B 42 08 48 83 F8 FF 74 07 F0 48 FF 40 08 7E 13 0F 13 01 0F 10 42 10 0F 11 41 10 48 89 41 08 48 89 C8 C3 0F 0B" }
+
+# Phoenix 0.1.0.2498 (task 2.4.21). Nanda's share: context menus, settings sidebar and page, profile,
+# pictures, reactions, the root view and the layer host, PhoeCord's own blocks. Found by comparing the
+# functions of 0.1.0.2208 with 0.1.0.2498 (instruction by instruction, with strings and callees to
+# tell twins apart), then re-written from 2498's own bytes: frame sizes, every `[rbp/rsp+disp32]`,
+# `rip`-relative displacements and `rel32` are masked, and each is unique in `.text` (checked with
+# `phoecord check`). Layouts the hooks read moved in places (the menu record is 0x210 bytes, not
+# 0x1f8; the settings switch row 0x258, not 0x248; the sidebar context has one more field): the
+# signatures find the functions, the hooks' own constants are checked live in 2.5.1.
+[build."0.1.0.2498"]
+# Context menus (2.3.5, 2.3.11). Each push is the call that appends an item (rip -> the push
+# helper), each anchor the `nop` after the push the entries are inserted behind. The user menu's
+# anchor follows the "block" item: 2498 builds it through another helper than the other items, so
+# it is not a call to `user_menu_push`'s target any more.
+message_menu_push         = { aob = "E8 ?? ?? ?? ?? 90 48 8D 05 ?? ?? ?? ?? 48 89 85 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? 0A 00 00 00 48 C7 85 ?? ?? ?? ?? 01 00 00 00 48 83 A5 ?? ?? ?? ?? 00 88 9D ?? ?? ?? ?? 88 9D ?? ?? ?? ?? 48 89 74 24 20 48 8D 15 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? 6A 0A 41 58 49 B9 12 3D C1 DD 8B 0A 98 70", rip = 1 }
+message_menu_after_anchor = { aob = "90 48 8D 05 ?? ?? ?? ?? 48 89 85 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? 0A 00 00 00 48 C7 85 ?? ?? ?? ?? 01 00 00 00 48 83 A5 ?? ?? ?? ?? 00 88 9D ?? ?? ?? ?? 88 9D ?? ?? ?? ?? 48 89 74 24 20 48 8D 15 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? 6A 0A 41 58 49 B9 12 3D C1 DD 8B 0A 98 70" }
+message_menu_build_call   = { aob = "E8 ?? ?? ?? ?? 90 48 89 E9 4C 89 39 48 8B 85 ?? ?? ?? ?? 48 89 41 08 4C 89 69 10" }
+user_menu_push            = { aob = "E8 ?? ?? ?? ?? 90 8A 85 ?? ?? ?? ?? 0A 85 ?? ?? ?? ?? A8 01 48 8B 8D ?? ?? ?? ?? 0F 85 ?? ?? ?? ?? 48 8B 85 ?? ?? ?? ??", rip = 1 }
+user_menu_after_anchor    = { aob = "90 8B 9D ?? ?? ?? ?? 48 8B 85 ?? ?? ?? ?? 48 83 8D ?? ?? ?? ?? FF 48 83 F8 FF" }
+channel_menu_push         = { aob = "E8 ?? ?? ?? ?? 90 48 8D B5 ?? ?? ?? ?? 48 C7 06 04 00 00 00 48 8D 95 ?? ?? ?? ?? B9 10 02 00 00 48 89 D7 F3 A4 C6 85 ?? ?? ?? ?? 01 48 8D 8D ?? ?? ?? ?? E8 ?? ?? ?? ?? 90 C6 85 ?? ?? ?? ?? 01 48 8D 8D ?? ?? ?? ?? 48 8D 95 ?? ?? ?? ?? 4D 89 F0 4C 8B 8D ?? ?? ?? ?? E8 ?? ?? ?? ?? 90 48 8D B5 ?? ?? ?? ?? 48 8B 46 F8 48 8D BD ?? ?? ?? ?? B9 08 02 00 00 F3 A4 48 8D B5 ?? ?? ?? ?? 48 8D BD ?? ?? ?? ?? B9 10 02 00 00 F3 A4 48 83 F8 FF 74 6C 48 8D BD ?? ?? ?? ??", rip = 1 }
+channel_menu_after_anchor = { aob = "90 80 BD ?? ?? ?? ?? 01 0F 85 ?? ?? ?? ?? 48 8D 9D ?? ?? ?? ?? 48 8D B5 ?? ?? ?? ??" }
+server_menu_push          = { aob = "E8 ?? ?? ?? ?? 90 48 8D 75 B0 48 C7 06 04 00 00 00 4C 8D BD ?? ?? ?? ?? B9 10 02 00 00 4C 89 FF F3 A4 C6 85 ?? ?? ?? ?? 01", rip = 1 }
+server_menu_after_anchor  = { aob = "90 48 8D 75 B0 48 C7 06 04 00 00 00 4C 8D BD ?? ?? ?? ?? B9 10 02 00 00" }
+
+# Settings: PhoeCord's sidebar section (2.3.24). `settings_sidebar_clone_context` copies the sidebar's
+# context, which has one more `Arc` field than on 0.1.0.2208 (+0x28); its entry is the `push rsi` before
+# the 2208 pattern (the loader calls the function, so the match starts at its entry: without the `56`
+# the call lands after the push and the final `pop rsi; ret` returned into garbage, live 2026-12-07).
+settings_header           = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CE 4C 89 C7 48 89 D3 48 89 CE 44 8A BA BC 05 00 00" }
+settings_title            = { aob = "56 48 83 EC 50 48 89 CE 0F B6 C2 48 8D 0D ?? ?? ?? ?? 48 63 04 81 48 01 C8 FF E0 48 8D 05 ?? ?? ?? ?? 48 8D 4C 24 30 48 89 01 48 C7 41 08 08 00 00 00 48 C7 41 10 01 00 00 00 48 83 61 18 00 48 89 4C 24 20 48 8D 15 ?? ?? ?? ?? 49 B9 BE 2E DF FA A9 40 C0 48 41 B8 16 00 00 00 E9" }
+settings_sidebar_list     = { aob = "55 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 28 FE FF FF FF 4C 89 C3 48 89 CE 48 8B 0A 48 8B 42 10" }
+settings_sidebar_row      = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 66 45 89 CE 4C 89 45 70" }
+settings_sidebar_row_vtable= { aob = "0F 11 43 38 48 8B 4D 50 48 89 4B 48 48 89 43 50 48 8D 05 ?? ?? ?? ?? 48 89 43 58", rip = 19 }
+settings_sidebar_push     = { aob = "C7 85 ?? ?? ?? ?? 07 00 00 00 C6 85 ?? ?? ?? ?? 01 48 8D 8D ?? ?? ?? ?? 48 8D 95 ?? ?? ?? ?? E8 ?? ?? ?? ?? 90 48 8D 05 ?? ?? ?? ??", rip = 32 }
+settings_sidebar_clone_context= { aob = "56 83 3A 01 75 12 48 8B 42 08 F0 48 FF 00 41 B8 01 00 00 00 7F 0F EB 4D 48 8B 42 08 F0 48 FF 00 7E 43 45 31 C0 4C 8B 4A 20" }
+# The clone of a `Weak` is unchanged since 0.1.0.2208.
+settings_sidebar_clone_weak= { aob = "F2 0F 10 02 48 8B 42 08 48 83 F8 FF 74 07 F0 48 FF 40 08 7E 13 0F 13 01 0F 10 42 10 0F 11 41 10 48 89 41 08 48 89 C8 C3 0F 0B" }
+
+# The profile view (2.3.14) and the picture URL functions of the media library (2.3.8, 2.3.9).
+profile_render            = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CF 4D 89 C4 49 89 D6 48 89 CB C6 82 78 05 00 00 00" }
+picture_url_avatar        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 20 FE FF FF FF 48 89 D7 48 89 CE 4C 89 45 D8 4D 85 C9" }
+picture_url_user_banner   = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 40 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 4C 8D 75 C0 4D 89 06" }
+picture_url_guild_banner  = { aob = "55 41 57 41 56 56 57 53 48 81 EC B8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 30 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 4C 8D 75 F0" }
+picture_url_channel_icon  = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC C8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 40 FE FF FF FF 48 89 CE 4C 89 45 18 4D 85" }
+picture_url_guild_icon    = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC A8 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 20 FE FF FF FF 4C 89 CF 48 89 D3 48 89 CE 4C 8D 65 F8 4D 89 04 24 4C 8D 45 C0 4D 89 20 4C 8D 2D ?? ?? ?? ?? 4D 89 68 08 48 8D 15 ?? ?? ?? ?? 4C 8D 75 E0 4C 89 F1 E8 ?? ?? ?? ?? 4D 8B 7E 08 4D 8B 76 10 49 89 E8 4D 89 20 4D 89 68 08 48 8D 15 ?? ?? ?? ?? 48 8D 4D C0 E8 ?? ?? ?? ?? 90 8A 85 A0 00" }
+picture_url_decoration    = { aob = "41 56 56 57 53 48 83 EC 78 48 89 D7 48 89 CE 48 8B 9C 24 C0 00 00 00 4C" }
+picture_size_first        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 8D ?? ?? ?? ?? 4D 89 C4 49 89 D5 48 89 8D ?? ?? ?? ??" }
+picture_size_second       = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 66 44 0F 29 95 E0 00 00 00 66 44 0F 29 8D D0 00 00 00 66 44 0F 29 85 C0 00 00 00 66 0F 29 BD B0 00 00 00 66 0F 29 B5 A0 00 00 00 48 C7 85 ?? ?? ?? ?? FE FF FF FF 45 89 CC" }
+picture_attachment_url    = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 44 0F 29 85 ?? ?? ?? ?? 66 0F 29 BD A0 00 00 00" }
+
+# MessageLogger's reactions (2.4.11): `reaction_add` is `PUT .../reactions/{e}/@me`. 0.1.0.2498 has two
+# copies of the composer command's future that only differ in their `rel32` calls (0x0a59c9c0 and its
+# twin 0x0a9d1750, two monomorphs of one generic; both end in the same call of the reaction toggle
+# 0x0a76e182). Which of them `+:emoji:` runs through is not known statically, so both are hooked
+# (2.4.21): the step's detour only marks the thread while it runs, and the reaction detour only
+# retargets a message MessageLogger keeps after its deletion, so a step that is not `+:emoji:`
+# changes nothing. `reaction_command_step` keeps the first copy's last `rel32` unmasked,
+# `reaction_command_step_twin` the second's.
+reaction_add              = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 48 8D 45 B0 48 83 A0 44 02 00 00 00" }
+reaction_command_step     = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 C6 48 89 CB 0F B6 82 98 07 00 00 48 8D 0D ?? ?? ?? ?? 48 63 04 81 48 01 C8 48 89 95 ?? ?? ?? ?? FF E0 C6 82 99 07 00 00 00 4C 8D 05 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? 6A 07 41 59 E8 5A 17 1D 00" }
+reaction_command_step_twin = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 C6 48 89 CB 0F B6 82 98 07 00 00 48 8D 0D ?? ?? ?? ?? 48 63 04 81 48 01 C8 48 89 95 ?? ?? ?? ?? FF E0 C6 82 99 07 00 00 00 4C 8D 05 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? 6A 07 41 59 E8 CA C9 D9 FF" }
+
+# The root view and the layer host (2.3.21, 2.3.12).
+app_render                = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CF 4C 89 85 ?? ?? ?? ?? 48 89 D3 49 89 CD" }
+layer_host_render         = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 44 0F 29 A5 ?? ?? ?? ?? 44 0F 29 9D ?? ?? ?? ?? 44 0F 29 95 ?? ?? ?? ?? 44 0F 29 8D ?? ?? ?? ?? 44 0F 29 85 ?? ?? ?? ?? 0F 29 BD ?? ?? ?? ?? 0F 29 B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CC" }
+
+# GPUI's elements and PhoeCord's own blocks (2.3.14, 2.3.24). Unchanged since 0.1.0.2208, except
+# `element_style_default` (its `StyleRefinement::default` call is found through the allocation of the
+# style, 0x280 bytes, which is still its size) and the search bar's `into_any_element`, found by its
+# type name (`mana_html::hosted::search_bar::SearchBar`).
+element_div               = { aob = "55 56 57 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? ?? ?? FE FF FF FF 48 89 CE 31 C9" }
+element_push_child        = { aob = "55 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 45 ?? FE FF FF FF 48 89 D7 48 89 CE 0F 10 02 0F 10 4A ?? 0F 29 45 ?? 0F 29 4D ?? 48 8B 5D ??" }
+element_into_any          = { aob = "E8 ?? ?? ?? ?? 90 4C 8B 15 ?? ?? ?? ?? C6 45 ?? 00 4C 8D 4D ?? 48 89 D9 4C 89 FA 4D 89 F0 4C 89 E0 41 FF D2", rip = 1 }
+element_text              = { aob = "55 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 45 ?? FE FF FF FF 48 89 D7 48 89 CE 31 C9 E8 ?? ?? ?? ?? 80 38 00 0F 84 ?? ?? ?? ?? 48 8B 47 10 48 89 45 ?? 0F 10 07 0F 29 45 ??" }
+message_row_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 ?? FE FF FF FF 4C 89 CF 4D 89 C6 48 89 D3 48 89 CE 48 8B 05 ?? ?? ?? ?? 48 8B 00 48 83 C0 FE 48 83 F8 03 76 ?? 48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 84 C0 74 ?? 48 8B 0D ?? ?? ?? ?? 89 C2 E8 ?? ?? ?? ?? 84 C0 74 ?? 48 8B 15 ?? ?? ?? ?? 48 8D 42 ?? 4C 8D 45 ?? 49 C7 00 01 00 00 00 49 C7 40 08 08 00 00 00 49 83 60 10 00 49 89 40 18 4C 8D 7D ?? 4C 89 F9 E8 ?? ?? ?? ?? 49 83 3F 02 74 ?? 48 8D 55 ?? 48 8D 4D ?? E8 ?? ?? ?? ?? 90 EB ?? 48 C7 45 ?? 02 00 00 00 48 83 65 ?? 00 48 8B 45 ?? 48 89 45 ?? 48 8B 45 ?? 48 8B 4D ?? 0F 10 45 ?? 0F 29 45 ?? 48 89 45 ?? 48 89 4D ?? 80 BB ?? ?? ?? ?? 00 74 ?? 4C 89 74 24 ?? 48 89 F1 B2 03 49 89 F8 49 89 D9 E8" }
+element_style             = { aob = "48 83 EC ?? 48 8B 01 48 85 C0 74 ?? 80 78 10 00 74 ?? 48 8B 41 08 48 8B 80 10 04 00 00 48 83 C4 ?? C3" }
+element_group             = { aob = "55 56 48 83 EC ?? 48 8D 6C 24 ?? 48 C7 45 ?? FE FF FF FF 48 89 CE 49 8B 40 10 48 89 45 ?? 41 0F 10 00 0F 29 45 ?? C6 45 ?? 01 48 89 55 ?? 48 89 D1 E8 ?? ?? ?? ?? 90 48 8D 88 B8 03 00 00", rip = 50 }
+element_layout            = { aob = "48 83 EC 28 48 89 C8 0F 57 C0 0F 11 44 24 18 C7 81 08 01 00 00 02 00 00 00 C7 81 C8 01 00 00 FE FF FF FF C7 81 D0 01 00 00 FE FF FF FF C7 81 D8 01 00 00 FE FF FF FF C7 81 E0 01 00 00 FE FF FF FF C7 81 E8 01 00 00 FE FF FF FF C7 81 F0 01 00 00 FE FF FF FF C7 81 F8 01 00 00 FE FF FF FF C7 81 00 02 00 00 FE FF FF FF C7 81 08 02 00 00 FE FF FF FF C7 81 10 02 00 00 FE FF FF FF C7 81 E8 00 00 00 00 00 00 00 C7 81 18 02 00 00 FE FF FF FF C7 81 20 02 00 00 FE FF FF FF C7 81 28 02 00 00 FE FF FF FF C7 81 30 02 00 00 FE FF FF FF C7 81 98 01 00 00 FF FF FF FF C7 81 A0 01 00 00 FF FF FF FF C7 81 A8 01 00 00 FF FF FF FF C7 81 B0 01 00 00 FF FF FF FF C7 81 10 01 00 00 02 00 00 00 C7 81 18 01 00 00 02 00 00 00 C7 81 20 01 00 00 02 00 00 00 C7 81 28 01 00 00 02 00 00 00 C7 81 B8 01 00 00 FF FF FF FF C7 81 C0 01 00 00 FF FF FF FF 48 B9 FF FF 02 02 02 02 FF FF 48 89 88 70 02 00 00 C7 80 78 02 00 00 FF FF FF FF C6 80 7C 02 00 00 FF C7 80 38 02 00 00 FE FF FF FF C7 80 F0 00 00 00 00 00 00 00 C7 80 F8 00 00 00 00 00 00 00 C7 80 54 01 00 00 02 00 00 00 C7 80 50 02 00 00 00 00 00 00 C7 80 64 02 00 00 02 00 00 00 C7 80 30 01 00 00 02 00 00 00 C7 80 38 01 00 00 02 00 00 00 C7 80 40 01 00 00 02 00 00 00 C7 80 48 01 00 00 02 00 00 00 48 C7 80 D0 00 00 00 FF FF FF FF 48 C7 00 00 00 00 00 48 C7 40 10 FF FF FF FF C7 40 30 00 00 00 00 C7 40 38 02 00 00 00 C7 40 40 02 00 00 00 C7 40 58 FF FF FF FF C6 40 60 FF 0F 10 44 24 01 0F 10 4C 24 11 0F 11 40 61 0F 11 48 71 48 8B 4C 24 20 48 89 88 80 00 00 00 C7 80 88 00 00 00 00 00 00 00 C7 80 9C 00 00 00 00 00 00 00 C7 80 B0 00 00 00 02 00 00 00 66 C7 80 CC 00 00 00 FF FF C6 80 CE 00 00 00 FF C6 80 7D 02 00 00 FF C7 80 00 01 00 00 00 00 00 00 C6 80 6A 02 00 00 FF C6 80 6E 02 00 00 FF 66 C7 80 40 02 00 00 FF FF 48 83 C4 28 C3" }
+element_click             = { aob = "48 8B 83 F8 02 00 00 48 89 45 ?? 0F 10 83 E8 02 00 00 0F 29 45 ?? 48 C7 83 E8 02 00 00 00 00 00 00 48 C7 83 F0 02 00 00 08 00 00 00 48 C7 83 F8 02 00 00 00 00 00 00" }
+element_id                = { aob = "48 8B 93 88 00 00 00 80 BA 90 03 00 00 FF 74 ?? 48 81 C2 90 03 00 00 48 8D 4D ?? E8 ?? ?? ?? ??" }
+element_style_default     = { aob = "B9 80 02 00 00 BA 08 00 00 00 E8 ?? ?? ?? ?? 48 85 C0 0F 84 ?? ?? ?? ?? 48 89 85 ?? ?? ?? ?? 48 8D 8D ?? ?? ?? ?? E8 ?? ?? ?? ??", rip = 39 }
+# The client's dismiss stack (settings UI fixes, 2026-12-09), so Escape closes PhoeCord's modal
+# and not User Settings: the builder of an entry, found by its one call, and the registrar.
+dismiss_build             = { aob = "40 6A 17 41 58 41 B1 0F E8 ?? ?? ?? ??", rip = 9 }
+dismiss_register          = { aob = "48 83 EC 68 48 89 C8 4C 89 44 24 28 48 89 54 24 20 48 8D 4C 24 38 48 89 C2 45 31 C0 E8 ?? ?? ??" }
+# On this build the field is Mana's plain `TextInput` (`TextInput::new` over the same `FieldState`
+# and its `into_any_element`), not the search bar with its magnifier (settings UI fixes, 2026-12-09).
+element_input_new         = { aob = "55 41 57 41 56 56 57 53 48 83 EC 48 48 8D 6C 24 40 48 C7 45 00 FE FF FF FF 4C 89 CB 4D 89 C6 48 89 D7 48 89 CE 49 8B 11 4C 8D 7D E0 4C 89 F9 E8 ?? ?? ?? ?? 90 48 89 D9", rip = 48 }
+element_input_read        = { aob = "55 56 57 48 83 EC 40 48 8D 6C 24 40 48 C7 45 F8 FE FF FF FF 48 89 CE 48 8D 4A 50 4C 89 C2 E8 ?? ?? ?? ?? 48 8D 7D E0", rip = 31 }
+element_input_value       = { aob = "55 56 57 48 83 EC 40 48 8D 6C 24 40 48 C7 45 F8 FE FF FF FF 48 89 CE 48 8D 4A 50 4C 89 C2 E8 ?? ?? ?? ?? 48 8D 7D E0 48 89 F9 48 89 C2 E8 ?? ?? ?? ?? 90 48 89 F9", rip = 46 }
+element_input_bar         = { aob = "56 48 83 EC 20 48 89 CE 48 81 C1 88 02 00 00 E8 ?? ?? ?? ?? C7 86 F8 00 00 00 00 00 00 00 C7 86 00 01 00 00 00 00 00 00 C6 86 28 02 00 00 FE C6 86 48 02 00 00 FE C6 86 68 01 00 00 FF C6 86 80" }
+element_input_into_any    = { aob = "56 48 81 EC 70 06 00 00 48 89 CE 48 8D 4C 24 30 41 B8 F8 02 00 00 E8 ?? ?? ?? ?? C7 84 24 58 06 00 00 00 00 00 00 48 C7 84 24 28 03 00 00 02 00 00 00 48 C7 84 24 60 06 00 00 00 00 00 00 48 C7 44 24 20 00 00 00 00 C6 84 24 68 06 00 00 00 48 C7 84 24 A8 05 00 00 02 00 00 00 48 8D 05 ?? ?? ?? ?? 48 89 84 24 48 06" }
+
+# 2.4.21, the shares of buslan and meeeooooowwwwwww (ruling 2026-12-06, DECISIONS.md). First the
+# 2208 patterns that are still unique on 2498 and whose function has the same shape there
+# (difflib over instruction shapes, phoecord-recon/tools/shapecheck.py: 0.84 to 1.0; the two
+# volume ceiling sites are mid-function, `volume_user_ceiling`'s function grew, 0.66).
+composer_render           = { aob = "56 48 83 EC 30 48 89 D0 48 89 CE 80 7A 20 00 74 17 4C 89 44 24 20 48 89" }
+media_viewer_render       = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 88 09 00 00 48 8D AC 24 80 00 00 00 44 0F 29 BD F0" }
+rail_folder_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC A8 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 20 01 00 00 FE FF FF FF 4C 89 C3 49 89 D7" }
+dm_row_render             = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 68 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 E0 01 00 00 FE FF FF FF 4D 89 CF 4D 89 C6 49 89 D5 48" }
+element_image             = { aob = "55 56 57 53 48 81 EC D8 02 00 00 48 8D AC 24 80 00 00 00 48 C7 85 50 02 00 00 FE FF FF FF 48 89 D6 48 89 CB C6 85 28 02 00 00 18 4C 89 85 30 02 00 00 4C 89 8D 38 02 00 00 C6 85 20 02 00 00 02 48 89 95 48 02 00 00 48 8D 4D A0 E8 ?? ?? ?? ?? 90 0F 57 C0 0F 11 83 E8 02 00 00 0F 10 85 20 02 00 00 0F 10 8D 30 02 00 00 0F 11 83 B8 02 00 00 0F 11 8B C8 02 00 00 48 8B 85 40 02 00 00 48 89 83 D8 02 00 00 48 89 B3 E0 02 00 00 48 8D 75 A0 B9 80 02 00 00 48 89 DF F3 A4" }
+element_image_source      = { aob = "E8 ?? ?? ?? ?? 4C 8D 05 ?? ?? ?? ?? 48 8D BC 24 40 03 00 00 41 B9 0C 00 00 00 48 89 F9 48 89 C2 E8 ?? ?? ?? ??", rip = 1 }
+# #438: the image element's `into_any_element`, loading `mana_gpui::media::layout_image::ImageElement`: its frame grew
+# from 0x600 (2208) to 0x6a0 here, the 0x320-byte copy is the same; unique (`phoecord-sigs` `image element` finds the same
+# function structurally, and the loader takes that first).
+element_image_into_any    = { aob = "56 48 81 EC A0 06 00 00 48 89 CE 48 8D 4C 24 38 41 B8 20 03 00 00 E8 ?? ?? ?? ??" }
+volume_user_ceiling       = { aob = "48 89 0B 45 84 FF 0F 85 ?? ?? ?? ?? 0F 57 C9 0F 57 C0 F3 0F 5F C6 F3 0F 10 35" }
+volume_stream_ceiling     = { aob = "49 89 0E 45 84 FF 0F 85 ?? ?? ?? ?? 0F 57 C9 0F 57 C0 F3 0F 5F C6 F3 0F 10 35" }
+volume_menu_slider_call   = { aob = "4C 8D 85 ?? ?? ?? ?? F3 41 0F 11 00 48 8D 4D ?? 4C 89 FA E8" }
+volume_stream_slider_drag = { aob = "4C 89 F1 48 89 FA E8 ?? ?? ?? ?? 49 89 C6 49 89 D7 F3 0F 59 35" }
+volume_stream_slider_keys = { aob = "0F 28 F0 45 84 FF 74 ?? F3 0F 58 35 ?? ?? ?? ?? F3 0F 5D 35" }
+link_protocol_trusted     = { aob = "55 56 57 53 48 83 EC 78 48 8D 6C 24 70 48 C7 45 00 FE FF FF FF 4C 89 C6 48 89 D7 48 89 CA 48 8D 4D B8 E8 ?? ?? ?? ?? 90 48 8D 4D E8 48 89 FA 49 89 F0" }
+link_suspicious_download  = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC 80 01 00 00 48 8D AC 24 80 00 00 00 48 C7 85 F8 00 00 00 FE FF FF FF 4D 89 C1 49 89 D0 48 89 CE 48 C7 45 E0 00 00 00 00" }
+jump_rejection            = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 45 ?? FE FF FF FF 4C 89 C7 48 89 D3 48 89 CE 48 89 D1 4C 89 C2 E8 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ?? 48 8B 87 ?? ?? ?? ?? 48 8B 48 40 F0 48 FF 01" }
+last_editable_pick        = { aob = "56 48 83 EC 20 80 7A 08 00 74 04 31 C0 EB 22 48 8B 01 48 8B 32 48 83 C6 10 48 8B 00 48 8B 10 48 89 F1 E8 ?? ?? ?? ?? 89 C1 31 C0 84 C9 48 0F 45 C6 48 83 C4 20 5E C3" }
+
+# Re-found on 2498 from its own bytes (phoecord-recon/tools/sigdiff.py, viewmap.py).
+account_panel_render      = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 B8 18 19 00 00 E8 ?? ?? ?? ?? 48 29 C4 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CC 4C 89 C6 48" }
+volume_stream_slider_fill = { aob = "0F 57 C9 0F 2E C8 B9 A6 02 00 00 0F 42 C8 89 8D ?? ?? ?? ?? F3 0F 5E 05 ?? ?? ?? ??" }
+volume_engine_ceiling     = { aob = "F3 0F 10 35 ?? ?? ?? ?? EB 13 0F 57 C9 F3 0F 5F C8 F3 0F 10 35 ?? ?? ?? ?? F3 0F 5D F1 49 8D B6 68 11 00 00" }
+
+# Pass A of the 2.4.21 probe (phoecord-recon/probes/2.4.21-views/uiprobe2498.rs, 2026-12-06): the
+# entity-update dispatcher (0x1fa690) named each view when it first rendered; the closure vtable's
+# fn1 calls the render (tools/viewmap.py). composer, media viewer, rail folder, DM row, account
+# panel, profile and message row came out at the addresses above; these are new.
+channel_list_render       = { aob = "55 41 57 41 56 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CE 4C 89 C3 48 89 D7 48 89 CE 4C 8D 7D B0 4C 89 F9" }
+channel_row_render        = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CE 4C 89 C3 49 89 D7 49 89 CD 48 8D B2 B8 04 00 00" }
+member_row_render         = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 CE 4D 89 C6 49 89 D5 49 89 CC" }
+rail_tile_render          = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 C6 48 89 D3 48 89 CE 49 8B 39 48 89 D1" }
+rail_action_render        = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 CF 4C 89 C3 48 89 CE 0F 10 02 0F 29 85 ?? ?? ?? ??" }
+rail_view_render          = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 CE 4D 89 C6 49 89 D4 48 89 CB E8 ?? ?? ?? ??" }
+guild_header_render       = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 CF 4C 89 C3 48 89 CE 4C 8D 75 B8 4C 89 F1 E8 ?? ?? ?? ?? 4C 8D 05 ?? ?? ?? ?? 4C 8D 7D 68 6A 0F 41 59 4C 89 F9 4C 89 F2 E8 ?? ?? ?? ?? 41 8B 07 85 C0 0F 84 ?? ?? ?? ?? 8B 4D 6C 4C 8B 45 70 0F 10 45 78 48 8D 55 48 0F 11 42 10 89 02 89 4A 04 4C 89 42 08 48 8B 3F 48 8D 45 40 48 89 18 48 83 65 B8 00 48 89 45 68 48 89 55 70 4C 89 75 78 C6 85 ?? ?? ?? ?? 01 48 8D 05 ?? ?? ?? ?? 48 89 44 24 28 4C 89 7C 24 20 4C 8D 05 ?? ?? ?? ?? 6A 2F" }
+
+# `rail_dm_render`: 0x38adba2 by elimination (no DM tile fired in pass A): the wrapper vtable 0x12eb48a8
+# sits next to RailTileView's and RailActionView's, shape 0.82 with 2208's, no other claimant.
+rail_dm_render           = { aob = "55 41 57 41 56 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4C 89 CF 4C 89 C3 48 89 CE 48 8B 42 20 48 89 85 ?? ?? ?? ??" }
+
+# `modifier_update`: 0xd89f110 (712 bytes, shape 1.0 with 2208's). Its twin 0xd89f3e0 differs only in
+# the `jz` after `cmp eax, 0xe7`, so that rel32 is kept literal here. The modifier cache it writes moved
+# (+0xe6f on 2208, +0x18ff on 2498): the hook is off on 2498 (`layouts_adapted`).
+modifier_update           = { aob = "41 57 41 56 41 55 41 54 56 57 55 53 48 81 EC ?? ?? ?? ?? 4C 89 CF 4C 89 C3 49 89 D6 48 89 CE 4C 8B 2D ?? ?? ?? ?? B9 11 00 00 00 41 FF D5 41 89 C7 B9 12 00 00 00 41 FF D5 89 C5 B9 10 00 00 00 41 FF D5 41 89 C4 B9 5B 00 00 00 41 FF D5 66 85 C0 78 15 B9 5C 00 00 00 FF 15 ?? ?? ?? ?? 44 0F B7 E8 41 C1 ED 0F EB 03 41 B5 01 45 0F B7 FF 41 C1 EF 0F 45 0F B7 E4 41 C1 EC 0F 0F B7 ED C1 ED 0F 41 0F B7 C6 83 F8 5A 7E 23 8D 48 A5 83 F9 02 72 27 8D 88 5C FF FF FF 83 F9 02 72 1C 3D E7 00 00 00 0F 84 03 02 00 00" }
+
+# Pass B (video, title bar): `video_view_render` 0x837c9e3 and `window_chrome_render` 0x73dd2b5 are what the
+# closures of `media_viewer::video::VideoView` and `workspace::ChromeView` call; their wrapper closures
+# have the same size as on 2208 (243 and 240 bytes), the renders grew (425 to 998, 640 to 2181).
+window_chrome_render      = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 CD 4D 89 C6 49 89 D4 48 89 CB 48 81 C2 10 02 00 00" }
+video_view_render         = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 ?? ?? ?? ?? 0F 29 BD ?? ?? ?? ?? 0F 29 B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 48 8B BA 78 0A 00 00" }
+
+# `chat::typing::TypingIndicator`'s render (2.3.15), found on 2498 by name (the type is in the
+# `discord_desktop_chat` crate there; phoecord-recon/tools/viewmap.py: the closure of its cached view calls
+# it) and checked against 2208's by shape. Unique at 0x7ef3c3a; the view's flags moved to +0x3f0/+0x3f1
+# and are masked here.
+typing_render             = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 0F 29 BD ?? ?? ?? ?? 0F 29 B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 4D 89 C7 49 89 D5 8A 9A ?? ?? 00 00 0A 9A ?? ?? 00 00" }
+
+# The builder of a voice user's row under a voice channel (CallTimer's hover card, P.25), found
+# statically on 2498; no 2208 entry. Not run on Phoenix.
+voice_user_row            = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC ?? ?? ?? ?? 48 8D AC 24 80 00 00 00 48 C7 85 ?? ?? ?? ?? FE FF FF FF 48 89 95 ?? ?? ?? ?? 49 89 CF 4C 8B B5 ?? ?? ?? ?? 4C 89 85 ?? ?? ?? ?? 4C 89 8D ?? ?? ?? ??" }
+
+# The builder of a member list row, called by `member_row_render` (ForceOwnerCrown): the row item
+# it is given carries an "is owner" flag at +3, which Phoenix 0.1.0.2498 leaves 0 on every row
+# (seen live 2026-12-09, as was the crown it draws when the flag is set). Unique on 2498; no 2208
+# entry.
+member_row_build          = { aob = "55 41 57 41 56 41 55 41 54 56 57 53 B8 ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 29 C4 48 8D AC 24 80 00 00 00 66 0F 7F B5 ?? ?? ?? ?? 48 C7 85 ?? ?? ?? ?? FE FF FF FF 44 89 85" }
+
+# The avatar crop window's zoom slider (UnlockedAvatarZoom, P.56): the end of its builder, up to the call of the
+# generic range constructor (`movss xmm3, [rbx]` value, `movss xmm1` min 1.0, `movss xmm2` max 2.0, `call`). Written
+# from the 48 bytes probe v6 logged before the call (buslan, 2026-12-09; phoecord-recon
+# `re-2-3-18-viewer-2498-2026-12-08.md` §7), with the `[rbp+disp32]` and the two `rip` displacements masked. Unique
+# among the image's 34 calls of that constructor; NOT yet checked against the whole `.text` with `phoecord check`
+# (no 2498 binary at hand): the loader refuses the patch unless the two loads read exactly 1.0 and 2.0.
+avatar_crop_zoom_slider_call = { aob = "4D 68 0F 10 01 0F 10 49 10 0F 11 4D F8 0F 11 45 E8 48 8B 85 ?? ?? ?? ?? 48 89 45 E0 F3 0F 10 1B F3 0F 10 0D ?? ?? ?? ?? F3 0F 10 15 ?? ?? ?? ?? E8" }
+
+# Not in this table: `rail_items_clone`, `dm_list_ids`, `link_website_trusted` (no safe candidate) and the
+# avatar twin `avatar_render` (byte-identical copies); that hook
+# stays off on 2498 (phoecord-recon/re-2-4-21-leftovers-2026-12-06.md). The gateway and HTTP hooks come
+# from the structural locators (`phoecord check`), not from this table.
+
+# PinDMs' DM order on 2498 (found from the `dm-item` strings of `ui/sidebar/dms.rs`): the same
+# function as 2208's `dm_list_ids`, `(state, cx) -> &[u64]`, now reading the selectors model through
+# two state words at +0x830/+0x834. Same result (`Arc+0x18`/`+0x20`, empty `(8, 0)`); unique in
+# `.text` of 0.1.0.2498, its callers are the DM list's row and count code.
+dm_list_ids               = { aob = "56 57 48 83 EC 48 48 8D 42 28 8B 91 30 08 00 00 44 8B 81 34 08 00 00 48 89 C1 E8 ?? ?? ?? ?? 48 85 C0 74 ??" }

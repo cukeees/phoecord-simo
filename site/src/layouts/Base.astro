@@ -1,0 +1,148 @@
+---
+import { t, DISCORD, type Lang } from "../i18n";
+import { REPO, getRelease } from "../lib/release";
+import { page } from "../lib/links";
+import { structuredData } from "../lib/schema";
+import { generatedTokensCss } from "../lib/tokens";
+import TabIcon from "../components/TabIcon.astro";
+import "../styles/global.css";
+
+interface Props {
+  lang: Lang;
+  /** Path without the language prefix, e.g. "/plugins". */
+  path: string;
+  title?: string;
+  /** The page's own description; the site's by default. */
+  description?: string;
+  /** A class on <body>, e.g. "home". */
+  bodyClass?: string;
+  /** A page search engines leave out (404): no canonical address, no other-language twin. */
+  noindex?: boolean;
+}
+const { lang, path, title, description, bodyClass, noindex = false } = Astro.props;
+const s = t(lang);
+const other = lang === "en" ? "ru" : "en";
+const otherHref = page((other === "ru" ? "/ru" : "") + (noindex ? "/" : path));
+const link = (p: string) => page(s.prefix + p);
+const fullTitle = title ? `${title} · PhoeCord` : s.title;
+const canonical = new URL(link(path), Astro.site).href;
+const isCurrent = (p: string) => (p === "/" ? path === "/" : p === path || path.startsWith(p + "/"));
+const current = (p: string) => (isCurrent(p) ? "page" : undefined);
+const release = await getRelease();
+const jsonLd = JSON.stringify(structuredData(release.tag)).replace(/</g, "\\u003c");
+const desc = description ?? s.description;
+// The surfaces, text and flame, generated from theme.rs and assets/logo.svg at build time.
+const tokens = generatedTokensCss();
+const links = [
+  { href: "/plugins", label: s.nav.plugins },
+  { href: "/download", label: s.nav.download },
+  { href: "/wiki", label: s.nav.wiki },
+  { href: "/faq", label: s.nav.faq },
+  { href: "/credits", label: s.nav.credits },
+];
+const tabs = [
+  { href: "/", label: s.nav.home, icon: "home" },
+  { href: "/plugins", label: s.nav.plugins, icon: "plugins" },
+  { href: "/download", label: s.nav.download, icon: "download" },
+  { href: "/wiki", label: s.nav.wiki, icon: "wiki" },
+] as const;
+const langSwitch = { en: lang === "en", ru: lang === "ru" };
+---
+<!doctype html>
+<html lang={s.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <meta name="author" content="PhoeCord team" />
+    <meta name="theme-color" content="#0E0A0B" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={canonical} />
+        <link rel="alternate" hreflang="en" href={new URL(page(path), Astro.site).href} />
+        <link rel="alternate" hreflang="ru" href={new URL(page("/ru" + path), Astro.site).href} />
+      </>
+    )}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PhoeCord" />
+    <meta property="og:image" content={new URL("/social.png", Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={s.title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={jsonLd}></script>
+    <style is:inline set:html={tokens}></style>
+  </head>
+  <body class={bodyClass}>
+    <a class="skip" href="#main">{lang === "ru" ? "К содержимому" : "Skip to content"}</a>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href={link("/")} aria-label="PhoeCord">
+          <img src="/favicon.svg" alt="" width="30" height="30" />
+          <span>PhoeCord</span>
+        </a>
+        <nav class="links" aria-label={s.nav.main}>
+          {links.map((l) => <a href={link(l.href)} aria-current={current(l.href)}>{l.label}</a>)}
+          <a href={REPO} rel="noopener">{s.nav.source}</a>
+        </nav>
+        <span class="lang" role="group" aria-label={s.switchLang}>
+          {langSwitch.en ? <b aria-current="true">EN</b> : <a href={otherHref} hreflang="en" lang="en">EN</a>}
+          {langSwitch.ru ? <b aria-current="true">RU</b> : <a href={otherHref} hreflang="ru" lang="ru">RU</a>}
+        </span>
+        <details class="menu">
+          <summary>{s.nav.menu}</summary>
+          <nav class="menu-panel" aria-label={s.nav.main}>
+            {links.map((l) => <a href={link(l.href)} aria-current={current(l.href)}>{l.label}</a>)}
+            <a href={link("/about")} aria-current={current("/about")}>{s.nav.about}</a>
+            <a href={REPO} rel="noopener">{s.nav.source}</a>
+            <span class="lang" role="group" aria-label={s.switchLang}>
+              {langSwitch.en ? <b aria-current="true">EN</b> : <a href={otherHref} hreflang="en" lang="en">EN</a>}
+              {langSwitch.ru ? <b aria-current="true">RU</b> : <a href={otherHref} hreflang="ru" lang="ru">RU</a>}
+            </span>
+          </nav>
+        </details>
+        <a href={DISCORD} class="btn btn-discord btn-sm" rel="noopener">{s.nav.discord}</a>
+      </div>
+    </header>
+    <slot name="before-main" />
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div>
+          <a class="brand" href={link("/")}>
+            <img src="/favicon.svg" alt="" width="28" height="28" />
+            <span>PhoeCord</span>
+          </a>
+          <p>{s.footer.license}</p>
+          <p>{s.footer.disclaimer}</p>
+          <div class="foot-discord">
+            <p>{s.community.text}</p>
+            <a class="btn btn-light" href={DISCORD} rel="noopener">{s.community.button}</a>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="PhoeCord">
+          <a href={link("/about")}>{s.nav.about}</a>
+          {links.map((l) => <a href={link(l.href)}>{l.label}</a>)}
+          <a href={REPO} rel="noopener">GitHub</a>
+          <a href={DISCORD} rel="noopener">Discord</a>
+        </nav>
+      </div>
+    </footer>
+    <nav class="tabbar" aria-label={s.nav.main}>
+      {tabs.map((tab) => (
+        <a href={link(tab.href)} aria-current={current(tab.href)}>
+          <TabIcon name={tab.icon} />
+          <span>{tab.label}</span>
+        </a>
+      ))}
+    </nav>
+  </body>
+</html>

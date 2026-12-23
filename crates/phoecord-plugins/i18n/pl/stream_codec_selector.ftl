@@ -1,0 +1,20 @@
+# Etykiety karty ustawień
+setting-codec-video = Preferowany kodek wideo (wymaga ponownego uruchomienia klienta)
+setting-codec-fallback = Zapasowy kodek wideo
+setting-codec-audio = Preferowany kodek audio
+setting-codec-force = Oferuj tylko wybrane, gdy klient potrafi je kodować (odbiór pozostałych zostaje)
+setting-codec-video-option-auto = Automatycznie
+setting-codec-video-option-AV1 = AV1
+setting-codec-video-option-H265 = H265
+setting-codec-video-option-H264 = H264
+setting-codec-video-option-VP9 = VP9
+setting-codec-video-option-VP8 = VP8
+setting-codec-fallback-option-none = Brak
+setting-codec-fallback-option-AV1 = AV1
+setting-codec-fallback-option-H265 = H265
+setting-codec-fallback-option-H264 = H264
+setting-codec-fallback-option-VP9 = VP9
+setting-codec-fallback-option-VP8 = VP8
+setting-codec-audio-option-auto = Automatycznie
+setting-codec-audio-option-opus = Opus
+setting-codec-audio-option-G722 = G.722

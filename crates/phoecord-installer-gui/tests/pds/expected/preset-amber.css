@@ -1,0 +1,1012 @@
+/**
+ * @name Midnight Tide
+ * @description A calm, deep-sea theme with a teal glow.
+ * @author Anonymous
+ * @version 1.0.0
+ */
+
+/* ============================================================================
+ *  Midnight Tide
+ *  Generated with PDSTheme — a visual Discord theme studio.
+ *  https://github.com/PrikolProvider/PDSTheme
+ *
+ *  Install:
+ *    Vesktop  → Settings → Themes → Open Themes Folder → copy this file here.
+ *    Vencord  → Settings → Themes → Local Themes → Open Folder.
+ *  Then enable the theme in the list.
+ * ========================================================================== */
+
+
+/* ---------------------------------------------------------------------------
+ *  1. Design tokens
+ *
+ *  Discord is built on CSS variables. Overriding the variables below themes
+ *  every screen consistently — including screens the editor preview does not
+ *  show (settings, profiles, menus, modals, voice and discovery).
+ * ------------------------------------------------------------------------ */
+
+:root,
+body,
+body.theme-dark,
+body.theme-light,
+.theme-dark,
+.theme-light {
+    --pds-window: rgba(16, 12, 7, 0.880);
+    --pds-titlebar: rgba(16, 12, 7, 0.980);
+    --pds-rail: rgba(16, 12, 7, 0.920);
+    --pds-sidebar: rgba(23, 18, 10, 0.860);
+    --pds-chat: rgba(33, 26, 14, 0.860);
+    --pds-members: rgba(23, 18, 10, 0.860);
+    --pds-chat-header: rgba(33, 26, 14, 0.900);
+    --pds-server-header: rgba(23, 18, 10, 0.900);
+    --pds-user-panel: rgba(16, 12, 7, 0.960);
+    --pds-composer: rgba(34, 29, 20, 0.920);
+    --pds-bubble: rgba(35, 30, 21, 0.940);
+    --pds-bubble-hover: rgba(50, 41, 22, 1.000);
+    --pds-embed: rgba(34, 29, 20, 0.940);
+    --pds-search: rgba(247, 238, 219, 0.080);
+    --pds-selected: rgba(251, 191, 36, 0.140);
+    --pds-mention: rgba(251, 191, 36, 0.180);
+    --pds-hover: rgba(251, 191, 36, 0.080);
+    --pds-row-hover: rgba(247, 238, 219, 0.050);
+    --pds-floating: rgba(30, 25, 16, 0.940);
+    --pds-accent: #fbbf24;
+    --pds-accent-ink: #081014;
+    --pds-radius: 12px;
+    --pds-anim: 200ms;
+    --pds-glow: rgba(251, 191, 36, 0.450);
+    --font-primary: "JetBrainsMono Nerd Font", "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-display: "JetBrainsMono Nerd Font", "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-headline: "JetBrainsMono Nerd Font", "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-code: "JetBrainsMono Nerd Font", "gg mono", "Source Code Pro", Consolas, "Courier New", monospace;
+    --bg-1: #0d0a06;
+    --bg-2: #100c07;
+    --bg-3: #17120a;
+    --bg-4: #211a0e;
+    --hover: rgba(247, 238, 219, 0.060);
+    --active: rgba(251, 191, 36, 0.150);
+    --active-2: rgba(251, 191, 36, 0.240);
+    --message-hover: rgba(247, 238, 219, 0.040);
+    --mention: linear-gradient(90deg, rgba(251, 191, 36, 0.160), transparent 72%);
+    --mention-hover: linear-gradient(90deg, rgba(251, 191, 36, 0.220), transparent 72%);
+    --reply: linear-gradient(90deg, rgba(247, 238, 219, 0.075), transparent 72%);
+    --reply-hover: linear-gradient(90deg, rgba(247, 238, 219, 0.110), transparent 72%);
+    --text-0: #081014;
+    --text-1: #f7eedb;
+    --text-2: #f7eedb;
+    --text-3: #f7eedb;
+    --text-4: #b4a385;
+    --text-5: #766a55;
+    --accent-1: #fbbf24;
+    --accent-2: #fbbf24;
+    --accent-3: #fbbf24;
+    --accent-4: #e2ac20;
+    --accent-5: #c9991d;
+    --accent-new: #fbbf24;
+    --border-light: rgba(247, 238, 219, 0.045);
+    --border: rgba(247, 238, 219, 0.075);
+    --border-hover: rgba(251, 191, 36, 0.340);
+    --button-border: rgba(251, 191, 36, 0.400);
+    --online: #3ddc97;
+    --dnd: #ff6b81;
+    --idle: #f5c66b;
+    --streaming: #b18cff;
+    --offline: #83765f;
+    --background-primary: rgba(33, 26, 14, 0.860);
+    --background-secondary: rgba(23, 18, 10, 0.860);
+    --background-secondary-alt: rgba(16, 12, 7, 0.920);
+    --background-tertiary: rgba(16, 12, 7, 0.920);
+    --background-accent: rgba(251, 191, 36, 0.160);
+    --background-floating: rgba(30, 25, 16, 0.940);
+    --background-mobile-primary: rgba(33, 26, 14, 0.860);
+    --background-mobile-secondary: rgba(23, 18, 10, 0.860);
+    --background-nested-floating: rgba(30, 25, 16, 0.940);
+    --background-message-hover: rgba(247, 238, 219, 0.040);
+    --background-modifier-hover: rgba(247, 238, 219, 0.060);
+    --background-modifier-active: rgba(251, 191, 36, 0.140);
+    --background-modifier-selected: rgba(251, 191, 36, 0.140);
+    --background-modifier-accent: rgba(247, 238, 219, 0.075);
+    --background-modifier-border: rgba(247, 238, 219, 0.075);
+    --background-modifier-cover: rgba(0, 0, 0, 0.72);
+    --channeltextarea-background: rgba(34, 29, 20, 0.920);
+    --input-background: rgba(34, 29, 20, 0.920);
+    --bg-overlay-app-frame: rgba(16, 12, 7, 0.880);
+    --bg-overlay-chat: rgba(33, 26, 14, 0.860);
+    --bg-overlay-home: rgba(33, 26, 14, 0.860);
+    --bg-overlay-home-card: rgba(23, 18, 10, 0.860);
+    --bg-overlay-floating: rgba(30, 25, 16, 0.940);
+    --home-background: rgba(33, 26, 14, 0.860);
+    --home-card-background: rgba(23, 18, 10, 0.860);
+    --background-base-lowest: rgba(16, 12, 7, 0.920);
+    --background-base-lower: rgba(23, 18, 10, 0.860);
+    --background-base-low: rgba(33, 26, 14, 0.860);
+    --background-base-high: rgba(31, 26, 17, 0.960);
+    --background-base-higher: rgba(31, 26, 17, 0.960);
+    --background-base-highest: rgba(30, 25, 16, 0.940);
+    --bg-base-primary: rgba(33, 26, 14, 0.860);
+    --bg-base-secondary: rgba(23, 18, 10, 0.860);
+    --bg-base-tertiary: rgba(16, 12, 7, 0.920);
+    --background-surface-high: rgba(31, 26, 17, 0.960);
+    --background-surface-higher: rgba(31, 26, 17, 0.960);
+    --background-surface-highest: rgba(30, 25, 16, 0.940);
+    --app-frame-background: rgba(16, 12, 7, 0.880);
+    --app-frame-border: rgba(247, 238, 219, 0.045);
+    --chat-background-default: rgba(33, 26, 14, 0.860);
+    --card-background-default: rgba(31, 26, 17, 0.960);
+    --card-secondary-bg: rgba(16, 12, 7, 0.920);
+    --background-code: rgba(19, 15, 8, 1.000);
+    --background-code-addition: rgba(61, 220, 151, 0.160);
+    --background-code-deletion: rgba(255, 107, 129, 0.160);
+    --embed-background: rgba(34, 29, 20, 0.940);
+    --input-background-default: rgba(34, 29, 20, 0.920);
+    --input-text-default: #f7eedb;
+    --input-placeholder-text-default: #766a55;
+    --modal-background: rgba(30, 25, 16, 0.940);
+    --modal-footer-background: rgba(23, 18, 10, 0.860);
+    --background-scrim: rgba(0, 0, 0, 0.72);
+    --background-scrim-lightbox: rgba(0, 0, 0, 0.90);
+    --background-mod-muted: rgba(247, 238, 219, 0.060);
+    --background-mod-normal: rgba(23, 18, 10, 0.860);
+    --background-mod-strong: rgba(16, 12, 7, 0.920);
+    --background-mod-subtle: rgba(247, 238, 219, 0.040);
+    --bg-surface-overlay-tmp: rgba(30, 25, 16, 0.940);
+    --bg-surface-raised: rgba(30, 25, 16, 0.940);
+    --user-profile-overlay-background: rgba(30, 25, 16, 0.940);
+    --user-profile-overlay-background-hover: rgba(247, 238, 219, 0.060);
+    --user-profile-toolbar-background: rgba(23, 18, 10, 0.860);
+    --user-profile-toolbar-border: rgba(247, 238, 219, 0.075);
+    --user-profile-border: rgba(247, 238, 219, 0.075);
+    --user-profile-background-hover: rgba(247, 238, 219, 0.060);
+    --user-profile-note-background-focus: rgba(33, 26, 14, 0.860);
+    --profile-gradient-overlay: rgba(251, 191, 36, 0.100);
+    --profile-gradient-section-box: rgba(247, 238, 219, 0.040);
+    --text-normal: #f7eedb;
+    --text-muted: #b4a385;
+    --text-default: #f7eedb;
+    --text-strong: #f7eedb;
+    --text-subtle: #b4a385;
+    --text-link: #fbbf24;
+    --text-brand: #fbbf24;
+    --text-invert: #081014;
+    --header-primary: #f7eedb;
+    --header-secondary: #b4a385;
+    --channels-default: #b4a385;
+    --channel-icon: #b4a385;
+    --chat-text-muted: #766a55;
+    --interactive-normal: #b4a385;
+    --interactive-hover: #f7eedb;
+    --interactive-active: #f7eedb;
+    --interactive-muted: rgba(247, 238, 219, 0.350);
+    --interactive-background-active: rgba(251, 191, 36, 0.160);
+    --interactive-background-hover: rgba(247, 238, 219, 0.060);
+    --interactive-background-selected: rgba(251, 191, 36, 0.140);
+    --interactive-icon-default: #b4a385;
+    --interactive-icon-hover: #f7eedb;
+    --interactive-icon-active: #f7eedb;
+    --interactive-text-default: #b4a385;
+    --interactive-text-hover: #f7eedb;
+    --interactive-text-active: #f7eedb;
+    --icon-default: #b4a385;
+    --icon-muted: #766a55;
+    --icon-strong: #f7eedb;
+    --icon-subtle: #b4a385;
+    --icon-link: #fbbf24;
+    --icon-invert: #081014;
+    --icon-status-online: var(--online);
+    --icon-status-idle: var(--idle);
+    --icon-status-dnd: var(--dnd);
+    --icon-status-offline: var(--offline);
+    --white: #f7eedb;
+    --white-500: #f7eedb;
+    --mention-background: rgba(251, 191, 36, 0.140);
+    --mention-foreground: #fbbf24;
+    --message-background-hover: rgba(247, 238, 219, 0.040);
+    --message-highlight-background-default: var(--reply);
+    --message-highlight-background-hover: var(--reply-hover);
+    --message-mentioned-background-default: var(--mention);
+    --message-mentioned-background-hover: var(--mention-hover);
+    --message-reacted-background-default: rgba(251, 191, 36, 0.160);
+    --message-reacted-text-default: #f7eedb;
+    --message-automod-background-default: rgba(245, 198, 107, 0.140);
+    --message-automod-background-hover: rgba(245, 198, 107, 0.200);
+    --reaction-background-default: rgba(247, 238, 219, 0.055);
+    --reaction-background-hover: rgba(251, 191, 36, 0.140);
+    --reaction-background-active: rgba(251, 191, 36, 0.180);
+    --reaction-background-reacted-default: rgba(251, 191, 36, 0.160);
+    --reaction-background-reacted-hover: rgba(251, 191, 36, 0.240);
+    --reaction-border-default: transparent;
+    --reaction-border-hover: rgba(251, 191, 36, 0.300);
+    --reaction-border-active: rgba(251, 191, 36, 0.400);
+    --reaction-border-reacted-default: rgba(251, 191, 36, 0.400);
+    --reaction-text-default: #f7eedb;
+    --reaction-text-hover: #f7eedb;
+    --reaction-text-active: #f7eedb;
+    --reaction-text-reacted-default: #f7eedb;
+    --switch-background-default: rgba(247, 238, 219, 0.100);
+    --switch-background-hover: rgba(247, 238, 219, 0.150);
+    --switch-background-active: rgba(247, 238, 219, 0.150);
+    --switch-background-selected-default: #fbbf24;
+    --switch-background-selected-hover: #e2ac20;
+    --switch-border-default: rgba(247, 238, 219, 0.075);
+    --switch-border-hover: rgba(247, 238, 219, 0.140);
+    --switch-border-selected-default: transparent;
+    --switch-border-selected-hover: transparent;
+    --switch-thumb-background-default: #f7eedb;
+    --switch-thumb-background-selected-default: #081014;
+    --radio-background-default: rgba(247, 238, 219, 0.060);
+    --radio-background-hover: rgba(247, 238, 219, 0.100);
+    --radio-background-active: rgba(251, 191, 36, 0.180);
+    --radio-background-selected-default: #fbbf24;
+    --radio-background-selected-hover: #e2ac20;
+    --radio-border-default: rgba(247, 238, 219, 0.075);
+    --radio-border-hover: rgba(247, 238, 219, 0.220);
+    --radio-border-active: #fbbf24;
+    --radio-border-selected-default: transparent;
+    --radio-border-selected-hover: transparent;
+    --checkbox-background-default: rgba(247, 238, 219, 0.060);
+    --checkbox-background-hover: rgba(247, 238, 219, 0.100);
+    --checkbox-background-active: rgba(251, 191, 36, 0.180);
+    --checkbox-background-selected-default: #fbbf24;
+    --checkbox-background-selected-hover: #e2ac20;
+    --checkbox-border-default: rgba(247, 238, 219, 0.075);
+    --checkbox-border-hover: rgba(247, 238, 219, 0.220);
+    --checkbox-border-active: #fbbf24;
+    --checkbox-border-selected-default: transparent;
+    --checkbox-border-selected-hover: transparent;
+    --checkbox-icon-active: #081014;
+    --slider-track-background: rgba(247, 238, 219, 0.120);
+    --border-focus: #fbbf24;
+    --border-muted: rgba(247, 238, 219, 0.045);
+    --border-normal: rgba(247, 238, 219, 0.075);
+    --border-strong: rgba(247, 238, 219, 0.140);
+    --border-subtle: rgba(247, 238, 219, 0.045);
+    --input-border-default: rgba(247, 238, 219, 0.075);
+    --input-border-hover: rgba(247, 238, 219, 0.200);
+    --input-border-active: #fbbf24;
+    --input-border-error-default: #ff6b81;
+    --textbox-markdown-syntax: #b4a385;
+    --brand-experiment: #fbbf24;
+    --brand-experiment-360: #fbbf24;
+    --brand-experiment-500: #fbbf24;
+    --brand-experiment-560: #dda820;
+    --brand-experiment-600: #bf911b;
+    --brand-260: #fde29c;
+    --brand-360: #fcce59;
+    --brand-500: #fbbf24;
+    --brand-560: #dda820;
+    --brand-600: #bf911b;
+    --blurple-50: #fbbf24;
+    --control-brand-foreground: #fbbf24;
+    --control-brand-foreground-new: #fbbf24;
+    --background-brand: #fbbf24;
+    --logo-primary: #fbbf24;
+    --scrollbar-thin-thumb: rgba(251, 191, 36, 0.500);
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: rgba(251, 191, 36, 0.500);
+    --scrollbar-auto-track: transparent;
+    --scrollbar-auto-scrollbar-background: transparent;
+    --scrollbar-auto-scrollbar-color-thumb: rgba(251, 191, 36, 0.500);
+    --scrollbar-auto-scrollbar-color-track: transparent;
+    --status-online: var(--online);
+    --status-positive: var(--online);
+    --status-positive-background: var(--online);
+    --status-danger: var(--dnd);
+    --status-warning: var(--idle);
+    --status-warning-background: var(--idle);
+    --status-speaking: var(--online);
+    --text-status-online: var(--online);
+    --text-status-idle: var(--idle);
+    --text-status-dnd: var(--dnd);
+    --text-status-offline: var(--offline);
+    --background-feedback-positive: rgba(61, 220, 151, 0.160);
+    --background-feedback-info: rgba(124, 184, 255, 0.160);
+    --background-feedback-warning: rgba(245, 198, 107, 0.160);
+    --background-feedback-critical: rgba(255, 107, 129, 0.160);
+    --background-feedback-notification: #fbbf24;
+    --text-feedback-positive: #3ddc97;
+    --text-feedback-info: #7cb8ff;
+    --text-feedback-warning: #f5c66b;
+    --text-feedback-critical: #ff6b81;
+    --icon-feedback-positive: #3ddc97;
+    --icon-feedback-info: #7cb8ff;
+    --icon-feedback-warning: #f5c66b;
+    --icon-feedback-critical: #ff6b81;
+    --border-feedback-positive: rgba(61, 220, 151, 0.320);
+    --border-feedback-info: rgba(124, 184, 255, 0.320);
+    --border-feedback-warning: rgba(245, 198, 107, 0.320);
+    --border-feedback-critical: rgba(255, 107, 129, 0.320);
+    --notice-background-info: rgba(124, 184, 255, 0.200);
+    --notice-background-positive: rgba(61, 220, 151, 0.200);
+    --notice-background-warning: rgba(245, 198, 107, 0.200);
+    --notice-background-critical: rgba(255, 107, 129, 0.200);
+    --badge-background-default: #fbbf24;
+    --badge-text-default: #081014;
+    --badge-notification-background: #fbbf24;
+    --badge-expressive-background-default: #fbbf24;
+    --badge-expressive-text-default: #081014;
+    --gradient-progress-pill-background: rgba(251, 191, 36, 0.300);
+    --progressbar-indicator-background: #fbbf24;
+    --progressbar-track-background: rgba(247, 238, 219, 0.100);
+    --polls-victor-fill: rgba(61, 220, 151, 0.200);
+    --polls-voted-fill: rgba(251, 191, 36, 0.220);
+    --polls-normal-image-background: rgba(247, 238, 219, 0.080);
+    --spoiler-hidden-background: rgba(247, 238, 219, 0.100);
+    --spoiler-hidden-background-hover: rgba(247, 238, 219, 0.180);
+    --spoiler-revealed-background: rgba(247, 238, 219, 0.045);
+    --control-secondary-background-default: rgba(247, 238, 219, 0.060);
+    --control-secondary-background-hover: rgba(247, 238, 219, 0.100);
+    --control-secondary-background-active: rgba(247, 238, 219, 0.140);
+    --control-secondary-text-default: #f7eedb;
+    --control-secondary-text-hover: #f7eedb;
+    --control-secondary-text-active: #f7eedb;
+    --control-secondary-icon-default: #b4a385;
+    --control-secondary-icon-hover: #f7eedb;
+    --control-secondary-icon-active: #f7eedb;
+    --control-secondary-border-default: rgba(247, 238, 219, 0.075);
+    --control-secondary-border-hover: rgba(247, 238, 219, 0.180);
+    --control-secondary-border-active: rgba(247, 238, 219, 0.240);
+    --control-icon-only-background-hover: rgba(247, 238, 219, 0.060);
+    --control-icon-only-background-active: rgba(247, 238, 219, 0.100);
+    --control-icon-only-icon-default: #b4a385;
+    --control-icon-only-icon-hover: #f7eedb;
+    --control-icon-only-icon-active: #f7eedb;
+    --control-primary-background-default: transparent;
+    --control-primary-background-hover: rgba(251, 191, 36, 0.100);
+    --control-primary-background-active: rgba(251, 191, 36, 0.180);
+    --control-primary-border-default: #fbbf24;
+    --control-primary-border-hover: #fbbf24;
+    --control-primary-border-active: #fbbf24;
+    --control-primary-text-default: #fbbf24;
+    --control-primary-text-hover: #fbbf24;
+    --control-primary-text-active: #fbbf24;
+    --control-primary-icon-default: #fbbf24;
+    --control-primary-icon-hover: #fbbf24;
+    --control-primary-icon-active: #fbbf24;
+    --redesign-button-primary-background: transparent;
+    --redesign-button-primary-pressed-background: rgba(251, 191, 36, 0.180);
+    --redesign-button-primary-text: #fbbf24;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  2. Typography
+ * ------------------------------------------------------------------------ */
+
+html,
+body,
+#app-mount,
+[class^="appMount_"],
+[class*=" appMount_"] {
+    font-family: var(--font-primary) !important;
+}
+
+body {
+    font-size: 15px;
+}
+
+[class^="messageContent_"],
+[class*=" messageContent_"],
+[class^="markup_"],
+[class*=" markup_"],
+[class^="slateTextArea_"],
+[class*=" slateTextArea_"],
+[class^="editor_"],
+[class*=" editor_"],
+textarea,
+input {
+    font-family: var(--font-primary) !important;
+    letter-spacing: 0.0px;
+}
+
+[class^="messageContent_"],
+[class*=" messageContent_"],
+[class^="markup_"],
+[class*=" markup_"] {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.48;
+}
+
+pre,
+code,
+[class^="codeBlock_"],
+[class*=" codeBlock_"],
+[class^="codeLine_"],
+[class*=" codeLine_"],
+[class^="inlineCode_"],
+[class*=" inlineCode_"] {
+    font-family: var(--font-code) !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  3. Background
+ * ------------------------------------------------------------------------ */
+
+html,
+body {
+    background: linear-gradient(135deg, #3a2a0c, #100c07) fixed !important;
+    background-color: #100c07 !important;
+}
+
+/* Let the wallpaper / gradient behind the app show through the shell. */
+html,
+body,
+#app-mount,
+#app-mount > div,
+[class^="app_"],
+[class*=" app_"],
+[class^="appAsidePanelWrapper_"],
+[class*=" appAsidePanelWrapper_"],
+[class^="appMount_"],
+[class*=" appMount_"],
+[class^="bg_"],
+[class*=" bg_"] {
+    background-color: transparent !important;
+}
+
+#app-mount {
+    background: transparent !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  4. Structural panels
+ *
+ *  Direct selectors guarantee panel separation even when Discord adds new
+ *  nested wrappers around the same semantic regions.
+ * ------------------------------------------------------------------------ */
+
+/* Server rail */
+[class^="guilds_"],
+[class*=" guilds_"],
+nav[class^="guilds"],
+nav[class*=" guilds"] {
+    background: rgba(16, 12, 7, 0.920) !important;
+    background-color: rgba(16, 12, 7, 0.920) !important;
+    border-right: 1px solid rgba(247, 238, 219, 0.045) !important;
+}
+
+/* Channel sidebar, DM list and settings sidebar */
+[class^="sidebarList_"],
+[class*=" sidebarList_"],
+[class^="sidebar_"],
+[class*=" sidebar_"],
+[class^="privateChannels_"],
+[class*=" privateChannels_"] {
+    background: rgba(23, 18, 10, 0.860) !important;
+    background-color: rgba(23, 18, 10, 0.860) !important;
+}
+
+[class^="sidebarList_"],
+[class*=" sidebarList_"] {
+    border-right: 1px solid rgba(247, 238, 219, 0.045) !important;
+}
+
+/* Chat */
+[class^="chatContent_"],
+[class*=" chatContent_"],
+main[class^="chatContent_"] {
+    background: rgba(33, 26, 14, 0.860) !important;
+    background-color: rgba(33, 26, 14, 0.860) !important;
+}
+
+/* Chat titlebar */
+[class^="subtitleContainer_"],
+[class*=" subtitleContainer_"] {
+    background: rgba(33, 26, 14, 0.900) !important;
+    background-color: rgba(33, 26, 14, 0.900) !important;
+    border-bottom: 1px solid rgba(247, 238, 219, 0.045) !important;
+}
+
+/* Server name header above the channel list */
+[class^="sidebarList_"] [class^="header_"],
+[class*=" sidebarList_"] [class^="header_"] {
+    background: rgba(23, 18, 10, 0.900) !important;
+    background-color: rgba(23, 18, 10, 0.900) !important;
+}
+
+/* Member list */
+[class^="members_"],
+[class*=" members_"],
+[class^="membersWrap_"],
+[class*=" membersWrap_"],
+.chat_z_gUBg > .container_86es0b,
+[class^="chatContent_"] ~ [class^="membersWrap_"] {
+    background: rgba(23, 18, 10, 0.860) !important;
+    background-color: rgba(23, 18, 10, 0.860) !important;
+}
+
+[class^="membersWrap_"],
+[class*=" membersWrap_"],
+[class^="members_"],
+[class*=" members_"] {
+    border-left: 1px solid rgba(247, 238, 219, 0.045) !important;
+}
+
+/* User panel (bottom of the channel sidebar) */
+[class^="panels_"],
+[class*=" panels_"] {
+    background: rgba(16, 12, 7, 0.960) !important;
+    background-color: rgba(16, 12, 7, 0.960) !important;
+    border-top: 1px solid rgba(247, 238, 219, 0.045) !important;
+    border-radius: calc(var(--pds-radius) * 0.75) !important;
+}
+
+/* Message composer */
+[class^="channelTextArea_"],
+[class*=" channelTextArea_"],
+[class^="channelTextArea"],
+[class*=" channelTextArea"] {
+    background: rgba(34, 29, 20, 0.920) !important;
+    background-color: rgba(34, 29, 20, 0.920) !important;
+    border: 1px solid rgba(247, 238, 219, 0.045) !important;
+    border-radius: calc(var(--pds-radius) * 0.80) !important;
+}
+
+[class^="form_"],
+[class*=" form_"],
+[class^="themedBackground_"],
+[class*=" themedBackground_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Search bars */
+[class^="searchBar_"],
+[class*=" searchBar_"],
+[class^="searchBar"],
+[class*=" searchBar"] {
+    background: rgba(247, 238, 219, 0.080) !important;
+    background-color: rgba(247, 238, 219, 0.080) !important;
+    border-radius: calc(var(--pds-radius) * 0.65) !important;
+}
+
+/* Titlebar (Vesktop / Discord desktop) */
+[class^="titleBar_"],
+[class*=" titleBar_"],
+[class^="typeWindows_"],
+[class*=" typeWindows_"] {
+    background: rgba(16, 12, 7, 0.980) !important;
+    background-color: rgba(16, 12, 7, 0.980) !important;
+    border-bottom: 1px solid rgba(247, 238, 219, 0.045) !important;
+}
+
+/* Settings */
+[class^="standardSidebarView_"],
+[class*=" standardSidebarView_"] {
+    background: transparent !important;
+}
+
+[class^="sidebarRegion_"],
+[class*=" sidebarRegion_"] {
+    background: rgba(23, 18, 10, 0.860) !important;
+}
+
+[class^="contentRegion_"],
+[class*=" contentRegion_"],
+[class^="contentRegionScroller_"],
+[class*=" contentRegionScroller_"] {
+    background: rgba(33, 26, 14, 0.860) !important;
+}
+
+/* Keep inner scrollers and wrappers transparent so panel colours show. */
+[class^="sidebarList_"] [class^="scroller_"],
+[class*=" sidebarList_"] [class^="scroller_"],
+[class^="privateChannels_"] [class^="scroller_"],
+[class*=" privateChannels_"] [class^="scroller_"],
+[class^="members_"] [class^="scroller_"],
+[class*=" members_"] [class^="scroller_"],
+[class^="chatContent_"] [class^="scroller_"],
+[class*=" chatContent_"] [class^="scroller_"],
+[class^="guilds_"] [class^="scroller_"],
+[class*=" guilds_"] [class^="scroller_"],
+[class^="typing_"],
+[class*=" typing_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  5. Glass
+ * ------------------------------------------------------------------------ */
+
+/* Frosted panels — blur the wallpaper behind translucent surfaces. */
+[class^="sidebar_"],
+[class*=" sidebar_"],
+[class^="sidebarList_"],
+[class*=" sidebarList_"],
+[class^="members_"],
+[class*=" members_"],
+[class^="membersWrap_"],
+[class*=" membersWrap_"],
+[class^="channelTextArea_"],
+[class*=" channelTextArea_"],
+[class^="panels_"],
+[class*=" panels_"],
+[class^="subtitleContainer_"],
+[class*=" subtitleContainer_"],
+[class^="titleBar_"],
+[class*=" titleBar_"],
+[class^="standardSidebarView_"],
+[class*=" standardSidebarView_"] {
+    backdrop-filter: blur(14px) saturate(1.08);
+    -webkit-backdrop-filter: blur(14px) saturate(1.08);
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  6. Shapes
+ * ------------------------------------------------------------------------ */
+
+:root,
+body,
+.theme-dark,
+.theme-light {
+    --radius-xs: 4px;
+    --radius-sm: 7px;
+    --radius-md: 12px;
+    --radius-lg: 14px;
+    --radius-xl: 18px;
+    --radius-round: 9999px;
+}
+
+button,
+[class^="button_"],
+[class*=" button_"],
+[class^="lookFilled_"],
+[class*=" lookFilled_"],
+[class^="lookOutlined_"],
+[class*=" lookOutlined_"],
+[class^="barButton_"],
+[class*=" barButton_"],
+[class^="actionButton_"],
+[class*=" actionButton_"] {
+    border-radius: var(--pds-radius) !important;
+}
+
+[class^="card_"],
+[class*=" card_"],
+[class^="modal_"],
+[class*=" modal_"],
+[class^="popout_"],
+[class*=" popout_"],
+[class^="menu_"],
+[class*=" menu_"],
+[class^="embedWrapper_"],
+[class*=" embedWrapper_"],
+[class^="userPopout_"],
+[class*=" userPopout_"] {
+    border-radius: calc(var(--pds-radius) + 4px) !important;
+}
+
+[class^="channelTextArea_"],
+[class*=" channelTextArea_"],
+[class^="textArea_"],
+[class*=" textArea_"],
+[class^="searchBar_"],
+[class*=" searchBar_"],
+[class^="input_"],
+[class*=" input_"],
+[class^="scrollableContainer_"],
+[class*=" scrollableContainer_"] {
+    border-radius: calc(var(--pds-radius) * 0.75) !important;
+}
+
+[class^="avatar_"],
+[class*=" avatar_"],
+img[class^="avatar_"],
+img[class*=" avatar_"] {
+    border-radius: 32% !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  7. Buttons
+ * ------------------------------------------------------------------------ */
+
+[class*="lookFilled"][class*="colorBrand"], [class*="lookFilled"][class*="colorGreen"], [class*="lookFilled"][class*="colorRed"] {
+    background-color: transparent !important;
+    box-shadow: inset 0 0 0 1px #fbbf24 !important;
+    color: #fbbf24 !important;
+}
+
+[class*="lookFilled"][class*="colorBrand"], [class*="lookFilled"][class*="colorGreen"], [class*="lookFilled"][class*="colorRed"]:hover {
+    background-color: rgba(251, 191, 36, 0.100) !important;
+}
+
+[class*="lookFilled"][class*="colorBrand"], [class*="lookFilled"][class*="colorGreen"], [class*="lookFilled"][class*="colorRed"]:active {
+    background-color: rgba(251, 191, 36, 0.180) !important;
+}
+
+[class*="lookFilled"][class*="colorBrand"]:hover {
+    box-shadow: 0 0 22px rgba(251, 191, 36, 0.420) !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  8. Messages
+ * ------------------------------------------------------------------------ */
+
+/* Chat bubbles — mirrors the PDSTheme preview. */
+[class^="message_"], [class*=" message_"] {
+    background-color: var(--pds-bubble) !important;
+    border-radius: var(--pds-radius) !important;
+    margin: 2px 10px 2px 8px !important;
+    padding: 5px 12px 5px 10px !important;
+    box-shadow: none !important;
+    position: relative;
+}
+
+[class^="message_"], [class*=" message_"]:hover {
+    background-color: var(--pds-bubble-hover) !important;
+}
+
+li[id^="chat-messages-"],
+[class^="messageListItem_"],
+[class*=" messageListItem_"] {
+    margin: 1px 0 !important;
+}
+
+/* Mentions, replies and links */
+[class^="mention_"],
+[class*=" mention_"] {
+    background-color: var(--mention-background) !important;
+    color: var(--mention-foreground) !important;
+    border-radius: calc(var(--pds-radius) * 0.45);
+}
+
+[class^="mention_"]:hover,
+[class*=" mention_"]:hover {
+    background-color: rgba(251, 191, 36, 0.300) !important;
+}
+
+[class^="mentioned_"],
+[class*=" mentioned_"] {
+    background: var(--mention) !important;
+    background-color: transparent !important;
+}
+
+[class^="replying_"],
+[class*=" replying_"] {
+    background: var(--reply) !important;
+    background-color: transparent !important;
+}
+
+[class^="mentioned_"]::before,
+[class*=" mentioned_"]::before,
+[class^="replying_"]::before,
+[class*=" replying_"]::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(var(--radius-sm) / 2);
+    bottom: calc(var(--radius-sm) / 2);
+    width: 3px;
+    border-radius: 3px;
+    background: #fbbf24;
+}
+
+a,
+[class^="link_"],
+[class*=" link_"] {
+    color: #fbbf24 !important;
+}
+
+/* Reactions */
+[class^="reaction_"],
+[class*=" reaction_"] {
+    background-color: var(--reaction-background-default) !important;
+    border: 1px solid var(--reaction-border-default) !important;
+    border-radius: calc(var(--pds-radius) * 0.60) !important;
+}
+
+[class^="reaction_"]:hover,
+[class*=" reaction_"]:hover {
+    background-color: var(--reaction-background-hover) !important;
+    border-color: var(--reaction-border-hover) !important;
+}
+
+[class^="reaction_"][class*="reactionMe_"],
+[class*=" reaction_"][class*="reactionMe_"] {
+    background-color: var(--reaction-background-reacted-default) !important;
+    border-color: var(--reaction-border-reacted-default) !important;
+}
+
+/* Embeds */
+[class^="embedFull_"],
+[class*=" embedFull_"],
+[class^="embedWrapper_"],
+[class*=" embedWrapper_"] {
+    background: var(--embed-background) !important;
+    border-left: 4px solid #fbbf24 !important;
+    border-radius: calc(var(--pds-radius) * 0.75) !important;
+}
+
+/* Selected / hovered rows in channel and member lists */
+[class^="modeSelected_"],
+[class*=" modeSelected_"] {
+    background-color: var(--pds-selected) !important;
+    border-radius: calc(var(--pds-radius) * 0.55) !important;
+}
+
+[class^="modeSelected_"] [class^="name_"],
+[class*=" modeSelected_"] [class^="name_"],
+[class^="modeSelected_"] [class^="channelName_"],
+[class*=" modeSelected_"] [class^="channelName_"] {
+    color: #fbbf24 !important;
+}
+
+/* Typing dots and tiny chrome details */
+[class^="typingDots_"] span,
+[class*=" typingDots_"] span {
+    background-color: #b4a385 !important;
+}
+
+[class^="newMessagesBar_"],
+[class*=" newMessagesBar_"],
+[class^="barBase_"],
+[class*=" barBase_"] {
+    background: #fbbf24 !important;
+    color: #081014 !important;
+    border-radius: calc(var(--pds-radius) * 0.55) !important;
+}
+
+[class^="divider_"],
+[class*=" divider_"] {
+    border-color: #fbbf24 !important;
+}
+
+/* Avoid leftover chips behind usernames and headers in some builds. */
+[class^="username_"],
+[class*=" username_"],
+[class^="headerText_"],
+[class*=" headerText_"],
+[class^="nameTag_"],
+[class*=" nameTag_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  9. Scrollbars
+ * ------------------------------------------------------------------------ */
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(251, 191, 36, 0.450);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fbbf24;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  10. Motion
+ * ------------------------------------------------------------------------ */
+
+button,
+a,
+[class^="button_"],
+[class*=" button_"],
+[class^="link_"],
+[class*=" link_"],
+[class^="menuItem_"],
+[class*=" menuItem_"],
+[class^="reaction_"],
+[class*=" reaction_"],
+[class^="message_"],
+[class*=" message_"],
+[class^="lookFilled_"],
+[class*=" lookFilled_"],
+[class^="lookOutlined_"],
+[class*=" lookOutlined_"] {
+    transition:
+        background-color var(--pds-anim) ease,
+        color var(--pds-anim) ease,
+        border-color var(--pds-anim) ease,
+        box-shadow var(--pds-anim) ease,
+        opacity var(--pds-anim) ease;
+}
+
+/* A tiny lift on icon buttons keeps the UI tactile without moving layout. */
+[class^="button_"]:hover,
+[class*=" button_"]:hover {
+    filter: brightness(1.04);
+}
+
+[class^="button_"]:active,
+[class*=" button_"]:active {
+    filter: brightness(0.96);
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  11. Menus, modals and popouts
+ * ------------------------------------------------------------------------ */
+
+[class^="menu_"],
+[class*=" menu_"],
+[class^="popout_"],
+[class*=" popout_"],
+[class^="tooltip_"],
+[class*=" tooltip_"],
+[class^="modal_"],
+[class*=" modal_"] {
+    background: var(--background-floating) !important;
+    background-color: var(--background-floating) !important;
+    border: 1px solid rgba(247, 238, 219, 0.075) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45) !important;
+}
+
+[class^="menuItem_"],
+[class*=" menuItem_"] {
+    color: #f7eedb !important;
+    border-radius: calc(var(--pds-radius) * 0.45) !important;
+}
+
+[class^="menuItem_"]:hover,
+[class*=" menuItem_"]:hover,
+[class^="menuItem_"]:focus,
+[class*=" menuItem_"]:focus {
+    background-color: var(--background-modifier-hover) !important;
+}
+
+[class^="backdrop_"],
+[class*=" backdrop_"] {
+    background-color: var(--background-modifier-cover) !important;
+}
+
+/* Settings rows, selected tabs and profiles */
+[class^="side_"] [class^="item_"],
+[class*=" side_"] [class^="item_"] {
+    border-radius: calc(var(--pds-radius) * 0.55);
+    color: #b4a385;
+    transition: background-color var(--pds-anim) ease, color var(--pds-anim) ease;
+}
+
+[class^="side_"] [class^="item_"]:hover,
+[class*=" side_"] [class^="item_"]:hover {
+    background: rgba(251, 191, 36, 0.080);
+    color: #f7eedb;
+}
+
+[class^="side_"] [class^="item_"][class*="selected_"],
+[class*=" side_"] [class^="item_"][class*="selected_"] {
+    background: var(--pds-selected);
+    color: #fbbf24;
+}
+
+.user-profile-sidebar {
+    background: var(--background-floating) !important;
+    border-radius: calc(var(--pds-radius) + 2px) !important;
+}
+
+/* Keep text readable on every surface. */
+[class^="menu_"] [class^="label_"],
+[class*=" menu_"] [class^="label_"],
+[class^="menuItem_"],
+[class*=" menuItem_"] {
+    color: #f7eedb !important;
+}
+
+
+/* ---------------------------------------------------------------------------
+ *  12. Custom CSS — add your own rules in PDSTheme → Effects.
+ * ------------------------------------------------------------------------ */

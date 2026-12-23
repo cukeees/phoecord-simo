@@ -1,0 +1,40 @@
+# Element paths recorded on Discord Phoenix Stable 2.0.101652 (phoecord theme elements dump)
+# that themes/clearvision.toml's selectors match; see theme/clearvision_elements.rs.
+page-language > root > workspace > app-body > chat-pane > chat-messages-document > chat-messages-section > chat-messages > chat-rows > chat-item
+page-language > root > workspace > app-body > chat-pane > div
+page-language > root > workspace > app-body > chat-pane > div > div > chat-messages-document
+page-language > root > workspace > app-body > chat-pane > div > div > chat-messages-document > chat-messages-section
+page-language > root > workspace > app-body > div
+page-language > root > workspace > app-body > div > channel-header
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div
+page-language > root > workspace > app-body > div > div
+page-language > root > workspace > app-body > div > div > friends-main
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(3) > friends-active-now
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(3) > friends-tab-panel
+page-language > root > workspace > app-body > div > div > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > div > member-list-aside
+page-language > root > workspace > app-body > div > div:nth-child(1) > div > chat-pane
+page-language > root > workspace > app-body > div > dm-profile-aside
+page-language > root > workspace > app-body > div > rail-nav
+page-language > root > workspace > app-body > div > rail-nav > div
+page-language > root > workspace > app-body > div > rail-nav > div > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > rail-nav > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > rail-nav > rail
+page-language > root > workspace > app-body > div > sidebar-nav
+page-language > root > workspace > app-body > div > sidebar-nav > channels
+page-language > root > workspace > app-body > div > sidebar-nav > channels > dm-list-box
+page-language > root > workspace > app-body > div > sidebar-nav > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > user-panels-host > user-panels
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > member-list-aside > member-list > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > home > mana_foundation::leaf::Leaf > home-face > div
+page-language > root > workspace > app-body > sidebar-nav > channels > channel-list-drop > channel-list-box > {}/scroller
+page-language > root > workspace > app-body > sidebar-nav > channels > dm-list-box > dm-list > div
+page-language > root > workspace > app-body > sidebar-nav > div > dm-header
+page-language > root > workspace > app-body > sidebar-nav > div > guild-header-row
+page-language > root > workspace > div
+# Added by hand: views the 2.0.101652 recording did not open, from the Stable 2.0.101321 recording
+# (crates/phoecord-loader/src/theme/midnight/element-paths.txt).
+page-language > root > workspace > app-body > div > div > friends-main > friends-header
+page-language > root > workspace > layer > layer-trap-user-settings > {}-scrim > {} > el > el > div > user-settings-sidebar-landmark > div > user-settings-sidebar

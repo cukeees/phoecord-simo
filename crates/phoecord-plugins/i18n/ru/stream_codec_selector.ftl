@@ -1,0 +1,20 @@
+# Подписи вкладки настроек
+setting-codec-video = Предпочтительный видеокодек (нужен перезапуск клиента)
+setting-codec-fallback = Запасной видеокодек
+setting-codec-audio = Предпочтительный аудиокодек
+setting-codec-force = Предлагать только выбранные, если клиент их умеет кодировать (приём остальных остаётся)
+setting-codec-video-option-auto = Авто
+setting-codec-video-option-AV1 = AV1
+setting-codec-video-option-H265 = H265
+setting-codec-video-option-H264 = H264
+setting-codec-video-option-VP9 = VP9
+setting-codec-video-option-VP8 = VP8
+setting-codec-fallback-option-none = Нет
+setting-codec-fallback-option-AV1 = AV1
+setting-codec-fallback-option-H265 = H265
+setting-codec-fallback-option-H264 = H264
+setting-codec-fallback-option-VP9 = VP9
+setting-codec-fallback-option-VP8 = VP8
+setting-codec-audio-option-auto = Авто
+setting-codec-audio-option-opus = Opus
+setting-codec-audio-option-G722 = G.722

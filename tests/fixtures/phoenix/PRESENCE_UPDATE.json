@@ -1,0 +1,31 @@
+{
+  "t": "PRESENCE_UPDATE",
+  "s": 81,
+  "op": 0,
+  "d": {
+    "user": {
+      "id": "100000000000000017"
+    },
+    "status": "dnd",
+    "processed_at_timestamp": 0,
+    "guild_id": "1000000000000000019",
+    "client_status": {
+      "desktop": "dnd"
+    },
+    "activities": [
+      {
+        "type": 4,
+        "state": "redacted-state-62",
+        "session_id": "scrubbed-session_id-63",
+        "official_game_id": null,
+        "name": "redacted-name-64",
+        "id": "redacted-id-65",
+        "created_at": 1577836800000,
+        "content_classification": {
+          "loaded": true,
+          "data": null
+        }
+      }
+    ]
+  }
+}

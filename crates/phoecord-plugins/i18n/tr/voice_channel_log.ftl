@@ -1,0 +1,25 @@
+# VoiceChannelLog: settings, the channel menu entry, its window and lines.
+setting-voice-log-join-leave = Katılma, ayrılma ve taşınmaları kaydet
+setting-voice-log-mute-deafen = Sunucunun susturma ve sağırlaştırmalarını kaydet
+setting-voice-log-video = Açılan veya kapatılan kameraları kaydet
+setting-voice-log-stream = Başlatılan veya durdurulan yayınları kaydet
+setting-voice-log-ignore-blocked = Engellediğin kişileri atla
+setting-voice-log-keep = Günlükleri yeniden başlatmadan sonra diskte tut
+menu-voice-channel-log = Ses kanalı günlüklerini görüntüle
+voice_channel_log-title = Ses günlüğü: { $channel }
+voice_channel_log-empty = Henüz bir şey yok. Değişiklikler bundan sonra listelenir.
+voice_channel_log-clear = Günlükleri temizle
+voice_channel_log-refresh = Yenile
+voice_channel_log-close = Kapat
+voice_channel_log-join = { $user } katıldı
+voice_channel_log-leave = { $user } ayrıldı
+voice_channel_log-to = { $user }, { $channel } kanalına geçti
+voice_channel_log-from = { $user }, { $channel } kanalından buraya geçti
+voice_channel_log-mute = { $user } sunucu tarafından susturuldu
+voice_channel_log-unmute = { $user } için sunucu susturması kaldırıldı
+voice_channel_log-deafen = { $user } sunucu tarafından sağırlaştırıldı
+voice_channel_log-undeafen = { $user } için sunucu sağırlaştırması kaldırıldı
+voice_channel_log-video-on = { $user } kamerayı açtı
+voice_channel_log-video-off = { $user } kamerayı kapattı
+voice_channel_log-stream-on = { $user } yayın başlattı
+voice_channel_log-stream-off = { $user } yayını durdurdu

@@ -1,0 +1,76 @@
+PhoeCord
+Copyright (C) 2026 Cheterin Group
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Exceptions and third-party notices:
+
+- crates/phoecord-plugin-sdk, crates/phoecord-plugin-sdk-macros, wit/ and
+  docs/_template/code/ are licensed under the MIT license
+  (LICENSES/MIT-sdk.txt), so third-party plugins built on them may use any
+  license.
+- Code from the v0 network proxy is MIT-licensed by its author; its notice is
+  kept in LICENSES/MIT-v0.txt.
+- The theme core in crates/phoecord-installer-gui/src/pds/ is ported from
+  PDSTheme by PrikolProvider (https://github.com/PrikolProvider/PDSTheme),
+  MIT-licensed, as are its UI sounds in
+  crates/phoecord-installer-gui/assets/sounds/pdstheme/; its notice is kept in
+  LICENSES/MIT-pdstheme.txt.
+- The built-in Midnight theme (themes/midnight.toml) and the excerpt of its module read by the
+  theme import (crates/phoecord-loader/src/theme/midnight/) are from Midnight 2.1.1 by refact0r
+  (https://github.com/refact0r/midnight-discord, commit fe87a211), MIT-licensed; its notice is
+  kept in LICENSES/MIT-midnight-discord.txt.
+- The light step of the experimental bypass (crates/phoecord-proxy/src/bypass/) uses the
+  methods of ByeDPI by hufrea (https://github.com/hufrea/byedpi), MIT-licensed; its notice is
+  kept in LICENSES/MIT-byedpi.txt.
+- The built-in Catppuccin themes (themes/catppuccin-*.toml: Latte, Frappé, Macchiato, Mocha) are a palette port of
+  Catppuccin for Discord (https://github.com/catppuccin/discord), Copyright (c) 2022 Catppuccin,
+  MIT-licensed; its notice is kept in LICENSES/MIT-catppuccin-discord.txt.
+- The built-in ClearVision theme (themes/clearvision.toml) is ported from ClearVision v7 by the
+  ClearVision Team (https://github.com/ClearVision/ClearVision-v7, commit d64ed981), licensed
+  under the Apache License 2.0 and modified (its CSS rewritten as PhoeCord theme colours and
+  element rules); the licence is kept in LICENSES/Apache-2.0-clearvision.txt. Its default
+  background picture ("Sapphire", art by Kuldar Leement) is not part of PhoeCord: the theme
+  links to it on ClearVision's site.
+- The Figtree font files in themes/fonts/ (Figtree-*.ttf, used by the built-in Midnight theme)
+  are Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree),
+  licensed under the SIL Open Font License 1.1 (LICENSES/OFL-figtree.txt).
+- themes/fonts/MidnightMoon.ttf (the moon on the Midnight theme's DMs button) is a one-glyph
+  subset of Font Awesome 5 Free Solid 5.15.4, Copyright (c) Font Awesome
+  (https://fontawesome.com), renamed "Midnight Moon"; licensed under the SIL Open Font
+  License 1.1 (LICENSES/OFL-font-awesome.txt).
+- The built-in system24 theme (themes/system24.toml) and its source kept in
+  crates/phoecord-loader/src/theme/system24/ are from system24 by refact0r
+  (https://github.com/refact0r/system24, its Discord Phoenix version, commit 54299535),
+  MIT-licensed; its notice is kept in LICENSES/MIT-system24.txt.
+- The DM Mono font files in themes/fonts/ (DMMono-*.ttf, used by the built-in system24 theme)
+  are Copyright 2020 The DM Mono Project Authors (https://github.com/googlefonts/dm-mono),
+  licensed under the SIL Open Font License 1.1 (LICENSES/OFL-dm-mono.txt).
+- The Rajdhani font files in themes/fonts/ (Rajdhani-*.ttf, used by the built-in Cyberpunk
+  theme) are Copyright (c) 2014, Indian Type Foundry (https://github.com/google/fonts, ofl/rajdhani),
+  licensed under the SIL Open Font License 1.1 (LICENSES/OFL-rajdhani.txt).
+- The account icons in crates/phoecord-plugins/assets/connections/ are marks from
+  Simple Icons (https://github.com/simple-icons/simple-icons, release 16.40.0),
+  dedicated to the public domain under CC0 1.0 (LICENSES/CC0-simple-icons.txt),
+  drawn in white by scripts/make_connection_icons.py. The marks are trademarks
+  of their owners.
+- PhoeCord Flow (packaging/flow/, a separate download): its strategies are from
+  zapret-discord-youtube by Flowseal (https://github.com/Flowseal/zapret-discord-youtube, commit
+  25e5ea9d), SplitWire-Turkey by Cagri Taskin (https://github.com/cagritaskn/SplitWire-Turkey) and
+  zapret-turkey-configs by Erdem Metin (https://github.com/erdometo/zapret-turkey-configs), all
+  MIT-licensed. The package itself carries zapret2 by bol-van (MIT), WinDivert by basil00
+  (LGPL-3.0 or GPL-2.0) and the Cygwin DLL (LGPL-3.0-or-later); see
+  packaging/flow/THIRD-PARTY.txt and packaging/flow/licenses/.
+- Code adapted from Vencord (GPL-3.0-or-later, Copyright (c) Vendicated and
+  contributors) carries a header naming the original file. The icons in
+  crates/phoecord-loader/assets/spotify are drawn from the paths in its
+  spotifyControls plugin, which are Google's Material Icons (Apache-2.0).
+
+PhoeCord is not affiliated with Discord Inc., Vencord or Zed Industries.

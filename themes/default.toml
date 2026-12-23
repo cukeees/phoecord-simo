@@ -1,0 +1,14 @@
+# The shipped default theme (task 2.3.1): a true no-op.
+#
+# Phoenix builds its own default palette at run time (there is no colour table in the binary), and
+# the default values are not known yet: the theme hook's first call logs the first colours it finds
+# by token name (`theme: first call: ...` in the loader log), and 2.5.1 turns that dump into the
+# real default. Until then this theme sets nothing, so loading it leaves the client's own colours,
+# instead of overwriting them with colours that are only a guess.
+#
+# The keys of `[colors]` are Phoenix's own palette tokens (`crates/phoecord-loader/src/theme/
+# tokens_data.txt`, 749 of them); a key that is not one is skipped and reported.
+
+name = "Discord (default)"
+
+[colors]

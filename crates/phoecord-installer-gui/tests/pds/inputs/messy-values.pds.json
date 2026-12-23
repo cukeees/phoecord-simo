@@ -1,0 +1,52 @@
+{
+  "app": "PDSTheme",
+  "format": 1,
+  "exportedBy": {
+    "tool": "someone else",
+    "v": [
+      1,
+      2.5,
+      null
+    ]
+  },
+  "settings": {
+    "themeName": 42,
+    "themeDescription": "",
+    "themeVersion": true,
+    "themeAuthor": null,
+    "baseSize": "18.5",
+    "messageSize": " 22 ",
+    "fontWeight": "1_2",
+    "letterSpacing": "nan",
+    "accent": "ABC",
+    "bgPrimary": "#80FF7A45",
+    "bgSecondary": "not a colour",
+    "bgTertiary": "#1234",
+    "textColor": 7,
+    "surfaceOpacity": 5,
+    "gradAngle": 400,
+    "imageBlur": -3,
+    "radius": 12.5,
+    "glassBlur": "abc",
+    "bgType": "video",
+    "imageFit": "tile",
+    "buttonStyle": "FILLED",
+    "avatarShape": null,
+    "messageStyle": "bubble",
+    "scrollbarStyle": "accent",
+    "animationSpeed": "warp",
+    "embedImage": "no",
+    "hoverAnimations": " Yes ",
+    "accentGlow": 0,
+    "futureSetting": {
+      "nested": [
+        1,
+        "two",
+        {
+          "three": 3.0
+        }
+      ]
+    },
+    "anotherOne": "kept"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "d": {
+    "activities": [
+      {
+        "content_classification": {
+          "data": null,
+          "loaded": true
+        },
+        "created_at": 1577836800000,
+        "id": "redacted-id-54",
+        "name": "redacted-name-55",
+        "official_game_id": null,
+        "session_id": "scrubbed-session_id-56",
+        "state": "redacted-state-57",
+        "type": 4
+      }
+    ],
+    "client_status": {
+      "desktop": "dnd"
+    },
+    "hidden_activities": [],
+    "processed_at_timestamp": 1577836800000,
+    "restricted_application": null,
+    "status": "dnd",
+    "user": {
+      "avatar": "0000000000000000000000000000003a",
+      "avatar_decoration_data": {
+        "asset": "redacted-asset-59",
+        "expires_at": null,
+        "sku_id": 1000000000000000027
+      },
+      "bot": false,
+      "clan": null,
+      "collectibles": {
+        "nameplate": {
+          "asset": "redacted-asset-60",
+          "expires_at": null,
+          "label": "redacted-label-61",
+          "palette": "redacted-palette-62",
+          "sku_id": 1000000000000000028
+        }
+      },
+      "discriminator": "redacted-discriminator-63",
+      "display_name_styles": null,
+      "global_name": "Alex64",
+      "id": 1000000000000000029,
+      "primary_guild": null,
+      "username": "Sam65"
+    }
+  },
+  "op": 0,
+  "s": 3,
+  "t": "PRESENCE_UPDATE"
+}

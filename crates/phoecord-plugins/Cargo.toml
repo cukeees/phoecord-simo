@@ -1,0 +1,32 @@
+[package]
+name = "phoecord-plugins"
+description = "PhoeCord built-in plugins (native)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+phoecord-core.workspace = true
+phoecord-i18n = { path = "../phoecord-i18n" }
+image.workspace = true
+# VoiceMessages: encoding a recorded take (pure Rust, BSD-3-Clause).
+opus-pure = "0.2"
+# SoundboardToVoice and CustomSounds: decoding MP3, Ogg Vorbis and WAV files (pure Rust, MPL-2.0).
+symphonia = { version = "0.5.5", default-features = false, features = ["mp3", "ogg", "vorbis", "wav", "pcm"] }
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+time = { workspace = true, features = ["local-offset"] }
+# TimezoneDB: local time in a named zone, from the bundled zone database (MIT or Unlicense).
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-system", "tzdb-bundle-always"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+phoecord-plugin-runtime.workspace = true
+time = { workspace = true, features = ["local-offset", "macros"] }

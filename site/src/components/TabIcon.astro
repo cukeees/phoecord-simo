@@ -1,0 +1,11 @@
+---
+// The bottom tab bar's icons (phones): line icons in currentColor, so the active one takes the flame.
+interface Props { name: "home" | "plugins" | "download" | "wiki" }
+const { name } = Astro.props;
+---
+<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {name === "home" && <path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" />}
+  {name === "plugins" && <><rect x="4" y="4" width="7" height="7" rx="2" /><rect x="13" y="4" width="7" height="7" rx="2" /><rect x="4" y="13" width="7" height="7" rx="2" /><rect x="13" y="13" width="7" height="7" rx="2" /></>}
+  {name === "download" && <path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14" />}
+  {name === "wiki" && <><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4H19v14H6.5A1.5 1.5 0 0 0 5 19.5z" /><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3" /></>}
+</svg>

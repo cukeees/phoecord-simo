@@ -1,0 +1,44 @@
+/* Design tokens: the only file that names a colour. Components use these properties, never hex.
+ *
+ * Generated, never edited here (Base.astro inlines them from src/lib/tokens.ts):
+ *   --flame-1, --flame-2, --flame-3, --flame   from assets/logo.svg (src/lib/brand.ts)
+ *   --bg, --surface, --raised, --raised-hover, --line, --rim, --text, --muted, --ok, --warn, --danger
+ *                                              from crates/phoecord-installer-gui/src/theme.rs (src/lib/palette.ts)
+ */
+:root {
+  /* The site's own. */
+  --on-flame: #1A0C06;            /* text on the flame: 5.76:1 at its darkest stop */
+  --link: #FF9152;                /* 8.83:1 on --bg */
+  --net: #A3AAFF;                 /* network, "the Discord side": 9.14:1 on --bg */
+  --discord: #4752C4;             /* white on it is 6.42:1 */
+  --on-discord: #FFFFFF;
+  --on-discord-muted: #E4E6FF;    /* 5.21:1 on --discord */
+  --discord-ink: #2B3290;         /* the Discord block's button text on white */
+
+  /* Translucent mixes of the tokens above, for glows and tints. */
+  --glass: rgba(14, 10, 11, .82);
+  --glass-strong: rgba(14, 10, 11, .94);
+  --flame-glow: rgba(255, 77, 26, .55);
+  --flame-tint: rgba(255, 77, 26, .16);
+  --flame-haze: rgba(255, 107, 44, .16);
+  --net-tint: rgba(163, 170, 255, .12);
+  --net-edge: rgba(163, 170, 255, .45);
+  --ok-tint: rgba(127, 217, 174, .12);
+  --discord-haze: rgba(71, 82, 196, .18);
+  --link-haze: rgba(255, 145, 82, .45);
+
+  /* Type: Onest everywhere; JetBrains Mono only for fig. 1 and code. */
+  --font: "Onest", "Onest Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
+
+  /* Motion. */
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+
+  /* Shape. */
+  --r-control: 12px;
+  --r-tile: 14px;
+  --r-panel: 22px;
+
+  color-scheme: dark;
+}

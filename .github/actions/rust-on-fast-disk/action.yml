@@ -1,0 +1,17 @@
+name: Rust on the fast disk (Windows)
+description: >-
+  Keeps the toolchain and cargo's registry on the disk of the workspace (D:) instead of the runner's
+  slow system disk (C:), where a build began with a minute of waiting for reads. Does nothing on other
+  systems. Must run before the toolchain is installed.
+runs:
+  using: composite
+  steps:
+    - if: runner.os == 'Windows'
+      shell: bash
+      run: |
+        disk=${GITHUB_WORKSPACE%%:*}
+        {
+          echo "CARGO_HOME=$disk:\\rust\\cargo"
+          echo "RUSTUP_HOME=$disk:\\rust\\rustup"
+        } >> "$GITHUB_ENV"
+        echo "$disk:\\rust\\cargo\\bin" >> "$GITHUB_PATH"

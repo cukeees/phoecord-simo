@@ -1,0 +1,30 @@
+[package]
+name = "phoecord-catalog"
+description = "PhoeCord plugin packages: staging, the community catalog index, hash-checked downloads"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+phoecord-core.workspace = true
+phoecord-plugin-runtime.workspace = true
+phoecord-plugins.workspace = true
+phoecord-transport.workspace = true
+anyhow.workspace = true
+semver = "1"
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.11"
+toml = "1.2"
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true

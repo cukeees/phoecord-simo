@@ -1,0 +1,8 @@
+---
+import Base from "../layouts/Base.astro";
+import About from "../components/About.astro";
+import { t } from "../i18n";
+---
+<Base lang="en" path="/about" title={t("en").about.title} description={t("en").about.lead}>
+  <About lang="en" />
+</Base>

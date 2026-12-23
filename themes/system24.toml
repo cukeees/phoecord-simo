@@ -1,0 +1,589 @@
+# system24 (built-in theme): a TUI look, its palette and its layout.
+#
+# system24 by refact0r (MIT), https://github.com/refact0r/system24: its Discord Phoenix version,
+# phoenix/system24.theme.css at commit 54299535200bead4842a66a4b95efb23b96780bf (the file as
+# published is crates/phoecord-loader/src/theme/system24/system24.theme.css). The licence is
+# LICENSES/MIT-system24.txt. DM Mono (fonts/DMMono-*.ttf) is SIL OFL 1.1
+# (LICENSES/OFL-dm-mono.txt); PhoeCord writes it into its themes folder.
+#
+# [colors]: the file's palette with its default settings (`@param`), generated:
+# `phoecord theme import system24.theme.css` makes the same `[colors]` (a test checks it;
+# PHOECORD_REGEN_SYSTEM24=1 cargo test rewrites it and keeps the header and [elements]).
+# One colour is not the original's: `notice-background-critical`, there the panels' own colour under
+# text of nearly the same colour (contrast 1.1).
+# [elements]: the file's element rules, its settings written in: the panel labels are on (to hide
+# them, set `opacity: 0` in the rule that styles them, "Panel labels" below); the colours are the
+# `--system24-*` variables at the top. What differs from the file and why is in
+# docs/themes/system24.md.
+#
+# Needs Discord's Dark or Light theme (Settings > Appearance): a Nitro colour theme paints its own
+# backgrounds over any PhoeCord palette.
+
+name = "system24"
+
+[colors]
+activity-timebar-progress-background = "#b589d6"
+app-frame-background = "#1d1d1d"
+app-frame-border = "#6f6f6f33"
+app-message-embed-secondary-text = "#cecece"
+background-accent = "#262626"
+background-base-low = "#141414"
+background-base-lower = "#141414"
+background-base-lowest = "#141414"
+background-brand = "#b589d6"
+background-code = "#1d1d1d"
+background-code-addition = "#3bb69333"
+background-code-deletion = "#df7a9b33"
+background-feedback-critical = "#df7a9b33"
+background-feedback-info = "#35afc933"
+background-feedback-notification = "#df7a9b"
+background-feedback-positive = "#3bb69333"
+background-feedback-warning = "#cbaa4b33"
+background-mod-muted = "#6f6f6f1a"
+background-mod-normal = "#262626"
+background-mod-strong = "#303030"
+background-mod-subtle = "#6f6f6f1a"
+background-scrim = "#000000b2"
+background-scrim-lightbox = "#000000e6"
+background-secondary-alt = "#1d1d1d"
+background-surface-high = "#1d1d1d"
+background-surface-higher = "#1d1d1d"
+background-surface-highest = "#1d1d1d"
+badge-notification-background = "#df7a9b"
+badge-primary-background = "#b589d6"
+badge-primary-border = "#b589d6"
+badge-primary-text = "#141414"
+badge-rare-background = "#b589d63d"
+badge-rare-border-gradient-start = "#b589d6"
+bg-surface-raised = "#1d1d1d"
+border-feedback-critical = "#6f6f6f33"
+border-focus = "#6f6f6f33"
+border-muted = "#6f6f6f1a"
+border-normal = "#6f6f6f33"
+border-strong = "#6f6f6f33"
+border-subtle = "#6f6f6f33"
+button-outline-brand-background-hover = "#b589d6"
+button-outline-brand-border-active = "#a679c6"
+button-outline-primary-text = "#eeeeee"
+card-background-default = "#1d1d1d"
+card-secondary-bg = "#262626"
+channel-icon = "#808080"
+channel-text-area-placeholder = "#484848"
+channels-default = "#808080"
+channeltextarea-background = "#6f6f6f33"
+chart-mono-3 = "#b589d6"
+chat-background-default = "#1d1d1d"
+chat-input-send-button-active-background = "#b589d6"
+chat-text-muted = "#484848"
+checkbox-background-default = "#262626"
+checkbox-background-hover = "#303030"
+checkbox-background-selected-default = "#b589d6"
+checkbox-background-selected-hover = "#a679c6"
+checkbox-border-active = "#6f6f6f33"
+checkbox-border-default = "#6f6f6f33"
+checkbox-border-hover = "#6f6f6f33"
+checkbox-border-selected-default = "#ffffff1a"
+checkbox-border-selected-hover = "#ffffff1a"
+checkbox-icon-active = "#141414"
+content-inventory-media-seekbar-container = "#303030"
+content-inventory-overlay-text-primary = "#cecece"
+content-inventory-overlay-text-secondary = "#aeaeae"
+control-brand-foreground = "#b589d6"
+control-critical-primary-background-active = "#ac4c6e"
+control-critical-primary-background-default = "#ce6a8c"
+control-critical-primary-background-hover = "#bd5b7d"
+control-critical-primary-border-active = "#ffffff1a"
+control-critical-primary-border-default = "#ffffff1a"
+control-critical-primary-border-hover = "#ffffff1a"
+control-critical-primary-icon-active = "#141414"
+control-critical-primary-icon-default = "#141414"
+control-critical-primary-icon-hover = "#141414"
+control-critical-primary-text-active = "#141414"
+control-critical-primary-text-default = "#141414"
+control-critical-primary-text-hover = "#141414"
+control-critical-secondary-background-active = "#484848"
+control-critical-secondary-background-default = "#262626"
+control-critical-secondary-background-hover = "#303030"
+control-critical-secondary-border-active = "#6f6f6f1a"
+control-critical-secondary-border-default = "#6f6f6f1a"
+control-critical-secondary-border-hover = "#6f6f6f1a"
+control-critical-secondary-icon-active = "#df7a9b"
+control-critical-secondary-icon-default = "#df7a9b"
+control-critical-secondary-icon-hover = "#df7a9b"
+control-critical-secondary-text-active = "#df7a9b"
+control-critical-secondary-text-default = "#df7a9b"
+control-critical-secondary-text-hover = "#df7a9b"
+control-expressive-background-active = "#aeaeae"
+control-expressive-background-default = "#eeeeee"
+control-expressive-background-hover = "#cecece"
+control-expressive-border-active = "#ffffff1a"
+control-expressive-border-default = "#ffffff1a"
+control-expressive-border-hover = "#ffffff1a"
+control-expressive-icon-active = "#141414"
+control-expressive-icon-default = "#141414"
+control-expressive-icon-hover = "#141414"
+control-expressive-text-active = "#141414"
+control-expressive-text-default = "#141414"
+control-expressive-text-hover = "#141414"
+control-icon-only-background-active = "#6f6f6f33"
+control-icon-only-background-hover = "#6f6f6f1a"
+control-icon-only-border-active = "#6f6f6f1a"
+control-icon-only-border-hover = "#6f6f6f1a"
+control-icon-only-icon-active = "#aeaeae"
+control-icon-only-icon-default = "#808080"
+control-icon-only-icon-hover = "#aeaeae"
+control-overlay-primary-background-active = "#aeaeae"
+control-overlay-primary-background-default = "#eeeeee"
+control-overlay-primary-background-hover = "#cecece"
+control-overlay-primary-border-active = "#ffffff1a"
+control-overlay-primary-border-default = "#ffffff1a"
+control-overlay-primary-border-hover = "#ffffff1a"
+control-overlay-primary-icon-active = "#141414"
+control-overlay-primary-icon-default = "#141414"
+control-overlay-primary-icon-hover = "#141414"
+control-overlay-primary-text-active = "#141414"
+control-overlay-primary-text-default = "#141414"
+control-overlay-primary-text-hover = "#141414"
+control-overlay-secondary-background-active = "#00000066"
+control-overlay-secondary-background-default = "#00000080"
+control-overlay-secondary-background-hover = "#00000099"
+control-overlay-secondary-border-active = "#6f6f6f1a"
+control-overlay-secondary-border-default = "#6f6f6f1a"
+control-overlay-secondary-border-hover = "#6f6f6f1a"
+control-overlay-secondary-icon-active = "#aeaeae"
+control-overlay-secondary-icon-default = "#aeaeae"
+control-overlay-secondary-icon-hover = "#aeaeae"
+control-overlay-secondary-text-active = "#aeaeae"
+control-overlay-secondary-text-default = "#aeaeae"
+control-overlay-secondary-text-hover = "#aeaeae"
+control-primary-background-active = "#875ca5"
+control-primary-background-default = "#a679c6"
+control-primary-background-hover = "#966ab5"
+control-primary-border-active = "#ffffff1a"
+control-primary-border-default = "#ffffff1a"
+control-primary-border-hover = "#ffffff1a"
+control-primary-icon-active = "#141414"
+control-primary-icon-default = "#141414"
+control-primary-icon-hover = "#141414"
+control-primary-text-active = "#141414"
+control-primary-text-default = "#141414"
+control-primary-text-hover = "#141414"
+control-secondary-background-active = "#484848"
+control-secondary-background-default = "#262626"
+control-secondary-background-hover = "#303030"
+control-secondary-border-active = "#6f6f6f1a"
+control-secondary-border-default = "#6f6f6f1a"
+control-secondary-border-hover = "#6f6f6f1a"
+control-secondary-icon-active = "#aeaeae"
+control-secondary-icon-default = "#aeaeae"
+control-secondary-icon-hover = "#aeaeae"
+control-secondary-text-active = "#aeaeae"
+control-secondary-text-default = "#aeaeae"
+control-secondary-text-hover = "#aeaeae"
+datepicker-range-background-default = "#b589d666"
+datepicker-range-background-hover = "#b589d699"
+expressive-gradient-blue-start = "#b589d673"
+gradient-progress-pill-background = "#484848"
+home-background = "#141414"
+icon-default = "#808080"
+icon-feedback-critical = "#f089aa"
+icon-feedback-info = "#49bfd9"
+icon-feedback-positive = "#4fc6a2"
+icon-feedback-warning = "#b589d6"
+icon-link = "#808080"
+icon-muted = "#808080"
+icon-status-dnd = "#df7a9b"
+icon-status-idle = "#cbaa4b"
+icon-status-offline = "#808080"
+icon-status-online = "#3bb693"
+icon-strong = "#aeaeae"
+icon-subtle = "#808080"
+icon-voice-muted = "#df7a9b"
+input-background-default = "#1d1d1d"
+input-background-error-default = "#df7a9b19"
+input-border-active = "#b589d6"
+input-border-default = "#6f6f6f1a"
+input-border-error-default = "#df7a9b"
+input-border-hover = "#6f6f6f33"
+input-placeholder-text-default = "#484848"
+input-text-default = "#aeaeae"
+input-text-error-default = "#aeaeae"
+interactive-accent-background-hover = "#b589d6"
+interactive-accent-background-selected = "#b589d6"
+interactive-background-active = "#6f6f6f33"
+interactive-background-hover = "#6f6f6f1a"
+interactive-background-selected = "#6f6f6f33"
+interactive-icon-active = "#aeaeae"
+interactive-icon-default = "#808080"
+interactive-icon-hover = "#aeaeae"
+interactive-muted = "#484848"
+interactive-text-active = "#aeaeae"
+interactive-text-default = "#808080"
+interactive-text-hover = "#aeaeae"
+mention-background = "#b589d619"
+mention-foreground = "#c598e7"
+message-background-hover = "#6f6f6f1a"
+message-highlight-background-default = "#b589d629"
+message-highlight-background-hover = "#b589d61f"
+message-mentioned-background-default = "#b589d619"
+message-mentioned-background-hover = "#b589d60d"
+mobile-legacy-button-secondary-border-default = "#b589d6"
+mobile-voice-message-recording-lock-background-active = "#b589d6"
+modal-background = "#141414"
+modal-footer-background = "#141414"
+nitro-tab-gradient-inner-ring = "#b589d680"
+nitro-tab-gradient-outer-ring = "#b589d600"
+notice-background-critical = "#ca6e8c"
+notice-background-info = "#1aa0b9"
+notice-background-positive = "#24a684"
+notice-background-warning = "#bb9b39"
+notice-text-critical = "#141414"
+notice-text-info = "#141414"
+notice-text-positive = "#141414"
+notice-text-warning = "#141414"
+polls-victor-fill = "#3bb69319"
+polls-voted-fill = "#b589d619"
+progressbar-indicator-background = "#b589d6"
+progressbar-track-background = "#262626"
+quest-home-tab-gradient-blurple-center = "#b589d6"
+quest-home-tab-gradient-blurple-inner = "#b589d680"
+quest-home-tab-gradient-blurple-outer = "#b589d600"
+quest-home-tab-gradient-indigo-center = "#b589d6"
+radio-background-active = "#303030"
+radio-background-default = "#262626"
+radio-background-hover = "#303030"
+radio-background-selected-default = "#b589d6"
+radio-background-selected-hover = "#a679c6"
+radio-border-active = "#6f6f6f33"
+radio-border-default = "#6f6f6f33"
+radio-border-hover = "#6f6f6f33"
+radio-border-selected-default = "#ffffff1a"
+radio-border-selected-hover = "#ffffff1a"
+radio-foreground-active = "#b589d6"
+radio-thumb-background-active = "#141414"
+reaction-background-active = "#6f6f6f33"
+reaction-background-default = "#6f6f6f1a"
+reaction-background-hover = "#6f6f6f33"
+reaction-background-reacted-default = "#b589d633"
+reaction-background-reacted-hover = "#b589d64d"
+reaction-border-active = "#6f6f6f33"
+reaction-border-default = "#6f6f6f1a"
+reaction-border-hover = "#6f6f6f1a"
+reaction-border-reacted-default = "#b589d6"
+reaction-text-active = "#cecece"
+reaction-text-default = "#aeaeae"
+reaction-text-hover = "#cecece"
+reaction-text-reacted-default = "#eeeeee"
+redesign-input-control-selected = "#b589d6"
+scrollbar-auto-thumb = "#303030"
+scrollbar-auto-track = "#00000000"
+scrollbar-thin-thumb = "#303030"
+scrollbar-thin-track = "#00000000"
+slider-indicator-background = "#b589d6"
+slider-track-background = "#262626"
+spine-default = "#484848"
+standard-tab-gradient-center = "#b589d6"
+standard-tab-gradient-inner-ring = "#b589d680"
+standard-tab-gradient-outer-ring = "#b589d600"
+status-danger = "#df7a9b"
+status-online = "#3bb693"
+status-positive = "#3bb693"
+status-positive-background = "#3bb693"
+status-speaking = "#3bb693"
+status-warning = "#cbaa4b"
+switch-background-default = "#262626"
+switch-background-hover = "#262626"
+switch-background-selected-default = "#b589d6"
+switch-background-selected-hover = "#b589d6"
+switch-border-default = "#6f6f6f33"
+switch-border-hover = "#b589d6"
+switch-border-selected-default = "#6f6f6f1a"
+switch-border-selected-hover = "#b589d6"
+switch-thumb-background-default = "#ffffff"
+switch-thumb-background-selected-default = "#ffffff"
+switch-thumb-icon-active = "#b589d6"
+text-brand = "#c598e7"
+text-default = "#aeaeae"
+text-feedback-critical = "#f089aa"
+text-feedback-info = "#c598e7"
+text-feedback-positive = "#4fc6a2"
+text-feedback-warning = "#dcba5c"
+text-link = "#c598e7"
+text-muted = "#808080"
+text-overlay-light = "#141414"
+text-status-dnd = "#df7a9b"
+text-status-idle = "#cbaa4b"
+text-status-offline = "#808080"
+text-status-online = "#3bb693"
+text-strong = "#cecece"
+text-subtle = "#808080"
+textbox-markdown-syntax = "#808080"
+togglebutton-background-selected = "#b589d629"
+togglebutton-background-selected-hover = "#b589d63d"
+togglebutton-border-active = "#b589d6d6"
+togglebutton-border-selected = "#b589d6"
+user-profile-background-hover = "#6f6f6f1a"
+user-profile-border = "#6f6f6f33"
+user-profile-note-background-focus = "#141414"
+user-profile-overlay-background = "#141414"
+user-profile-overlay-background-hover = "#6f6f6f1a"
+user-profile-toolbar-background = "#1d1d1d"
+user-profile-toolbar-border = "#6f6f6f33"
+white = "#141414"
+
+[elements]
+css = '''
+/* The palette the element rules use, under names no token has (system24's settings, with their
+   defaults: bg_4, bg_3, text_1, text_3, text_5, border at 20%, accent_2 to accent_4). */
+:root {
+  --system24-text-0: #141414;
+  --system24-text-1: #eeeeee;
+  --system24-text-3: #aeaeae;
+  --system24-text-5: #484848;
+  --system24-bg-3: #1d1d1d;
+  --system24-bg-4: #141414;
+  --system24-border: #6f6f6f33;
+  --system24-accent-2: #b589d6;
+  --system24-accent-3: #a679c6;
+  --system24-accent-4: #966ab5;
+}
+
+/* The element rules. */
+@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Regular.ttf"); }
+@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Medium.ttf"); }
+@font-face { font-family: "gg sans"; src: local("DM Mono"); }
+@font-face { font-family: "gg sans mono"; src: local("DM Mono"); }
+
+/* Window backdrop: in system24 the gaps are the panels' own color, so only the borders separate them. */
+#workspace { background: var(--system24-bg-4); }
+
+/* The panel look: every region is its own square panel with a 2px outline that turns accent under the pointer. */
+#rail-nav > #rail,
+#member-list-aside,
+#forum-page,
+#thread-header,
+#friends-tab-panel,
+#friends-active-now,
+#dm-profile-aside,
+#channel-header,
+#friends-header, #friends-main > #el {
+  background: var(--system24-bg-4);
+  border: 2px solid var(--system24-border);
+  border-radius: 0;
+}
+#rail-nav > #rail:hover,
+#dm-profile-aside:hover {
+  border-color: var(--system24-accent-2);
+}
+
+/* The outline of a panel with a label (the channel list is drawn on its own, below). GPUI paints a border over its element's children, and a label is one of them, so a real top border would run through the text. Here the outline is the panel's own background in the border color, showing under a clear border and above a first child that fills the rest, and the label cuts it. */
+#friends-header, #friends-main > #el,
+#friends-tab-panel,
+#friends-active-now,
+#channel-header,
+#member-list-aside,
+#forum-page,
+#thread-header {
+  background: var(--system24-border);
+  border-color: transparent;
+  border-top-width: 0;
+  padding-top: 2px;
+}
+#friends-header::before, #friends-main > #el::before,
+#friends-tab-panel::before,
+#friends-active-now::before,
+#channel-header::before,
+#member-list-aside::before,
+#forum-page::before,
+#thread-header::before {
+  content: "";
+  position: absolute;
+  inset: 2px 0 0 0;
+  background: var(--system24-bg-4);
+}
+#friends-header:hover, #friends-main > #el:hover,
+#friends-tab-panel:hover,
+#friends-active-now:hover,
+#channel-header:hover,
+#member-list-aside:hover,
+#forum-page:hover,
+#thread-header:hover { background: var(--system24-accent-2); }
+
+/* Square corners on everything else that is painted as a box (buttons, inputs, rows, badges, status dots): system24's "unrounding". */
+#root::box { border-radius: 0; }
+
+/* Discord's top bar stays (Windows puts its window buttons in it), on the backdrop. */
+#title-bar { background: transparent; border-width: 0; }
+
+/* 12px around everything and between the rail, the channel list and the content, which are one row. Below the top bar the panels start 7px down, leaving room for their labels: Discord clips the channel list to its slot, which begins 1px below the row, so its panel starts 6px into it, and the rail and the content come down 7px; the channels label then just clears the clip. */
+#app-body { padding-left: 12px; padding-right: 12px; padding-bottom: 12px; }
+
+/* Server rail. Discord sizes its slot from the window's height, not the body's, so it runs on behind the user panel and cannot be resized; the panel is drawn on the inner element and its padding ends it level with the channel list, 12px above the user panel. Its first icon stands 12px off the top, as off the sides. */
+#rail-nav { padding-top: 7px; padding-bottom: 34.25px; }
+#rail-nav > #rail { padding-top: 12px; }
+
+/* Its icons stand 12px off the panel's sides, as on the web. (PhoeCord: Phoenix's rail and its rows are logical pixels at any zoom, so these widths are `dpx`; a theme's `px` follow Discord's zoom.) Discord lays every row out 72px wide from the inside of the panel's left border, so the rows are 64px (the icon's 40 and 12 twice) and the panel is those and its borders. `max-width` leaves the short divider alone. Discord starts an open folder's servers 12px left of its 48px box; here they start 8px left of it. */
+#rail-nav { width: 68dpx; }
+#rail-list > div, #rail-list > div > div:not([id]) { max-width: 64dpx; }
+#home, #guild, #folder, #rail-add, #rail-discover { width: 64dpx; }
+#folder-items { left: 4px; }
+
+/* The fade Discord draws at the bottom of the rail. (PhoeCord: on Windows, Stable 2.0.101652, the fade is a component's container with no place, painted by its own surface fill; the fourth child is a full-size layer, so it is left alone.) */
+#rail-nav > div:not([id]) > SurfaceFill > div { display: none; }
+/* The layer the rail's scrollbar is drawn on runs the height of #rail-nav, past the panel drawn on #rail; this keeps it inside the panel and clear of its corners. (PhoeCord: on Windows it is a 6.4px strip at the right edge, the second child on Stable 2.0.101989; the third on 2.0.101652, which had a surface fill before it.) */
+#rail-nav > div:nth-child(2):not([id]) { top: 11px; bottom: 40px; right: 4px; }
+/* PhoeCord: a full-size layer painted over the panel (the file hides it as the fade on macOS) covered the panel's top border by the "nav" label on Windows. It is kept, inside the panel's borders: 7px down and 2px for the line, its sides and the bottom border off. The third child on 2.0.101989. */
+#rail-nav > div:nth-child(3):not([id]) { top: 9px; bottom: 36.25px; left: 2px; right: 2px; }
+/* PhoeCord: the fade itself, which 2.0.101989 paints on its fourth child (12.8px at the rail's foot) and no longer through a surface fill. */
+#rail-nav > div:nth-child(4):not([id]) { background: #00000000; }
+/* PhoeCord: the rail's, the channel list's and the user panel's own surface fills, and the frame's around the content: Phoenix's backgrounds and frame lines, which on Windows showed as lines in the gaps between Midnight's islands (its port, Stable 2.0.101321 and 2.0.101652). The panels here are drawn by the rules. */
+#rail-nav > SurfaceFill > div,
+#sidebar-nav > SurfaceFill > div,
+#user-panels > SurfaceFill > div,
+#app-body > div:not([id]) > div:not([id]) > SurfaceFill > div { display: none; }
+
+/* Channel sidebar. Discord runs its slot to the bottom under its floating user panel, and pads the list (#channels) by the panel's height, so the list ends above the panel in every state: idle, in a call, with a quest card. As an absolute box near the slot's bottom, the list ends 12px above the panel, level with the rail. Its slot starts 73px in whatever the rail's width, so 7px more leaves the 12px gap; the 12px to the chat comes off its right (a margin on the content area is laid out twice for two frames after a channel switch). Its width is whatever the user dragged it to; `width: auto` lets `right` apply. */
+#sidebar-nav { position: absolute; top: -4px; bottom: 16.25px; left: 7px; right: 12px; width: auto; height: auto; padding-top: 10px; }
+
+/* Discord's own frame around the channel list's slot: a border on its left and top, painted by #app-body itself, which would show in the gap. */
+#app-body > ::box { border-width: 0; }
+
+/* The panel is drawn in two halves, since the sidebar runs on below the list. The top half is an added box over the sidebar's upper half, behind the header, the banner and the top of the list; the bottom half is the list's own box, which covers the top half's open end and ends with the list. The sidebar keeps a transparent border, so the halves line up with its edges. The label sits on the top half's line, since that is a sibling painted before it; both start 10px into the sidebar (see the banner below). There is no hover outline: a rule cannot reach both halves. */
+#sidebar-nav { background: transparent; border: 2px solid transparent; border-radius: 0; }
+#sidebar-nav::before { content: ""; position: absolute; top: 8px; left: -2px; right: -2px; height: 50%; background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-bottom-width: 0; }
+/* PhoeCord: on Windows (Stable 2.0.101989) the header's layers, painted after the top half, covered its top border by the "channels" label. The line is the header wrapper's own top border instead, which GPUI paints after everything the wrapper holds, in the same place (2px up, where the wrapper's content does not move); the top half keeps the corners, under its side borders, and draws no line of its own (twice drawn, the line would show lighter). */
+#sidebar-nav::before { border-top-width: 0; }
+#sidebar-nav > div:not([id]) { margin-top: -2px; border-width: 2px 0 0 0; border-color: var(--system24-border); }
+#sidebar-nav > #channels { margin-left: -2px; margin-right: -2px; }
+#sidebar-nav > #channels > div { background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-top-width: 0; }
+/* Discord pads the DM list 4px less than a server's, so it moves up by that; its top border takes the place of the line under the search bar it now covers. */
+#sidebar-nav > #channels > #dm-list-box { position: relative; top: -4px; border-top-width: 2px; }
+
+/* Server banner. Discord sizes the header strip's pictures (the blurred copy and the shade) from the width the list was dragged to, not from the panel, so they run 12px past it into the gap; the sidebar clips them at its sides. The clip also cuts at its top, so the sidebar starts 10px higher, with that much padding, to keep the label inside it (the panel's halves and the list are placed absolutely and don't move). The strip covers the panel's right border, which is drawn again over it, on the panel's color since the border's is translucent. */
+#sidebar-nav { overflow-x: hidden; }
+#guild-header-row::after { content: ""; position: absolute; top: 0; bottom: 0; right: -2px; width: 2px; background: var(--system24-bg-4); border-width: 0 2px 0 0; border-color: var(--system24-border); }
+/* The full banner sits under the list, whose box hid it. The list's box is now drawn only from its middle down, where the top half's box ends further down, so the halves still meet. */
+#channel-list-drop { background: transparent; border-color: transparent; }
+#channel-list-drop::before { content: ""; position: absolute; top: 50%; bottom: -2px; left: -2px; right: -2px; background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-top-width: 0; }
+
+/* At the top of the list the header row is the fourth layer; this removes Discord's own light line along its top. (PhoeCord: on Windows, Stable 2.0.101652, the header row's container has no recorded place, so every layer there loses its top border.) */
+#sidebar-nav > div > div:not([id]) { border-top-width: 0; }
+
+/* User panel: under the rail and the channel list, placed by Discord 8px inside the body's padding, which `left` and `bottom` take back (PhoeCord: Phoenix's 8 logical pixels, `dpx`). Discord sizes it from the channel list too, but ends it 16px short of the list's slot, which is 12px wider than the list. So the panel is drawn by an added first child, which reaches 4px further and follows the list when it is resized, in place of the frame Discord outlines it with (the quest banner's wrapper, or on older builds an unnamed child); what it holds widens the same 4px, the quest banner's card too. The panel keeps a border of its own, unseen: Discord sizes the rail's slot from it. `:hover` goes on a container with an ID, so this frame has no hover border. */
+#user-panels { left: -8dpx; bottom: -8dpx; background: transparent; border: 2px solid transparent; }
+#user-panels::before { content: ""; position: absolute; inset: -2px -6px -2px -2px; background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
+#user-panels > div:not(#account-row) { border-width: 0; }
+#user-panels > div, #user-panels > div[id]:not(#account-row) > div { margin-right: -4px; }
+
+/* Content area: the wrappers that painted one flat background become transparent; the 12px between them and the channel list is taken off the list (`right` on #sidebar-nav), since a margin here is laid out twice for two frames after each channel switch; and the column holding the header and the chat row gets the 12px between them. */
+#app-body > div > div:not([id]) { background: transparent; border-width: 0; margin-top: 7px; }
+#app-body > div > div:not([id]) > div:not([id]):nth-child(1) { background: transparent; gap: 12px; }
+
+/* The DM profile stands 12px off the chat. */
+#side-panel-dm-profile { margin-left: 12px; }
+
+/* The member list's slot stands 1px off the chat; 11px more makes the 12px gap, and `width: auto` keeps its right edge at the window's padding. */
+#member-list-aside { width: auto; margin-left: 11px; }
+/* The forum sits lower than the chat by the content's top margin; placed in its slot, it starts 12px under the header and keeps its bottom. */
+#forum-page { position: absolute; top: -7px; bottom: 0; left: 0; right: 0; width: auto; height: auto; }
+/* A thread or forum post open beside the chat: its header and chat become panels with the 12px gap, like the channel's. Its slot (no ID) paints the panel color and stands 1px inside the content's edges, and 9px off the forum; without its padding and with 4px on the left, the panels line up with the rest. The slot and the pane would clip the header's label. */
+#app-body > div > div > div > div:not([id]) > div:not([id]):nth-child(2) { background: transparent; padding: 0 0 0 4px; border-width: 0; overflow: visible; }
+#thread-pane { gap: 12px; overflow: visible; }
+/* It and the forum sit lower than the chat by the content's top margin, as the Friends header does. */
+#member-list-aside { margin-top: -7px; }
+
+/* Chat and input as two panels (system24's "separated" chat bar). chat-pane is a column: the message list (child 2) becomes one panel and the input's wrapper (child 3), which Discord pulls 16px up over the list, sits 12px below it. The list's panel has no ID, so it cannot have a hover border (`:hover` goes on a container with an ID); the input's is drawn on the box inside `#composer-area`, whose label then cuts its border. */
+#chat-pane > div:nth-child(2) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); }
+#chat-pane > div:nth-child(3) { margin-top: 12px; }
+
+/* The message list ends 40px above its bottom to clear the overlapping input and the typing row; with the input outside, the typing row (24px) and a little air are enough. (A Mana layout node, not a container.) */
+#chat-rows > node { padding-bottom: 28px; }
+#composer-area { padding: 0; }
+/* The input's box is rendered by a component, which gives it no position: it is the container without an ID that is not the third child, the empty slot for the typing row. (PhoeCord: inside it, the field's container is the third child on Windows, Stable 2.0.101652, the second on the macOS build this was written on; it is the box's one direct child without an ID either way.) */
+#composer-area > div:not([id]):not(:nth-child(3)) { background: var(--system24-bg-4); border: 2px solid var(--system24-border); border-radius: 0; }
+#composer-area > div:not([id]):not(:nth-child(3)) > div:not([id]) { background: var(--system24-bg-4); border-radius: 0; }
+/* PhoeCord: Stable 2.0.101989 has no surface fill over the input's colour layer, so the layer is what shows (Leaf holds it while its colour changes); the field's scroller is tinted the same. */
+#composer-area > div:not([id]):not(:nth-child(3)) > ColorLayer > div,
+#composer-area > div:not([id]):not(:nth-child(3)) > ColorLayer > Leaf > * { background: var(--system24-bg-4); border-radius: 0; }
+#composer-scroller { background-tint: var(--system24-bg-4); }
+/* Discord's own 1px outline just inside the panel's, which doubled up into a lighter line along its inner edge. (PhoeCord: on Windows the colour layer is inside the input's box.) */
+#composer-area ColorLayer::box { border-width: 0; }
+
+/* "… is typing" sits on the input's top edge; it is moved up into the bottom of the message panel (12px gap, 2px border). Discord paints it from an overlay of its own (root-typing-cover), not from the empty slot it keeps for it in composer-area. */
+#typing-row { position: relative; top: -14px; }
+
+/* Friends page: header, people column and Active Now as panels. */
+#friends-main, #friends-main > div:not([id]) { background: transparent; }
+/* PhoeCord: Stable 2.0.101989 draws the Friends header as #friends-main's own child, without an ID of its own; every Friends header rule names both. */
+/* The Friends header sits lower than the channel header by the content's top margin; this lines them up. */
+#friends-header, #friends-main > #el { height: 49px; margin-top: -7px; margin-bottom: 12px; }
+#friends-active-now { margin-left: 12px; }
+
+/* Panel labels: system24's names on the panels' top borders, each on a patch of the background that cuts the line. A label is the last child of a container with an ID and stands 8px above and 8px right of the panel's corner: `left` counts from inside the side border, where the panel has one. They are a setting (`@param`). The server rail has none: the window's traffic lights sit on that corner. (PhoeCord: the labels are on; `opacity: 0` here hides them. Windows has no traffic lights there, so the rail gets system24's web label, "nav", on its top border: #rail-nav has no border and its panel's starts 7px down.) */
+#rail-nav::after,
+#sidebar-nav::after,
+#user-panels::after,
+#friends-header::after, #friends-main > #el::after,
+#friends-tab-panel::after,
+#friends-active-now::after,
+#channel-header::after,
+#member-list-aside::after,
+#forum-page::after,
+#thread-header::after,
+#chat-pane::after,
+#composer-area::after {
+  position: absolute;
+  top: -8px;
+  left: 8px;
+  padding: 0 4px;
+  background: var(--system24-bg-4);
+  color: var(--system24-text-5);
+  font-family: "DM Mono";
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 16px;
+}
+#sidebar-nav::after,
+#friends-header::after, #friends-main > #el::after,
+#friends-tab-panel::after,
+#friends-active-now::after,
+#channel-header::after,
+#member-list-aside::after,
+#forum-page::after,
+#thread-header::after { left: 6px; }
+#rail-nav::after { content: "nav"; top: 0; }
+#sidebar-nav::after { content: "channels"; top: 0; }
+#user-panels::after { content: "user"; top: -10px; left: 6px; }
+#friends-header::after, #friends-main > #el::after { content: "friends"; }
+#friends-tab-panel::after { content: "list"; }
+#friends-active-now::after { content: "activity"; }
+#channel-header::after { content: "channel"; }
+#member-list-aside::after { content: "members"; }
+#chat-pane::after { content: "chat"; }
+#forum-page::after { content: "forum"; }
+#thread-header::after { content: "thread"; }
+#composer-area::after { content: "input"; }
+
+/* The row and the frames around the content cut what is inside them at their edges, which is where the top row's panels begin. Their labels reach 6px above. */
+#app-body > div, #app-body > div > div:not([id]), #app-body > div > div:not([id]) > div:not([id]):nth-child(1) { overflow: visible; }
+
+/* APP tag in the member list and OFFICIAL tag in the DM list: accent with dark text. */
+#member-app-tag, #dm-official { background: var(--system24-accent-2); color: var(--system24-text-0); }
+#member-app-tag svg, #dm-official svg { color: var(--system24-text-0); }
+
+/* New-messages bar: a full-width accent strip 8px below the top of the chat, as in system24. */
+/* The banner over the server a newcomer must finish joining ("You must complete a few more steps…"): a panel with the 12px gap under it, its left edge in line with the channel list's (which stands that far into its slot). Its container has no place or ID, so the rule names the component that renders it. */
+PendingGuildMemberNotice > div { border: 2px solid var(--system24-border); margin-bottom: 12px; margin-left: 7.5px; width: auto; flex-shrink: 1; min-width: 0; }
+
+#new-messages-bar-controls { top: 8px; }
+#new-messages-bar-controls::box { background: var(--system24-accent-3); border-radius: 0; }
+#mark-as-read:hover { background: var(--system24-accent-4); }
+
+/* The theme's `white` is dark (it sits on accent fills). The server name over a banner uses it too and has to stay light. */
+/* PhoeCord: the name's text itself (Discord names its container
+   #mana-text only where the text can be selected, so the rule goes by its place), not the blurred
+   dark copies Discord draws under it, which come first in that box. The same for the icon of the invite button. */
+#guild-header > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > Text > div { color: var(--system24-text-1); }
+#guild-header-invite > div > div:nth-child(2) svg { color: var(--system24-text-1); }
+#guild-header > div:nth-child(3) svg { color: var(--system24-text-1); }
+'''

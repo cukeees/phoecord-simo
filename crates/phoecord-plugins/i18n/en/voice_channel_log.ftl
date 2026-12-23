@@ -1,0 +1,25 @@
+# VoiceChannelLog: settings, the channel menu entry, its window and lines.
+setting-voice-log-join-leave = Log joins, leaves and moves
+setting-voice-log-mute-deafen = Log server mutes and deafens
+setting-voice-log-video = Log cameras turned on or off
+setting-voice-log-stream = Log streams started or stopped
+setting-voice-log-ignore-blocked = Leave out people you blocked
+setting-voice-log-keep = Keep the logs on disk after a restart
+menu-voice-channel-log = View Voice Channel Logs
+voice_channel_log-title = Voice log: { $channel }
+voice_channel_log-empty = Nothing yet. Changes are listed from now on.
+voice_channel_log-clear = Clear logs
+voice_channel_log-refresh = Refresh
+voice_channel_log-close = Close
+voice_channel_log-join = { $user } joined
+voice_channel_log-leave = { $user } left
+voice_channel_log-to = { $user } moved to { $channel }
+voice_channel_log-from = { $user } moved here from { $channel }
+voice_channel_log-mute = { $user } was muted by the server
+voice_channel_log-unmute = { $user } was unmuted by the server
+voice_channel_log-deafen = { $user } was deafened by the server
+voice_channel_log-undeafen = { $user } was undeafened by the server
+voice_channel_log-video-on = { $user } turned the camera on
+voice_channel_log-video-off = { $user } turned the camera off
+voice_channel_log-stream-on = { $user } started streaming
+voice_channel_log-stream-off = { $user } stopped streaming

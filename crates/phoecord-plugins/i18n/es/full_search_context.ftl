@@ -1,0 +1,27 @@
+# FullSearchContext: the button under Home and its window (P.77).
+fsc-button = Resultados de búsqueda
+fsc-title = Resultados de búsqueda ({ $count })
+fsc-no-search = Busca mensajes primero: esta ventana muestra los resultados de tu última búsqueda.
+fsc-no-window = Esta compilación no puede dibujar la ventana.
+fsc-no-text = (sin texto)
+fsc-empty = No quedan resultados.
+fsc-attachments = Archivos adjuntos: { $count }
+fsc-copy-text = Copiar texto
+fsc-copy-link = Copiar enlace del mensaje
+fsc-copy-id = Copiar ID del mensaje
+fsc-copy-author-id = Copiar ID del autor
+fsc-copy-channel-id = Copiar ID del canal
+fsc-pin = Fijar mensaje
+fsc-unpin = Desfijar mensaje
+fsc-delete = Eliminar mensaje
+fsc-delete-really = Haz clic otra vez para eliminar
+fsc-delete-confirm = Haz clic en "Haz clic otra vez para eliminar" para eliminar este mensaje para todos.
+fsc-copied = Copiado.
+fsc-shown = Mostrado en una notificación: esta compilación no puede copiar.
+fsc-pinned = Fijado.
+fsc-unpinned = Desfijado.
+fsc-deleted = Eliminado.
+fsc-no-permission = Discord denegó la acción (403): te falta el permiso correspondiente.
+fsc-refused = Discord respondió { $status }.
+fsc-failed = No se pudo contactar con Discord: { $error }
+fsc-close = Cerrar

@@ -1,0 +1,8 @@
+---
+import Base from "../layouts/Base.astro";
+import Download from "../components/Download.astro";
+import { t } from "../i18n";
+---
+<Base lang="en" path="/download" title={t("en").downloadPage.title} description={t("en").downloadPage.lead}>
+  <Download lang="en" />
+</Base>

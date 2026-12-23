@@ -1,0 +1,82 @@
+# Built-in high-contrast theme (task 2.3.2, on real tokens since 2.3.1).
+#
+# Black surfaces, white text, saturated status colours; every text colour is at least 7:1 on every
+# surface below (WCAG AAA; white on #1a1a1a is 17:1, #d0d0d0 on #1a1a1a 11:1).
+# The keys are Phoenix's own palette tokens (`crates/phoecord-loader/src/theme/tokens_data.txt`), so
+# they are read by the real client.
+#
+# Checked on Phoenix Stable 2.0.101321 (a screenshot of this theme's first version): the chat and
+# the member list were painted by `background-base-lower`, and the server rail, the channel list,
+# the title bar and the chat header by `background-base-lowest`, so those two are confirmed and now
+# both black (the first version made the left side #141414, which looked grey next to the right).
+# The chat input (#222327), the selected channel row (#2e2e30) and the menus were not themed by any
+# token of the first version. The tokens under "guessed" are the likely owners of those surfaces
+# (Discord's own `--channeltextarea-background`, `--background-surface-*`, `--background-secondary-alt`
+# variables); a wrong guess shows up as the wrong panel changing colour, never as a crash.
+
+name = "High Contrast"
+
+[colors]
+# Confirmed on 2.0.101321.
+background-base-low = "#000000"
+background-base-lower = "#000000"
+background-base-lowest = "#000000"
+background-surface-high = "#000000"
+text-default = "#ffffff"
+text-muted = "#d0d0d0"
+text-link = "#66ccff"
+background-brand = "#8c9eff"
+status-online = "#3ddc84"
+status-warning = "#ffd400"
+status-danger = "#ff6b6b"
+# Guessed (not checked live yet): the other surfaces.
+background-surface-higher = "#000000"
+background-surface-highest = "#0d0d0d"
+bg-surface-raised = "#0d0d0d"
+background-secondary-alt = "#000000"
+channel-background-default = "#000000"
+chat-background = "#000000"
+chat-background-default = "#000000"
+panel-bg = "#000000"
+app-frame-background = "#000000"
+modal-background = "#000000"
+modal-footer-background = "#000000"
+tab-bar-background = "#000000"
+card-background-default = "#0d0d0d"
+chat-input-background = "#1a1a1a"
+channeltextarea-background = "#1a1a1a"
+input-background-default = "#1a1a1a"
+interactive-background-hover = "#1a1a1a"
+interactive-background-selected = "#262626"
+# Names, headings, channels, icons, inputs and code: without these Discord's own colours stay
+# (not checked live yet).
+text-strong = "#ffffff"
+text-subtle = "#d0d0d0"
+chat-text-muted = "#d0d0d0"
+channels-default = "#d0d0d0"
+redesign-channel-name-text = "#d0d0d0"
+interactive-text-default = "#ffffff"
+interactive-text-hover = "#ffffff"
+interactive-text-active = "#ffffff"
+interactive-icon-default = "#ffffff"
+interactive-icon-hover = "#ffffff"
+interactive-icon-active = "#ffffff"
+icon-default = "#d0d0d0"
+icon-strong = "#ffffff"
+icon-subtle = "#d0d0d0"
+channel-icon = "#d0d0d0"
+input-text-default = "#ffffff"
+input-placeholder-text-default = "#d0d0d0"
+channel-text-area-placeholder = "#d0d0d0"
+text-code = "#ffffff"
+background-code = "#0d0d0d"
+# Buttons in the accent colour, their text black (8.4:1; white is 2.5:1 on it).
+control-primary-background-default = "#8c9eff"
+control-primary-background-hover = "#a3b1ff"
+control-primary-background-active = "#b8c3ff"
+control-primary-text-default = "#000000"
+control-primary-text-hover = "#000000"
+control-primary-text-active = "#000000"
+control-primary-icon-default = "#000000"
+control-primary-icon-hover = "#000000"
+control-primary-icon-active = "#000000"

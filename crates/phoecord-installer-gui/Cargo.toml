@@ -1,0 +1,158 @@
+[package]
+name = "phoecord-installer-gui"
+description = "PhoeCord installer window: terms, install / repair / uninstall, plugin packages"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[[bin]]
+name = "phoecord-installer"
+path = "src/main.rs"
+
+[build-dependencies]
+winresource.workspace = true
+
+[dependencies]
+phoecord-bypass.workspace = true
+phoecord-catalog = { path = "../phoecord-catalog" }
+phoecord-core.workspace = true
+phoecord-i18n = { path = "../phoecord-i18n" }
+phoecord-installer = { path = "../phoecord-installer" }
+# The supported Discord build's manifest (2.4.22); without the DLL itself.
+phoecord-loader = { path = "../phoecord-loader", default-features = false }
+phoecord-plugin-runtime.workspace = true
+phoecord-plugins.workspace = true
+phoecord-proxy.workspace = true
+anyhow.workspace = true
+dirs.workspace = true
+eframe = { version = "0.33", default-features = false, features = ["accesskit", "default_fonts", "glow", "persistence", "wayland", "x11"] }
+egui-phosphor = "0.11"
+fastrand = "2"
+# The themes tab decodes the background picture for its preview; webp and bmp are among the
+# formats its picker offers.
+image = { workspace = true, features = ["webp", "bmp"] }
+serde.workspace = true
+# float_roundtrip: exact float parsing, so a .pds.json number reads as PDSTheme (Python) reads it.
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+# PDSTheme's UI sounds in the themes tab (pds/sound.py plays them with QtMultimedia): output and
+# WAV decoding only, no recording and no other formats.
+rodio = { version = "0.23", default-features = false, features = ["playback", "wav"] }
+# Writes `[bypass]` into config.toml with the user's comments kept (src/bypass.rs).
+toml_edit = "0.25"
+rfd = { version = "0.16", default-features = false, features = ["xdg-portal", "tokio"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# The update and first-start splash is a window of its own that must not get a Dock icon.
+winit = { version = "0.30", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true
+
+# Native installers (`cargo packager --release`, see scripts/package/README.md): the NSIS setup
+# .exe on Windows (the one Windows installer, ruling 2.4.5 Q1), PhoeCord.app in a .dmg on macOS,
+# a .deb on Linux; the .rpm comes from `cargo generate-rpm` ([package.metadata.generate-rpm]
+# below, ruling Q2). Both binaries ship together: the window finds `phoecord` next to itself.
+[package.metadata.packager]
+product-name = "PhoeCord"
+identifier = "dev.phoecord.installer"
+publisher = "Cheterin Group"
+copyright = "Copyright (C) 2026 Cheterin Group. GPL-3.0-or-later."
+category = "Utility"
+description = "Native mod loader for Discord: install, repair and remove PhoeCord and its plugins"
+homepage = "https://github.com/Nanda070/phoecord"
+license-file = "../../LICENSE"
+icons = ["assets/icon/icon.icns", "assets/icon/icon.ico", "assets/icon/icon-256.png"]
+out-dir = "../../target/packages"
+binaries-dir = "../../target/release"
+# The loader is built everywhere so one command works on every OS; only the NSIS template ships it.
+before-packaging-command = "cargo build --release --locked -p phoecord-installer-gui -p phoecord-cli -p phoecord-loader"
+binaries = [
+    { path = "phoecord-installer", main = true },
+    { path = "phoecord", main = false },
+]
+formats = ["nsis", "app", "dmg", "deb"]
+# The licences travel with the app (owner, PR #66 review): next to the exe on Windows, in
+# Contents/Resources of the .app on macOS, in /usr/lib/phoecord-installer on Linux.
+resources = [
+    { src = "../../LICENSE", target = "LICENSE" },
+    { src = "../../NOTICE", target = "NOTICE" },
+    { src = "../../LICENSES", target = "LICENSES" },
+    # The Linux loader, preloaded into Phoenix (3.4.5): `/usr/lib/phoecord-installer/` in the .deb,
+    # where `phoecord` looks (`loader::default_source`). The bracket keeps this a glob, so it
+    # matches nothing, and ships nothing, on Windows and macOS (the loader is a .dll or .dylib there).
+    { src = "../../target/release/libphoecord_loader.s[o]", target = "." },
+]
+
+[package.metadata.packager.macos]
+minimum-system-version = "13.0"
+# The macOS loader goes into `PhoeCord.app/Contents/Frameworks`, where `phoecord launch` looks for
+# it (`loader::default_source`) to insert it into the re-signed Phoenix copy (P.89).
+frameworks = ["../../target/release/libphoecord_loader.dylib"]
+
+[package.metadata.packager.nsis]
+# Per-user install (no administrator prompt), like Discord itself.
+installer-mode = "currentUser"
+# PhoeCord's copy of cargo-packager's template: ships the loader in `loader\`, stops the proxy
+# before files are replaced, runs `phoecord uninstall` when PhoeCord is removed (rulings Q3, Q6, Q7)
+# and understands the updater's `/LAUNCHPROXY`.
+template = "assets/installer/nsis/installer.nsi"
+installer-icon = "assets/icon/icon.ico"
+header-image = "assets/installer/nsis-header.bmp"
+sidebar-image = "assets/installer/nsis-sidebar.bmp"
+languages = ["English", "Russian", "Turkish"]
+# The strings of cargo-packager's own pages and PhoeCord's one; without these they stay English.
+# (`nsis.custom_language_files` in its docs; the kebab-case key is singular in 0.11.)
+custom-language-file = { Russian = "assets/installer/nsis/Russian.nsh", Turkish = "assets/installer/nsis/Turkish.nsh" }
+display-language-selector = true
+
+[package.metadata.packager.dmg]
+background = "assets/installer/dmg-background.png"
+window-size = { width = 640, height = 400 }
+app-position = { x = 180, y = 190 }
+application-folder-position = { x = 460, y = 190 }
+
+[package.metadata.packager.deb]
+# The package dpkg knows (the updater checks /var/lib/dpkg/info/phoecord.list).
+package-name = "phoecord"
+section = "net"
+# certutil trusts the CA in the NSS stores Discord reads; libGL and xkbcommon are loaded by the
+# window at run time, so dpkg cannot see them. cargo-packager writes only `Depends`. libasound2
+# (the UI sounds) is linked; Ubuntu 24.04 names it libasound2t64.
+depends = ["libnss3-tools", "libgl1", "libxkbcommon0", "libasound2t64 | libasound2"]
+# The same menu entry as the .rpm (one file for both: Russian comment, StartupWMClass, no stray space).
+desktop-template = "assets/linux/phoecord-installer.desktop"
+
+# `cargo generate-rpm -p crates/phoecord-installer-gui` after `cargo packager` (ruling Q2). The same
+# files as the .deb: both binaries in /usr/bin, a menu entry for the window, its icon, the licences.
+[package.metadata.generate-rpm]
+name = "phoecord"
+summary = "PhoeCord: Vencord-style plugins for Discord (installer window and proxy)"
+release = "1"
+assets = [
+    { source = "target/release/phoecord-installer", dest = "/usr/bin/phoecord-installer", mode = "755" },
+    { source = "target/release/phoecord", dest = "/usr/bin/phoecord", mode = "755" },
+    { source = "assets/linux/phoecord-installer.desktop", dest = "/usr/share/applications/phoecord-installer.desktop", mode = "644" },
+    { source = "assets/icon/icon-256.png", dest = "/usr/share/icons/hicolor/256x256/apps/phoecord-installer.png", mode = "644" },
+    # The loader Phoenix is started with (`LD_PRELOAD`); the same place as in the .deb.
+    { source = "target/release/libphoecord_loader.so", dest = "/usr/lib/phoecord-installer/libphoecord_loader.so", mode = "755" },
+    { source = "../../LICENSE", dest = "/usr/share/licenses/phoecord/LICENSE", mode = "644", doc = true },
+    { source = "../../NOTICE", dest = "/usr/share/licenses/phoecord/NOTICE", mode = "644", doc = true },
+    { source = "../../LICENSES/*", dest = "/usr/share/licenses/phoecord/LICENSES/", mode = "644", doc = true },
+]
+
+# Shared libraries the window loads at run time (named by soname, so Fedora and openSUSE both
+# resolve them); the ones the binaries link are found by auto-req.
+[package.metadata.generate-rpm.requires]
+"libGL.so.1()(64bit)" = "*"
+"libxkbcommon.so.0()(64bit)" = "*"
+
+[package.metadata.generate-rpm.recommends]
+# certutil (Fedora: nss-tools, openSUSE: mozilla-nss-tools) trusts the CA in the NSS stores.
+"/usr/bin/certutil" = "*"

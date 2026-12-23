@@ -1,0 +1,243 @@
+---
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { t, type Lang } from "../i18n";
+import { loadPlugins, releaseOf, type Layer, type Release, type Section, type Status } from "../lib/plugins";
+import { REPO } from "../lib/release";
+import PluginCard from "./PluginCard.astro";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang).pluginsPage;
+const plugins = loadPlugins();
+const order: Record<Status, number> = { done: 0, partial: 1, planned: 2, replaced: 3, na: 4 };
+const sections: Section[] = ["vencord", "userplugin", "desktop", "core"];
+const bySection = sections.map((sec) => ({
+  sec,
+  items: plugins
+    .filter((p) => p.section === sec)
+    .sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name)),
+}));
+// Each group is one URL query key; "all" is the key left out. Values match the cards' data-*.
+const groups: { key: "status" | "release" | "type"; values: string[]; label: (v: string) => string; count: (v: string) => number }[] = [
+  {
+    key: "status",
+    values: ["done", "partial", "planned", "na"] satisfies Status[],
+    label: (v) => s.status[v as Status],
+    count: (v) => plugins.filter((p) => p.status === v || (v === "na" && p.status === "replaced")).length,
+  },
+  {
+    key: "release",
+    values: ["v1.0", "1.x", "none"] satisfies Release[],
+    label: (v) => s.release[v as Release],
+    count: (v) => plugins.filter((p) => releaseOf(p.target) === v).length,
+  },
+  {
+    key: "type",
+    values: ["network", "network+ui", "ui", "theme"] satisfies Layer[],
+    label: (v) => s.layer[v as Layer],
+    count: (v) => plugins.filter((p) => p.layer === v).length,
+  },
+];
+const ready = plugins.filter((p) => p.status === "done").length;
+const planned = plugins.filter((p) => p.status === "planned").length;
+const statusGroup = groups[0];
+const panelGroups = groups.slice(1);
+
+// Third-party WASM plugins from the catalog (empty until the first community plugin is listed).
+interface CatalogEntry { id: string; name?: string; description?: string; repository?: string }
+const catalog = JSON.parse(readFileSync(resolve(process.cwd(), "../catalog/plugins.json"), "utf8")) as { plugins: CatalogEntry[] };
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>{s.title}</h1>
+    <p>{s.lead}</p>
+    <p class="counts">
+      <span><b>{plugins.length}</b> {s.counts.total}</span>
+      <span><b>{ready}</b> {s.counts.ready}</span>
+      <span><b>{planned}</b> {s.counts.planned}</span>
+    </p>
+  </div>
+</section>
+
+<noscript><style is:inline>.catalogue .side > .search, .catalogue .side > .fgroup, .catalogue .mfilters { display: none; }</style></noscript>
+<div class="wrap catalogue">
+  <aside class="side" aria-label={s.filtersButton}>
+    <input class="search" data-search type="search" placeholder={s.search} aria-label={s.search} autocomplete="off" />
+    {groups.map((g) => (
+      <div class="fgroup">
+        <h3 id={`f-${g.key}`}>{s.filters[g.key]}</h3>
+        <div class="opts" role="group" aria-labelledby={`f-${g.key}`}>
+          {["all", ...g.values].map((v) => (
+            <button class="opt" type="button" data-group={g.key} data-filter={v} aria-pressed={v === "all" ? "true" : "false"}>
+              {v === "all" ? s.all : g.label(v)}<i>{v === "all" ? plugins.length : g.count(v)}</i>
+            </button>
+          ))}
+        </div>
+      </div>
+    ))}
+    <div>
+      <p class="legend-title">{s.legendTitle}</p>
+      <ul class="legend">
+        <li class="net">{s.legend.network}</li>
+        <li class="ui">{s.legend.ui}</li>
+        <li class="theme">{s.legend.theme}</li>
+      </ul>
+    </div>
+  </aside>
+
+  <div>
+    <div class="mfilters">
+      <div class="msearch">
+        <input class="search" data-search type="search" placeholder={s.search} aria-label={s.search} autocomplete="off" />
+        <details class="fbtn" id="fpanel-toggle">
+          <summary>{s.filtersButton} <b id="fcount" hidden>0</b></summary>
+        </details>
+      </div>
+      <div class="chiprow" role="group" aria-label={s.filters.status}>
+        {["all", ...statusGroup.values].map((v) => (
+          <button class="chip" type="button" data-group="status" data-filter={v} aria-pressed={v === "all" ? "true" : "false"}>
+            {v === "all" ? s.all : statusGroup.label(v)}
+          </button>
+        ))}
+      </div>
+      <div class="fpanel" id="fpanel" hidden>
+        {panelGroups.map((g) => (
+          <div class="fgroup">
+            <h3 id={`fm-${g.key}`}>{s.filters[g.key]}</h3>
+            <div class="opts" role="group" aria-labelledby={`fm-${g.key}`}>
+              {["all", ...g.values].map((v) => (
+                <button class="opt" type="button" data-group={g.key} data-filter={v} aria-pressed={v === "all" ? "true" : "false"}>
+                  {v === "all" ? s.all : g.label(v)}<i>{v === "all" ? plugins.length : g.count(v)}</i>
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+        <ul class="legend">
+          <li class="net">{s.legend.network}</li>
+          <li class="ui">{s.legend.ui}</li>
+          <li class="theme">{s.legend.theme}</li>
+        </ul>
+      </div>
+    </div>
+
+    {bySection.map(({ sec, items }) => (
+      <section class="psec" data-section={sec}>
+        <h2>{s.sections[sec]} <span>{items.length}</span></h2>
+        <div class="plugin-grid">
+          {items.map((p) => <PluginCard plugin={p} lang={lang} />)}
+        </div>
+      </section>
+    ))}
+    <div role="status"><p class="empty" id="empty" hidden>{s.empty}</p></div>
+
+    <section class="psec">
+      <h2>{s.community}</h2>
+      {catalog.plugins.length === 0 ? (
+        <p class="muted">{s.communityEmpty} <a href={`${REPO}/tree/main/docs/plugins`}>{s.writeOne} →</a></p>
+      ) : (
+        <div class="plugin-grid">
+          {catalog.plugins.map((c) => (
+            <article class="plugin">
+              <h3>{c.name ?? c.id}</h3>
+              {c.description && <p>{c.description}</p>}
+              {c.repository && <a href={c.repository} rel="noopener">{c.repository.replace(/^https?:\/\//, "")}</a>}
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</div>
+
+<script>
+  // The search and the three filters combine; their state lives in the URL query
+  // (?q=…&status=…&release=…&type=…), so a reload or a shared link shows the same list.
+  // The desktop sidebar and the phone bar are two views of the same state.
+  type Key = "status" | "release" | "type";
+  const KEYS: Key[] = ["status", "release", "type"];
+  const inputs = Array.from(document.querySelectorAll<HTMLInputElement>("[data-search]"));
+  const empty = document.getElementById("empty")!;
+  const count = document.getElementById("fcount")!;
+  const panel = document.getElementById("fpanel")!;
+  const toggle = document.getElementById("fpanel-toggle") as HTMLDetailsElement;
+  const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-group]"));
+  const chosen: Record<Key, string> = { status: "all", release: "all", type: "all" };
+  let term = "";
+
+  function matches(el: HTMLElement): boolean {
+    const st = el.dataset.status;
+    if (chosen.status !== "all" && st !== chosen.status && !(chosen.status === "na" && st === "replaced")) return false;
+    if (chosen.release !== "all" && el.dataset.release !== chosen.release) return false;
+    if (chosen.type !== "all" && el.dataset.type !== chosen.type) return false;
+    return !term || el.dataset.text!.includes(term);
+  }
+
+  function apply() {
+    let shown = 0;
+    document.querySelectorAll<HTMLElement>(".psec[data-section]").forEach((sec) => {
+      let inSec = 0;
+      sec.querySelectorAll<HTMLElement>(".plugin").forEach((el) => {
+        const ok = matches(el);
+        if (ok && el.hidden) el.classList.add("back-in");
+        else if (!ok) el.classList.remove("back-in");
+        el.hidden = !ok;
+        if (ok) inSec++;
+      });
+      sec.hidden = inSec === 0;
+      shown += inSec;
+    });
+    empty.hidden = shown !== 0;
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(chosen[b.dataset.group as Key] === b.dataset.filter)));
+    const active = KEYS.filter((k) => chosen[k] !== "all").length;
+    count.textContent = String(active);
+    count.hidden = active === 0;
+  }
+
+  function save() {
+    const params = new URLSearchParams(location.search);
+    if (term) params.set("q", term);
+    else params.delete("q");
+    for (const k of KEYS) {
+      if (chosen[k] === "all") params.delete(k);
+      else params.set(k, chosen[k]);
+    }
+    const query = params.toString();
+    history.replaceState(null, "", location.pathname + (query ? `?${query}` : "") + location.hash);
+  }
+
+  function load() {
+    const params = new URLSearchParams(location.search);
+    const q = params.get("q") ?? "";
+    inputs.forEach((i) => (i.value = q));
+    term = q.trim().toLowerCase();
+    for (const k of KEYS) {
+      const v = params.get(k);
+      // Only values a button offers; anything else in a hand-edited link falls back to "all".
+      chosen[k] = v && buttons.some((b) => b.dataset.group === k && b.dataset.filter === v) ? v : "all";
+    }
+    apply();
+  }
+
+  inputs.forEach((input) =>
+    input.addEventListener("input", () => {
+      inputs.forEach((other) => other !== input && (other.value = input.value));
+      term = input.value.trim().toLowerCase();
+      apply();
+      save();
+    }),
+  );
+  buttons.forEach((b) =>
+    b.addEventListener("click", () => {
+      chosen[b.dataset.group as Key] = b.dataset.filter!;
+      apply();
+      save();
+    }),
+  );
+  // The Filters <details> opens the panel under the bar (the panel is outside the summary's box).
+  toggle.addEventListener("toggle", () => (panel.hidden = !toggle.open));
+  // Back/forward restores from the bfcache with the old field values; read the URL again.
+  window.addEventListener("pageshow", load);
+  load();
+</script>

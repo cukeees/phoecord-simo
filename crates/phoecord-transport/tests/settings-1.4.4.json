@@ -1,0 +1,1579 @@
+{
+  "no_track": {},
+  "dearrow": {
+    "dearrowByDefault": {
+      "kind": "bool",
+      "options": []
+    },
+    "replaceElements": {
+      "kind": "choice",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "fix_images_quality": {
+    "originalImagesInChat": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "gif_provider_switcher": {
+    "provider": {
+      "kind": "choice",
+      "options": [
+        "tenor",
+        "giphy",
+        "klipy"
+      ]
+    }
+  },
+  "greet_sticker_picker": {
+    "sticker": {
+      "kind": "choice",
+      "options": [
+        "client",
+        "wumpus",
+        "nelly",
+        "clyde",
+        "choco",
+        "doggo",
+        "peach"
+      ]
+    },
+    "greet_mode": {
+      "kind": "choice",
+      "options": [
+        "greet",
+        "message"
+      ]
+    },
+    "multi_greet": {
+      "kind": "list",
+      "options": []
+    }
+  },
+  "sticker_paste": {},
+  "super_reaction_tweaks": {},
+  "no_server_emojis": {
+    "shownEmojis": {
+      "kind": "choice",
+      "options": [
+        "onlyUnicode",
+        "currentServer",
+        "all"
+      ]
+    }
+  },
+  "silent_typing": {
+    "isEnabled": {
+      "kind": "bool",
+      "options": []
+    },
+    "showIcon": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "clear_urls": {
+    "extra_rules": {
+      "kind": "list",
+      "options": []
+    }
+  },
+  "fix_embeds": {
+    "twitter": {
+      "kind": "bool",
+      "options": []
+    },
+    "twitterDomain": {
+      "kind": "choice",
+      "options": [
+        "fixupx.com",
+        "fxtwitter.com",
+        "vxtwitter.com",
+        "custom"
+      ]
+    },
+    "customTwitterDomain": {
+      "kind": "text",
+      "options": []
+    },
+    "instagram": {
+      "kind": "bool",
+      "options": []
+    },
+    "instagramDomain": {
+      "kind": "choice",
+      "options": [
+        "kkinstagram.com",
+        "kirkstagram.com",
+        "eeinstagram.com",
+        "vxinstagram.com",
+        "instagramez.com",
+        "custom"
+      ]
+    },
+    "customInstagramDomain": {
+      "kind": "text",
+      "options": []
+    },
+    "tiktok": {
+      "kind": "bool",
+      "options": []
+    },
+    "tiktokDomain": {
+      "kind": "choice",
+      "options": [
+        "tnktok.com",
+        "vxtiktok.com",
+        "tfxktok.com",
+        "custom"
+      ]
+    },
+    "customTiktokDomain": {
+      "kind": "text",
+      "options": []
+    },
+    "customRules": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "unindent": {},
+  "game_activity_toggle": {
+    "showButton": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "relationship_notifier": {
+    "friends": {
+      "kind": "bool",
+      "options": []
+    },
+    "friend_requests": {
+      "kind": "bool",
+      "options": []
+    },
+    "servers": {
+      "kind": "bool",
+      "options": []
+    },
+    "groups": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "gif_paste": {},
+  "better_upload_button": {},
+  "ctrl_enter_send": {},
+  "composer_select": {
+    "wholeText": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "no_masked_url_paste": {},
+  "fake_nitro": {
+    "transformEmojis": {
+      "kind": "bool",
+      "options": []
+    },
+    "transformStickers": {
+      "kind": "bool",
+      "options": []
+    },
+    "transformCompoundSentence": {
+      "kind": "bool",
+      "options": []
+    },
+    "emoji_size": {
+      "kind": "number",
+      "options": []
+    },
+    "hyperlinks": {
+      "kind": "bool",
+      "options": []
+    },
+    "unlock_pickers": {
+      "kind": "bool",
+      "options": []
+    },
+    "enableStreamQualityBypass": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "message_logger": {
+    "deleteStyle": {
+      "kind": "choice",
+      "options": [
+        "off",
+        "overlay",
+        "text"
+      ]
+    },
+    "collapseDeleted": {
+      "kind": "bool",
+      "options": []
+    },
+    "editHistory": {
+      "kind": "choice",
+      "options": [
+        "off",
+        "link",
+        "below"
+      ]
+    },
+    "keepAttachments": {
+      "kind": "bool",
+      "options": []
+    },
+    "ignoreBots": {
+      "kind": "bool",
+      "options": []
+    },
+    "ignoreSelf": {
+      "kind": "bool",
+      "options": []
+    },
+    "ignoreUsers": {
+      "kind": "text",
+      "options": []
+    },
+    "ignoreChannels": {
+      "kind": "text",
+      "options": []
+    },
+    "ignoreGuilds": {
+      "kind": "text",
+      "options": []
+    },
+    "keepAcrossRestarts": {
+      "kind": "bool",
+      "options": []
+    },
+    "daysToKeep": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "i_love_spam": {},
+  "no_blocked_messages": {
+    "filter_history": {
+      "kind": "bool",
+      "options": []
+    },
+    "apply_to_ignored_users": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "block_keywords": {
+    "blockedWords": {
+      "kind": "text",
+      "options": []
+    },
+    "useRegex": {
+      "kind": "bool",
+      "options": []
+    },
+    "caseSensitive": {
+      "kind": "bool",
+      "options": []
+    },
+    "checkEmbeds": {
+      "kind": "bool",
+      "options": []
+    },
+    "notifyInvalidRegex": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "fake_profile_themes": {
+    "nitroFirst": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "no_profile_themes": {},
+  "quick_reply": {
+    "shouldMention": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "no_reply_mention": {
+    "user_list": {
+      "kind": "text",
+      "options": []
+    },
+    "role_list": {
+      "kind": "text",
+      "options": []
+    },
+    "should_ping_listed": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "text_replace": {},
+  "send_timestamps": {
+    "replace_message_contents": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "anonymise_file_names": {
+    "anonymise_by_default": {
+      "kind": "bool",
+      "options": []
+    },
+    "method": {
+      "kind": "choice",
+      "options": [
+        0,
+        1,
+        2
+      ]
+    },
+    "randomised_length": {
+      "kind": "number",
+      "options": []
+    },
+    "consistent": {
+      "kind": "text",
+      "options": []
+    },
+    "prefix": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "spoiler_mode": {},
+  "gif_names": {
+    "replace": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "server_list_indicators": {
+    "mode": {
+      "kind": "choice",
+      "options": [
+        "friends",
+        "servers",
+        "both"
+      ]
+    }
+  },
+  "silent_message_toggle": {
+    "always_silent": {
+      "kind": "bool",
+      "options": []
+    },
+    "auto_disable": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "valid_user": {
+    "max_per_message": {
+      "kind": "number",
+      "options": []
+    },
+    "max_per_minute": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "valid_reply": {
+    "max_per_message": {
+      "kind": "number",
+      "options": []
+    },
+    "max_per_minute": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "message_link_embeds": {
+    "listMode": {
+      "kind": "choice",
+      "options": [
+        "blacklist",
+        "whitelist"
+      ]
+    },
+    "idList": {
+      "kind": "text",
+      "options": []
+    },
+    "max_links": {
+      "kind": "number",
+      "options": []
+    },
+    "max_per_minute": {
+      "kind": "number",
+      "options": []
+    },
+    "messageBackgroundColor": {
+      "kind": "bool",
+      "options": []
+    },
+    "automodEmbeds": {
+      "kind": "choice",
+      "options": [
+        "never",
+        "prefer",
+        "always"
+      ]
+    }
+  },
+  "new_guild_settings": {
+    "guild": {
+      "kind": "bool",
+      "options": []
+    },
+    "everyone": {
+      "kind": "bool",
+      "options": []
+    },
+    "role": {
+      "kind": "bool",
+      "options": []
+    },
+    "events": {
+      "kind": "bool",
+      "options": []
+    },
+    "highlights": {
+      "kind": "bool",
+      "options": []
+    },
+    "messages": {
+      "kind": "choice",
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "override_forum_defaults": {
+    "defaultLayout": {
+      "kind": "choice",
+      "options": [
+        1,
+        2
+      ]
+    },
+    "defaultSortOrder": {
+      "kind": "choice",
+      "options": [
+        0,
+        1
+      ]
+    }
+  },
+  "pause_invites_forever": {},
+  "read_all_notifications_button": {
+    "max_channels": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "platform_indicators": {},
+  "view_icons": {
+    "format": {
+      "kind": "choice",
+      "options": [
+        "webp",
+        "png",
+        "jpg"
+      ]
+    },
+    "imgSize": {
+      "kind": "choice",
+      "options": [
+        "128",
+        "256",
+        "512",
+        "1024",
+        "2048",
+        "4096"
+      ]
+    }
+  },
+  "copy_user_urls": {},
+  "reverse_image_search": {},
+  "image_zoom": {
+    "saveZoomValues": {
+      "kind": "bool",
+      "options": []
+    },
+    "invertScroll": {
+      "kind": "bool",
+      "options": []
+    },
+    "nearestNeighbour": {
+      "kind": "bool",
+      "options": []
+    },
+    "square": {
+      "kind": "bool",
+      "options": []
+    },
+    "zoom": {
+      "kind": "number",
+      "options": []
+    },
+    "size": {
+      "kind": "number",
+      "options": []
+    },
+    "zoomSpeed": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "account_panel_server_profile": {
+    "prioritizeServerProfile": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "picture_in_picture": {
+    "loop": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "image_filename": {
+    "showFullUrl": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "hide_media": {},
+  "reveal_all_spoilers": {},
+  "copy_emoji_markdown": {
+    "copyUnicode": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "copy_file_contents": {},
+  "quick_mention": {},
+  "radial_status": {},
+  "add_attachments": {},
+  "one_ping_per_dm": {
+    "channelToAffect": {
+      "kind": "choice",
+      "options": [
+        "both_dms",
+        "user_dm",
+        "group_dm"
+      ]
+    },
+    "allowMentions": {
+      "kind": "bool",
+      "options": []
+    },
+    "allowEveryone": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "sort_friend_requests": {
+    "showDates": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "preview_message": {},
+  "better_search": {},
+  "jump_to_top": {},
+  "permission_free_will": {
+    "lockout": {
+      "kind": "bool",
+      "options": []
+    },
+    "onboarding": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "full_search_context": {},
+  "better_gif_alt_text": {},
+  "better_gif_picker": {},
+  "replace_google_search": {
+    "customEngineName": {
+      "kind": "text",
+      "options": []
+    },
+    "customEngineURL": {
+      "kind": "text",
+      "options": []
+    },
+    "replacementEngine": {
+      "kind": "choice",
+      "options": [
+        "off",
+        "custom",
+        "Google",
+        "DuckDuckGo",
+        "Brave",
+        "Bing",
+        "Yahoo",
+        "Yandex",
+        "GitHub",
+        "Reddit",
+        "Wikipedia",
+        "Startpage",
+        "Kagi"
+      ]
+    }
+  },
+  "direct_file_download": {},
+  "always_animate": {},
+  "permissions_viewer": {
+    "permissionsSortOrder": {
+      "kind": "choice",
+      "options": [
+        0,
+        1
+      ]
+    }
+  },
+  "typing_indicator": {
+    "includeCurrentChannel": {
+      "kind": "bool",
+      "options": []
+    },
+    "includeMutedChannels": {
+      "kind": "bool",
+      "options": []
+    },
+    "includeIgnoredUsers": {
+      "kind": "bool",
+      "options": []
+    },
+    "includeBlockedUsers": {
+      "kind": "bool",
+      "options": []
+    },
+    "indicatorMode": {
+      "kind": "choice",
+      "options": [
+        "both",
+        "dots",
+        "avatars"
+      ]
+    }
+  },
+  "user_voice_show": {
+    "showInUserProfileModal": {
+      "kind": "bool",
+      "options": []
+    },
+    "showInMemberList": {
+      "kind": "bool",
+      "options": []
+    },
+    "showInMessages": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "member_count": {},
+  "keyword_notify": {
+    "keywords": {
+      "kind": "list",
+      "options": []
+    },
+    "wholeWords": {
+      "kind": "bool",
+      "options": []
+    },
+    "scope": {
+      "kind": "choice",
+      "options": [
+        "picked",
+        "all"
+      ]
+    },
+    "servers": {
+      "kind": "list",
+      "options": []
+    }
+  },
+  "better_sessions": {
+    "backgroundCheck": {
+      "kind": "bool",
+      "options": []
+    },
+    "checkInterval": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "implicit_relationships": {
+    "sortByAffinity": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "mutual_group_dms": {},
+  "who_reacted": {},
+  "message_latency": {
+    "latency": {
+      "kind": "number",
+      "options": []
+    },
+    "detectDiscordKotlin": {
+      "kind": "bool",
+      "options": []
+    },
+    "showMillis": {
+      "kind": "bool",
+      "options": []
+    },
+    "ignoreSelf": {
+      "kind": "bool",
+      "options": []
+    },
+    "markSlow": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "timezone_db": {
+    "showInMessages": {
+      "kind": "bool",
+      "options": []
+    },
+    "use24Hour": {
+      "kind": "bool",
+      "options": []
+    },
+    "lookUp": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "show_hidden_things": {
+    "showTimeouts": {
+      "kind": "bool",
+      "options": []
+    },
+    "showModView": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "experiments": {
+    "enableIsStaff": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "expression_manager": {
+    "editAndDelete": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "typing_tweaks": {
+    "showAvatars": {
+      "kind": "bool",
+      "options": []
+    },
+    "showRoleColors": {
+      "kind": "bool",
+      "options": []
+    },
+    "alternativeFormatting": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "no_typing_animation": {},
+  "fake_deafen": {
+    "fakeMute": {
+      "kind": "bool",
+      "options": []
+    },
+    "fakeDeafen": {
+      "kind": "bool",
+      "options": []
+    },
+    "showButton": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "follow_user": {
+    "followUserId": {
+      "kind": "text",
+      "options": []
+    },
+    "executeOnFollow": {
+      "kind": "bool",
+      "options": []
+    },
+    "followLeave": {
+      "kind": "bool",
+      "options": []
+    },
+    "autoMoveBack": {
+      "kind": "bool",
+      "options": []
+    },
+    "onlyManualTrigger": {
+      "kind": "bool",
+      "options": []
+    },
+    "followAccountId": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "anti_rickroll": {
+    "customLinks": {
+      "kind": "text",
+      "options": []
+    },
+    "customVideoIds": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "global_badges": {
+    "badgeVault": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "usrbg": {
+    "nitroFirst": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "decor": {},
+  "voice_chat_utilities": {
+    "waitAfter": {
+      "kind": "number",
+      "options": []
+    },
+    "waitSeconds": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "rmcord": {},
+  "silent_delete": {
+    "replacementText": {
+      "kind": "text",
+      "options": []
+    },
+    "deleteOriginal": {
+      "kind": "bool",
+      "options": []
+    },
+    "suppressNotifications": {
+      "kind": "bool",
+      "options": []
+    },
+    "deleteDelay": {
+      "kind": "number",
+      "options": []
+    },
+    "purgeInterval": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "hide_composer_buttons": {
+    "gift": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "hide_nitro_clutter": {
+    "questCard": {
+      "kind": "bool",
+      "options": []
+    },
+    "nitro": {
+      "kind": "bool",
+      "options": []
+    },
+    "shop": {
+      "kind": "bool",
+      "options": []
+    },
+    "quests": {
+      "kind": "bool",
+      "options": []
+    },
+    "icymi": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "client_theme": {
+    "color": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "fix_codeblock_gap": {},
+  "image_link": {},
+  "no_mosaic": {
+    "inlineVideo": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "notification_volume": {
+    "notificationVolume": {
+      "kind": "number",
+      "options": []
+    },
+    "callVolume": {
+      "kind": "number",
+      "options": []
+    },
+    "otherVolume": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "soundboard_to_voice": {
+    "volume": {
+      "kind": "number",
+      "options": []
+    },
+    "hearSounds": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "secret_ring_tone_enabler": {
+    "onlySnow": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "plain_folder_icon": {},
+  "no_system_badge": {},
+  "mention_avatars": {},
+  "no_accidental_calls": {},
+  "send_and_forget": {},
+  "no_onboarding_delay": {},
+  "no_middle_click_paste": {
+    "pasteScope": {
+      "kind": "choice",
+      "options": [
+        "always",
+        "focus"
+      ]
+    }
+  },
+  "color_sighted": {},
+  "muted_servers_activity_badge": {},
+  "dont_round_my_timestamps": {},
+  "better_activities": {
+    "memberList": {
+      "kind": "bool",
+      "options": []
+    },
+    "iconSize": {
+      "kind": "number",
+      "options": []
+    },
+    "specialFirst": {
+      "kind": "bool",
+      "options": []
+    },
+    "renderGifs": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "oneko": {},
+  "always_expand_roles": {},
+  "better_role_dot": {
+    "bothStyles": {
+      "kind": "bool",
+      "options": []
+    },
+    "copyRoleColorInEmbed": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "no_f1": {},
+  "disable_call_idle": {
+    "dmCall": {
+      "kind": "bool",
+      "options": []
+    },
+    "guildAfk": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "ignore_calls": {
+    "all": {
+      "kind": "bool",
+      "options": []
+    },
+    "ids": {
+      "kind": "list",
+      "options": []
+    },
+    "notify": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "stream_codec_selector": {
+    "videoCodec": {
+      "kind": "choice",
+      "options": [
+        "auto",
+        "AV1",
+        "H265",
+        "H264",
+        "VP9",
+        "VP8"
+      ]
+    },
+    "fallbackVideoCodec": {
+      "kind": "choice",
+      "options": [
+        "none",
+        "AV1",
+        "H265",
+        "H264",
+        "VP9",
+        "VP8"
+      ]
+    },
+    "audioCodec": {
+      "kind": "choice",
+      "options": [
+        "auto",
+        "opus",
+        "G722"
+      ]
+    },
+    "forceCodec": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "streamer_mode_on_stream": {},
+  "no_animations": {
+    "messageFade": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "better_settings": {
+    "disableFade": {
+      "kind": "bool",
+      "options": []
+    },
+    "organizeMenu": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "voice_chat_double_click": {
+    "windowMs": {
+      "kind": "number",
+      "options": []
+    },
+    "showHint": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "instant_screenshare": {
+    "hotkey": {
+      "kind": "text",
+      "options": []
+    },
+    "startOnJoin": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "fix_spotify_embeds": {
+    "volume": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "better_youtube_embeds": {
+    "fixBlockedEmbeds": {
+      "kind": "bool",
+      "options": []
+    },
+    "blockAds": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "unlocked_avatar_zoom": {
+    "zoomMultiplier": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "no_pending_count": {
+    "hideFriendRequestsCount": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "more_quick_reactions": {
+    "reactionCount": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "spotify_tweaks": {
+    "keepPlayingInVoice": {
+      "kind": "bool",
+      "options": []
+    },
+    "keepActivityWhenIdle": {
+      "kind": "bool",
+      "options": []
+    },
+    "freeListenAlong": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "quest_master": {
+    "autoEnroll": {
+      "kind": "bool",
+      "options": []
+    },
+    "autoStart": {
+      "kind": "bool",
+      "options": []
+    },
+    "autoClaim": {
+      "kind": "bool",
+      "options": []
+    },
+    "randomDelay": {
+      "kind": "bool",
+      "options": []
+    },
+    "concurrentGames": {
+      "kind": "number",
+      "options": []
+    },
+    "concurrentVideos": {
+      "kind": "number",
+      "options": []
+    },
+    "hideActivity": {
+      "kind": "bool",
+      "options": []
+    },
+    "fileLogging": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "voice_messages": {},
+  "volume_booster": {
+    "multiplier": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "voice_download": {},
+  "message_click_actions": {
+    "enableDeleteOnClick": {
+      "kind": "bool",
+      "options": []
+    },
+    "enableDoubleClickToEdit": {
+      "kind": "bool",
+      "options": []
+    },
+    "enableDoubleClickToReply": {
+      "kind": "bool",
+      "options": []
+    },
+    "requireModifier": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "reply_timestamp": {},
+  "shiki_codeblocks": {
+    "theme": {
+      "kind": "choice",
+      "options": [
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/dark-plus.json",
+        "https://raw.githubusercontent.com/millsp/material-candy/master/material-candy.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/andromeeda.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/aurora-x.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/ayu-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/catppuccin-latte.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/catppuccin-frappe.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/catppuccin-macchiato.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/catppuccin-mocha.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/dracula-soft.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/dracula.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/everforest-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/everforest-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-dark-default.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-dark-dimmed.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-dark-high-contrast.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-light-default.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-light-high-contrast.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-dark-hard.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-dark-medium.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-dark-soft.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-light-hard.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-light-medium.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/gruvbox-light-soft.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/houston.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/kanagawa-dragon.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/kanagawa-lotus.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/kanagawa-wave.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/laserwave.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/light-plus.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/material-theme-darker.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/material-theme.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/material-theme-lighter.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/material-theme-ocean.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/material-theme-palenight.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/min-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/min-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/monokai.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/night-owl.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/nord.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/one-dark-pro.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/one-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/plastic.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/poimandres.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/red.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/rose-pine-dawn.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/rose-pine-moon.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/rose-pine.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/slack-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/slack-ochin.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/snazzy-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/solarized-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/solarized-light.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/synthwave-84.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/tokyo-night.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/vesper.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/vitesse-black.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/vitesse-dark.json",
+        "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/vitesse-light.json"
+      ]
+    },
+    "customTheme": {
+      "kind": "text",
+      "options": []
+    },
+    "tryDiscordHighlighter": {
+      "kind": "choice",
+      "options": [
+        "NEVER",
+        "SECONDARY",
+        "PRIMARY",
+        "ALWAYS"
+      ]
+    },
+    "useDevIcon": {
+      "kind": "choice",
+      "options": [
+        "DISABLED",
+        "GREYSCALE",
+        "COLOR"
+      ]
+    },
+    "bgOpacity": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "show_connections": {
+    "iconSize": {
+      "kind": "number",
+      "options": []
+    },
+    "iconSpacing": {
+      "kind": "choice",
+      "options": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "show_timeout_duration": {
+    "displayStyle": {
+      "kind": "choice",
+      "options": [
+        "tooltip",
+        "ssalggnikool"
+      ]
+    }
+  },
+  "user_messages_pronouns": {
+    "pronounsFormat": {
+      "kind": "choice",
+      "options": [
+        "LOWERCASE",
+        "CAPITALIZED"
+      ]
+    },
+    "showSelf": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "pin_dms": {
+    "categoryHeaders": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "favorite_emoji_first": {},
+  "show_me_your_name": {
+    "mode": {
+      "kind": "choice",
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "displayNames": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "force_owner_crown": {},
+  "role_color_everywhere": {
+    "chatMentions": {
+      "kind": "bool",
+      "options": []
+    },
+    "memberList": {
+      "kind": "bool",
+      "options": []
+    },
+    "voiceUsers": {
+      "kind": "bool",
+      "options": []
+    },
+    "reactorsList": {
+      "kind": "bool",
+      "options": []
+    },
+    "pollResults": {
+      "kind": "bool",
+      "options": []
+    },
+    "colorChatMessages": {
+      "kind": "bool",
+      "options": []
+    },
+    "messageSaturation": {
+      "kind": "number",
+      "options": []
+    }
+  },
+  "irc_colors": {
+    "lightness": {
+      "kind": "number",
+      "options": []
+    },
+    "applyColorOnlyToUsersWithoutColor": {
+      "kind": "bool",
+      "options": []
+    },
+    "applyColorOnlyInDms": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "call_timer": {
+    "format": {
+      "kind": "choice",
+      "options": [
+        0,
+        1
+      ]
+    }
+  },
+  "character_counter": {
+    "colorEffects": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "spotify_controls": {},
+  "bigger_stream_preview": {},
+  "review_db": {
+    "showWarning": {
+      "kind": "bool",
+      "options": []
+    },
+    "hideBlockedUsers": {
+      "kind": "bool",
+      "options": []
+    },
+    "hideTimestamps": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "translate": {
+    "replaceText": {
+      "kind": "bool",
+      "options": []
+    },
+    "quickTranslate": {
+      "kind": "bool",
+      "options": []
+    },
+    "sentInput": {
+      "kind": "text",
+      "options": []
+    },
+    "sentOutput": {
+      "kind": "text",
+      "options": []
+    },
+    "receivedInput": {
+      "kind": "text",
+      "options": []
+    },
+    "receivedOutput": {
+      "kind": "text",
+      "options": []
+    }
+  },
+  "friend_invites": {},
+  "unsuppress_embeds": {},
+  "music_rich_presence": {
+    "scrobblerBackend": {
+      "kind": "choice",
+      "options": [
+        "lastfm",
+        "listenbrainz"
+      ]
+    },
+    "username": {
+      "kind": "text",
+      "options": []
+    },
+    "listenbrainzHost": {
+      "kind": "text",
+      "options": []
+    },
+    "apiKey": {
+      "kind": "text",
+      "options": []
+    },
+    "shareUsername": {
+      "kind": "bool",
+      "options": []
+    },
+    "statusName": {
+      "kind": "text",
+      "options": []
+    },
+    "nameFormat": {
+      "kind": "choice",
+      "options": [
+        "status-name",
+        "artist-first",
+        "song-first",
+        "artist",
+        "song",
+        "album",
+        "service-name"
+      ]
+    },
+    "statusDisplayType": {
+      "kind": "choice",
+      "options": [
+        "off",
+        "artist",
+        "track"
+      ]
+    },
+    "useListeningStatus": {
+      "kind": "bool",
+      "options": []
+    },
+    "showAlbumCover": {
+      "kind": "bool",
+      "options": []
+    },
+    "missingArt": {
+      "kind": "choice",
+      "options": [
+        "logo",
+        "placeholder"
+      ]
+    },
+    "showLogo": {
+      "kind": "bool",
+      "options": []
+    },
+    "clickableLinks": {
+      "kind": "bool",
+      "options": []
+    },
+    "hideWithActivity": {
+      "kind": "bool",
+      "options": []
+    },
+    "hideWithSpotify": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "petpet": {},
+  "view_raw": {
+    "sortKeys": {
+      "kind": "bool",
+      "options": []
+    },
+    "stripSensitiveData": {
+      "kind": "bool",
+      "options": []
+    }
+  },
+  "spotify_share_commands": {},
+  "custom_commands": {},
+  "commands": {}
+}

@@ -1,0 +1,14 @@
+---
+import Base from "../../../layouts/Base.astro";
+import PluginPage from "../../../components/PluginPage.astro";
+import { loadPlugins, type Plugin } from "../../../lib/plugins";
+
+export function getStaticPaths() {
+  return loadPlugins().map((plugin) => ({ params: { slug: plugin.slug }, props: { plugin } }));
+}
+
+const { plugin } = Astro.props as { plugin: Plugin };
+---
+<Base lang="ru" path={`/plugins/${plugin.slug}`} title={plugin.name} description={plugin.description}>
+  <PluginPage plugin={plugin} lang="ru" />
+</Base>

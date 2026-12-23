@@ -1,0 +1,13 @@
+Simple Icons (https://github.com/simple-icons/simple-icons)
+
+The icons of Simple Icons are released under CC0 1.0 Universal (Public Domain
+Dedication): https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+PhoeCord bundles the marks of the services ShowConnections shows
+(crates/phoecord-plugins/assets/connections/, made by
+scripts/make_connection_icons.py from release 16.40.0), in white. The marks
+are trademarks of their respective owners; Simple Icons' own disclaimer
+applies: they are not affiliated with PhoeCord.
+
+To the extent possible under law, the contributors of Simple Icons have
+waived all copyright and related or neighboring rights to the icons.

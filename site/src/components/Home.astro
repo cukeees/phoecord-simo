@@ -1,0 +1,74 @@
+---
+import { t, DISCORD, type Lang } from "../i18n";
+import { page } from "../lib/links";
+import { loadPlugins } from "../lib/plugins";
+import { getRelease } from "../lib/release";
+import PluginCard from "./PluginCard.astro";
+import Fig from "./Fig.astro";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const plugins = loadPlugins();
+const ready = plugins.filter((p) => p.status === "done" || p.status === "partial").length;
+const planned = plugins.filter((p) => p.status === "planned").length;
+const release = await getRelease();
+const HIGHLIGHTS = ["FakeNitro", "MessageLogger", "NoTrack", "SilentTyping", "ClearURLs", "PlatformIndicators"];
+const highlights = HIGHLIGHTS.map((n) => plugins.find((p) => p.name === n)).filter((p) => p !== undefined);
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">{s.hero.tag}</p>
+      <h1><span>{s.hero.title1}</span><span class="l2">{s.hero.title2}</span></h1>
+      <p class="lead">{s.hero.lead}</p>
+      <div class="actions">
+        <a
+          class="btn btn-primary"
+          id="hero-download"
+          href={page(s.prefix + "/download")}
+          data-windows={s.hero.downloadFor.windows}
+          data-macos={s.hero.downloadFor.macos}
+          data-linux={s.hero.downloadFor.linux}
+        >{s.hero.download}</a>
+        <a class="btn btn-ghost" href={page(s.prefix + "/about")}>{s.hero.about}</a>
+      </div>
+      <div class="ledger">
+        <p><b>{ready}</b><span>{s.stats.ready}</span></p>
+        <p><b>{planned}+</b><span>{s.stats.planned}</span></p>
+        <p class="sys"><b>{s.stats.systems}</b>{release.tag && <span>{s.hero.version}: <a href={release.url}>{release.tag}</a></span>}</p>
+      </div>
+    </div>
+    <Fig lang={lang} />
+  </div>
+</section>
+
+<hr class="divider" />
+
+<div class="wrap home-rest">
+  <section class="section">
+    <div class="sec-head">
+      <h2>{s.highlights.title}</h2>
+      <a href={page(s.prefix + "/plugins")}>{s.highlights.all} →</a>
+    </div>
+    <div class="plugin-grid">
+      {highlights.map((p) => <PluginCard plugin={p} lang={lang} />)}
+    </div>
+  </section>
+
+  <section class="community">
+    <div>
+      <h2>{s.community.title}</h2>
+      <p>{s.community.text}</p>
+    </div>
+    <a class="btn btn-light" href={DISCORD} rel="noopener">{s.community.button}</a>
+  </section>
+</div>
+
+<script>
+  import { osOf } from "../lib/os";
+  // Obsidian's idea: name the visitor's system on the button. Without JS it stays "Download".
+  const a = document.getElementById("hero-download");
+  const os = osOf(navigator.userAgent, navigator.maxTouchPoints);
+  if (a && os && a.dataset[os]) a.textContent = a.dataset[os]!;
+</script>

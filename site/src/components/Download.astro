@@ -1,0 +1,81 @@
+---
+import { t, type Lang } from "../i18n";
+import { page } from "../lib/links";
+import { getRelease, getPortableRelease, PORTABLE_REPO, REPO } from "../lib/release";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang).downloadPage;
+const prefix = t(lang).prefix;
+const r = await getRelease();
+const pr = await getPortableRelease();
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>{s.title}</h1>
+    <p>{s.lead}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="os-grid">
+    <div class="os" data-os="windows">
+      <h2>{s.os.windows.name}</h2>
+      <p class="note">{s.os.windows.note}</p>
+      <a class="btn btn-primary" href={r.assets.windows}>{s.os.windows.button}</a>
+    </div>
+    <div class="os" data-os="macos">
+      <h2>{s.os.macos.name}</h2>
+      <p class="note">{s.os.macos.note}</p>
+      <a class="btn btn-primary" href={r.assets.macosArm}>{s.os.macos.arm}</a>
+      <p class="note">{s.os.macos.intel} <a href={page(`${prefix}/wiki#build`)}>{s.os.macos.intelLink}</a></p>
+    </div>
+    <div class="os" data-os="linux">
+      <h2>{s.os.linux.name}</h2>
+      <p class="note">{s.os.linux.note}</p>
+      <a class="btn btn-primary" href={r.assets.deb}>{s.os.linux.deb}</a>
+      <a class="btn btn-ghost" href={r.assets.rpm}>{s.os.linux.rpm}</a>
+    </div>
+  </div>
+  <p class="dl-meta">
+    {r.tag && <>{s.release} <a href={r.url}>{r.tag}</a> · </>}
+    <a href={r.url}>{s.allFiles}</a> · {s.verify}
+  </p>
+
+  <section class="section portable" id="portable">
+    <h2>{s.portable.title}</h2>
+    <p class="muted">{s.portable.text}</p>
+    {pr.zip
+      ? <a class="btn btn-primary" href={pr.zip}>{s.portable.button}</a>
+      : <span class="btn btn-ghost" aria-disabled="true">{s.portable.soon}</span>}
+    <p class="note"><a href={PORTABLE_REPO}>{s.portable.repo}</a></p>
+  </section>
+
+  <section class="section">
+    <h2>{s.stepsTitle}</h2>
+    <ol class="seq">
+      {s.steps.map((step) => <li>{step}</li>)}
+    </ol>
+  </section>
+
+  <section class="section two">
+    <div>
+      <h2>{s.cliTitle}</h2>
+      <p class="muted">{s.cliText}</p>
+      <pre class="code">{`git clone ${REPO}
+cd phoecord
+cargo run --release -- setup`}</pre>
+    </div>
+    <div>
+      <h2>{s.uninstallTitle}</h2>
+      <p class="muted">{s.uninstallText}</p>
+      <pre class="code">phoecord uninstall</pre>
+    </div>
+  </section>
+</div>
+
+<script>
+  import { osOf } from "../lib/os";
+  const os = osOf(navigator.userAgent, navigator.maxTouchPoints);
+  if (os) document.querySelector(`.os[data-os="${os}"]`)?.classList.add("current");
+</script>

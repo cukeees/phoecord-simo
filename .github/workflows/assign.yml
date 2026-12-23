@@ -1,0 +1,54 @@
+name: assign
+# Every pull request is assigned to Nanda070, who reviews it (CODEOWNERS requests the review).
+#
+# `pull_request_target` stopped starting in this repository on 2026-12-03 (every run ended in
+# `startup_failure` before any job, while the same file runs fine by hand), so it is not used:
+# - `pull_request` assigns at once a pull request from a branch of this repository, whose token
+#   may write;
+# - a sweep every 15 minutes (and a manual run) assigns every open pull request still missing
+#   the assignee, which covers pull requests from forks, whose own run has a read-only token.
+# Nothing here checks out or runs a pull request's code.
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: One pull request to assign (empty sweeps every open one)
+        required: false
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  assign:
+    name: assign Nanda070
+    runs-on: ubuntu-latest
+    # A fork's own run cannot write; the sweep assigns its pull request instead.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    steps:
+      - name: Assign and request review
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ONE: ${{ github.event.pull_request.number || inputs.pr }}
+        run: |
+          if [ -n "$ONE" ]; then
+            prs="$ONE"
+          else
+            prs=$(gh pr list --repo "$REPO" --state open --limit 200 \
+              --json number,assignees \
+              --jq '.[] | select([.assignees[].login] | index("Nanda070") | not) | .number')
+          fi
+          for pr in $prs; do
+            author=$(gh pr view "$pr" --repo "$REPO" --json author --jq .author.login)
+            gh pr edit "$pr" --repo "$REPO" --add-assignee Nanda070
+            # GitHub cannot request a review from the pull request's own author.
+            if [ "$author" != "Nanda070" ]; then
+              gh pr edit "$pr" --repo "$REPO" --add-reviewer Nanda070 || true
+            fi
+            echo "assigned #$pr ($author)"
+          done

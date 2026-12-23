@@ -1,0 +1,26 @@
+---
+import { releaseOf, type Plugin } from "../lib/plugins";
+import { page } from "../lib/links";
+import { t, type Lang } from "../i18n";
+
+interface Props { plugin: Plugin; lang: Lang }
+const { plugin, lang } = Astro.props;
+const s = t(lang).pluginsPage;
+const href = page(`${t(lang).prefix}/plugins/${plugin.slug}`);
+const typed = plugin.layer !== "na" && plugin.layer !== "replaced";
+---
+<article
+  class="plugin"
+  data-text={(plugin.name + " " + plugin.description).toLowerCase()}
+  data-status={plugin.status}
+  data-release={releaseOf(plugin.target)}
+  data-type={plugin.layer}
+>
+  <h3><a class="plugin-link" href={href}>{plugin.name}</a></h3>
+  <p>{plugin.description}</p>
+  <div class="meta">
+    <span class={`st ${plugin.status}`}>{s.status[plugin.status]}</span>
+    {typed && <span>{s.layer[plugin.layer]}</span>}
+    {plugin.target !== "—" && <span>{plugin.target}</span>}
+  </div>
+</article>

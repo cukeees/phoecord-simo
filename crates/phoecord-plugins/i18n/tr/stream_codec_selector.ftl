@@ -1,0 +1,20 @@
+# Settings tab labels
+setting-codec-video = Tercih edilen video codec'i (istemci yeniden başlatılmalı)
+setting-codec-fallback = Yedek video codec'i
+setting-codec-audio = Tercih edilen ses codec'i
+setting-codec-force = İstemci kodlayabiliyorsa yalnızca seçtiklerini sun (diğerlerinin kodu çözülmeye devam eder)
+setting-codec-video-option-auto = Otomatik
+setting-codec-video-option-AV1 = AV1
+setting-codec-video-option-H265 = H265
+setting-codec-video-option-H264 = H264
+setting-codec-video-option-VP9 = VP9
+setting-codec-video-option-VP8 = VP8
+setting-codec-fallback-option-none = Yok
+setting-codec-fallback-option-AV1 = AV1
+setting-codec-fallback-option-H265 = H265
+setting-codec-fallback-option-H264 = H264
+setting-codec-fallback-option-VP9 = VP9
+setting-codec-fallback-option-VP8 = VP8
+setting-codec-audio-option-auto = Otomatik
+setting-codec-audio-option-opus = Opus
+setting-codec-audio-option-G722 = G.722

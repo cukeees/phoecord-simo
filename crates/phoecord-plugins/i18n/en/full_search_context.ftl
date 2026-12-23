@@ -1,0 +1,27 @@
+# FullSearchContext: the button under Home and its window (P.77).
+fsc-button = Search Results
+fsc-title = Search results ({ $count })
+fsc-no-search = Search for messages first: this window lists the results of your last search.
+fsc-no-window = This build cannot draw the window.
+fsc-no-text = (no text)
+fsc-empty = No results left.
+fsc-attachments = Attachments: { $count }
+fsc-copy-text = Copy Text
+fsc-copy-link = Copy Message Link
+fsc-copy-id = Copy Message ID
+fsc-copy-author-id = Copy Author ID
+fsc-copy-channel-id = Copy Channel ID
+fsc-pin = Pin Message
+fsc-unpin = Unpin Message
+fsc-delete = Delete Message
+fsc-delete-really = Click again to delete
+fsc-delete-confirm = Click "Click again to delete" to delete this message for everyone.
+fsc-copied = Copied.
+fsc-shown = Shown in a notification: this build cannot copy.
+fsc-pinned = Pinned.
+fsc-unpinned = Unpinned.
+fsc-deleted = Deleted.
+fsc-no-permission = Discord refused (403): you lack the permission for this.
+fsc-refused = Discord answered { $status }.
+fsc-failed = Could not reach Discord: { $error }
+fsc-close = Close

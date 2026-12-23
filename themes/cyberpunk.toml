@@ -1,0 +1,342 @@
+# Cyberpunk (built-in theme): black and wine-dark panels, neon red lines, cyan text, yellow
+# highlights, the Rajdhani font, square boxes with a cut bottom-right corner.
+#
+# Inspired by "Cyberpunk 2077", the BetterDiscord theme by bielak (Patryk Bielanin),
+# https://github.com/PatrykBielanin/discord-cyberpunk2077-theme (version 2.0.2). That theme has
+# no licence, so nothing of it is copied: this file is PhoeCord's own, written by hand for
+# Phoenix after its look (its colours and where it puts them). What matches and what does not is
+# docs/themes/cyberpunk.md. Not affiliated with CD Projekt Red; "Cyberpunk 2077" is their mark.
+#
+# Rajdhani (fonts/Rajdhani-*.ttf) is SIL OFL 1.1 (LICENSES/OFL-rajdhani.txt); PhoeCord writes it
+# into its themes folder.
+#
+# Needs Discord's Dark appearance (Settings > Appearance): a Nitro colour theme paints its own
+# backgrounds over any PhoeCord palette.
+
+name = "Cyberpunk"
+
+[colors]
+# The five colours, with the alphas used below:
+#   red    #ff003c  (lines, buttons, danger, scrollbars; 80 = 50%, 40 = 25%, 26 = 15%)
+#   cyan   #72eaf8  (strong text, links, hover; a6 = 65% for quiet text and icons)
+#   yellow #f3e600  (selected, mentions, warnings, the name in the user panel)
+#   green  #47d58b  (brand text, online, positive)
+#   wine   #170d16  (panels), black #000000 (bars), #0c0308 (chat, the dark end of the wine fade)
+
+# Surfaces.
+app-frame-background = "#000000"
+app-frame-border = "#ff003c80"
+background-base-lowest = "#000000"
+background-base-lower = "#170d16"
+background-base-low = "#170d16"
+background-secondary-alt = "#000000"
+background-accent = "#170d1699"
+background-surface-high = "#170d16"
+background-surface-higher = "#170d16e6"
+background-surface-highest = "#170d16e6"
+bg-surface-raised = "#170d16"
+chat-background = "#0c0308"
+chat-background-default = "#0c0308"
+home-background = "#0c0308"
+channel-background-default = "#170d16"
+card-background-default = "#170d1699"
+card-secondary-bg = "#000000"
+modal-background = "#170d16"
+modal-footer-background = "#0c0308"
+background-scrim = "#000000cc"
+background-scrim-lightbox = "#000000e6"
+background-code = "#000000"
+background-mod-subtle = "#72eaf80f"
+background-mod-muted = "#72eaf80f"
+background-mod-normal = "#72eaf81a"
+background-mod-strong = "#72eaf829"
+guild-folder-background = "#ff003c26"
+user-profile-overlay-background = "#170d16"
+user-profile-toolbar-background = "#000000"
+user-profile-border = "#ff003c80"
+user-profile-toolbar-border = "#ff003c80"
+
+# Lines: neon red at three strengths.
+border-muted = "#ff003c40"
+border-subtle = "#ff003c40"
+border-normal = "#ff003c80"
+border-strong = "#ff003c"
+border-focus = "#72eaf8"
+chat-border = "#ff003c80"
+
+# Text: light grey to read, cyan for names and links, yellow for what is selected.
+text-default = "#d3d3d3"
+text-strong = "#72eaf8"
+text-muted = "#72eaf8a6"
+text-subtle = "#72eaf8a6"
+text-link = "#72eaf8"
+text-brand = "#47d58b"
+text-invert = "#000000"
+text-code = "#d3d3d3"
+text-feedback-critical = "#ff003c"
+text-feedback-info = "#72eaf8"
+text-feedback-positive = "#47d58b"
+text-feedback-warning = "#f3e600"
+text-status-online = "#47d58b"
+text-status-idle = "#f3e600"
+text-status-dnd = "#ff003c"
+text-status-offline = "#72eaf8a6"
+text-voice-connected = "#47d58b"
+text-voice-speaking = "#72eaf8"
+chat-text-muted = "#72eaf8a6"
+channels-default = "#72eaf8a6"
+channel-icon = "#72eaf8a6"
+redesign-channel-name-text = "#72eaf8"
+redesign-channel-name-muted-text = "#72eaf866"
+textbox-markdown-syntax = "#72eaf8a6"
+channel-text-area-placeholder = "#72eaf866"
+app-message-embed-secondary-text = "#d3d3d3"
+
+# Icons and the list rows' states: cyan, brighter on hover, yellow when active; hover and
+# selection fills are the red line colour.
+icon-default = "#72eaf8a6"
+icon-subtle = "#72eaf8a6"
+icon-muted = "#72eaf866"
+icon-strong = "#72eaf8"
+icon-link = "#72eaf8"
+interactive-text-default = "#72eaf8a6"
+interactive-text-hover = "#72eaf8"
+interactive-text-active = "#f3e600"
+interactive-icon-default = "#72eaf8a6"
+interactive-icon-hover = "#72eaf8"
+interactive-icon-active = "#f3e600"
+interactive-muted = "#72eaf866"
+interactive-background-hover = "#ff003c26"
+interactive-background-active = "#ff003c4d"
+interactive-background-selected = "#ff003c40"
+message-background-hover = "#72eaf80a"
+user-profile-background-hover = "#72eaf80f"
+user-profile-overlay-background-hover = "#72eaf80f"
+
+# Buttons: red filled, cyan outlined; danger the same red.
+background-brand = "#ff003c"
+control-brand-foreground = "#ff003c"
+control-primary-background-default = "#ff003ca6"
+control-primary-background-hover = "#ff003ccc"
+control-primary-background-active = "#ff003c"
+control-primary-border-default = "#ff003c"
+control-primary-border-hover = "#ff003c"
+control-primary-border-active = "#ff003c"
+control-primary-text-default = "#ffffff"
+control-primary-text-hover = "#ffffff"
+control-primary-text-active = "#ffffff"
+control-primary-icon-default = "#ffffff"
+control-primary-icon-hover = "#ffffff"
+control-primary-icon-active = "#ffffff"
+control-secondary-background-default = "#72eaf81a"
+control-secondary-background-hover = "#72eaf833"
+control-secondary-background-active = "#72eaf84d"
+control-secondary-border-default = "#72eaf866"
+control-secondary-border-hover = "#72eaf8"
+control-secondary-border-active = "#72eaf8"
+control-secondary-text-default = "#72eaf8"
+control-secondary-text-hover = "#72eaf8"
+control-secondary-text-active = "#f3e600"
+control-secondary-icon-default = "#72eaf8"
+control-secondary-icon-hover = "#72eaf8"
+control-secondary-icon-active = "#f3e600"
+control-critical-primary-background-default = "#ff003ca6"
+control-critical-primary-background-hover = "#ff003ccc"
+control-critical-primary-background-active = "#ff003c"
+control-critical-primary-text-default = "#ffffff"
+control-critical-primary-text-hover = "#ffffff"
+control-critical-primary-text-active = "#ffffff"
+control-critical-secondary-text-default = "#ff003c"
+control-critical-secondary-text-hover = "#ff003c"
+control-critical-secondary-text-active = "#ff003c"
+control-icon-only-icon-default = "#72eaf8a6"
+control-icon-only-icon-hover = "#72eaf8"
+control-icon-only-icon-active = "#f3e600"
+control-icon-only-background-hover = "#ff003c26"
+control-icon-only-background-active = "#ff003c40"
+button-outline-brand-background-hover = "#ff003c"
+button-outline-brand-border-active = "#ff003c"
+button-outline-primary-text = "#72eaf8"
+chat-input-send-button-active-background = "#ff003c"
+
+# Inputs: the wine panel, a faint red line, cyan when focused.
+input-background-default = "#170d16"
+input-border-default = "#ff003c40"
+input-border-hover = "#ff003c80"
+input-border-active = "#72eaf8"
+input-border-error-default = "#ff003c"
+input-background-error-default = "#ff003c1a"
+input-text-default = "#d3d3d3"
+input-placeholder-text-default = "#72eaf866"
+input-icon-default = "#72eaf8a6"
+channeltextarea-background = "#170d16"
+chat-input-background = "#170d16"
+redesign-chat-input-background = "#170d16"
+
+# Switches, boxes, sliders.
+checkbox-background-selected-default = "#ff003c"
+checkbox-background-selected-hover = "#ff003ccc"
+checkbox-border-default = "#ff003c80"
+checkbox-border-hover = "#ff003c"
+radio-background-selected-default = "#ff003c"
+radio-background-selected-hover = "#ff003ccc"
+radio-foreground-active = "#ff003c"
+switch-background-default = "#000000"
+switch-background-hover = "#000000"
+switch-border-default = "#ff003c80"
+switch-border-hover = "#ff003c"
+switch-background-selected-default = "#ff003c"
+switch-background-selected-hover = "#ff003ccc"
+switch-border-selected-default = "#ff003c"
+switch-border-selected-hover = "#ff003c"
+switch-thumb-icon-active = "#ff003c"
+slider-indicator-background = "#ff003c"
+slider-track-background = "#72eaf81a"
+progressbar-indicator-background = "#ff003c"
+progressbar-track-background = "#72eaf81a"
+redesign-input-control-selected = "#ff003c"
+
+# Mentions and highlighted messages: yellow.
+mention-foreground = "#f3e600"
+mention-background = "#f3e60026"
+message-mentioned-background-default = "#f3e6001a"
+message-mentioned-background-hover = "#f3e60024"
+message-highlight-background-default = "#f3e6001a"
+message-highlight-background-hover = "#f3e60024"
+
+# Reactions: cyan, yellow once you reacted.
+reaction-background-default = "#72eaf80f"
+reaction-background-hover = "#72eaf81f"
+reaction-border-default = "#72eaf826"
+reaction-border-hover = "#72eaf866"
+reaction-text-default = "#72eaf8"
+reaction-background-reacted-default = "#f3e60026"
+reaction-background-reacted-hover = "#f3e60040"
+reaction-border-reacted-default = "#f3e600"
+reaction-text-reacted-default = "#f3e600"
+
+# Badges and statuses.
+badge-notification-background = "#ff003c"
+badge-primary-background = "#ff003c"
+badge-primary-border = "#ff003c"
+badge-primary-text = "#ffffff"
+status-online = "#47d58b"
+status-positive = "#47d58b"
+status-positive-background = "#38ab6f"
+status-warning = "#f3e600"
+status-danger = "#ff003c"
+status-speaking = "#72eaf8"
+icon-status-online = "#47d58b"
+icon-status-idle = "#f3e600"
+icon-status-dnd = "#ff003c"
+icon-status-offline = "#72eaf8a6"
+icon-voice-muted = "#ff003c"
+icon-feedback-critical = "#ff003c"
+icon-feedback-info = "#72eaf8"
+icon-feedback-positive = "#47d58b"
+icon-feedback-warning = "#f3e600"
+notice-background-critical = "#ff003c"
+notice-background-info = "#72eaf8"
+notice-background-positive = "#38ab6f"
+notice-background-warning = "#f3e600"
+notice-text-critical = "#ffffff"
+notice-text-info = "#000000"
+notice-text-positive = "#000000"
+notice-text-warning = "#000000"
+polls-voted-fill = "#f3e6001a"
+polls-victor-fill = "#47d58b1a"
+
+# Scrollbars: a thin red thumb on no track.
+scrollbar-auto-thumb = "#ff003c80"
+scrollbar-auto-track = "#00000000"
+scrollbar-thin-thumb = "#ff003c80"
+scrollbar-thin-track = "#00000000"
+
+[elements]
+# The look's lines and shapes, as element rules (docs/element-rules.md). Selectors name element
+# IDs recorded for the earlier ports (crates/phoecord-loader/src/theme/cyberpunk/
+# element-paths.txt holds the recorded paths they match, theme/builtin_101989/element-paths.txt
+# those of Stable 2.0.101989; tests hold the selectors to them).
+css = '''
+:root {
+    --cp-red: #ff003c;
+    --cp-red-half: #ff003c80;
+    --cp-red-quarter: #ff003c40;
+    --cp-cyan: #72eaf8;
+    --cp-yellow: #f3e600;
+    --cp-green-dark: #38ab6f;
+    --cp-black: #000000;
+    --cp-wine: #170d16;
+    --cp-chat: #0c0308;
+    /* The cut corner: square boxes with the bottom-right one rounded off. */
+    --cp-cut: 10px;
+}
+
+/* Rajdhani for all of Discord's text; its four weights. Discord's code font is kept. */
+@font-face { font-family: "gg sans"; src: url("fonts/Rajdhani-Regular.ttf"); }
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-Medium.ttf"); }
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-SemiBold.ttf"); }
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-Bold.ttf"); }
+
+/* Square corners on every box Discord paints (buttons, inputs, menus, popouts, badges, rows);
+   the rules after this one give some of them the cut corner back. */
+#root::box { border-radius: 0; }
+
+/* The window behind everything, and the top bar: black, a 2px red line under it. */
+#workspace { background: var(--cp-black); }
+#workspace > #app-title { background: var(--cp-black); border: 2px solid var(--cp-red); border-width: 0 0 2px 0; }
+
+/* Server list: black, a faint red line to its right (Phoenix's own frame line, in
+   app-frame-border). */
+#rail-nav, #rail, #rail-list { background: var(--cp-black); }
+
+/* Channel list: the wine panel; each row square with the cut corner, so the selected and hovered
+   rows (the red fills of [colors]) end in it. */
+#sidebar-nav { background: var(--cp-wine); }
+#ch::box, #dm-wrap::box { border-radius: 0 0 var(--cp-cut) 0; }
+/* The server's name or the DM search on top: black, a 2px red line under it. */
+#guild-header-row, #dm-header { background: var(--cp-black); border: 2px solid var(--cp-red); border-width: 0 0 2px 0; }
+
+/* User panel: black, a red line on top. Phoenix's own fill and frame for it hidden. */
+#user-panels { background: var(--cp-black); border: 1px solid var(--cp-red); border-width: 1px 0 0 0; border-radius: 0; }
+#user-panels > SurfaceFill > div { display: none; }
+
+/* Channel header and Friends header: black, a 2px red line under them. */
+/* 2.0.101989 draws the Friends header as #friends-main's own child. */
+#channel-header, #friends-header, #friends-main > #el { background: var(--cp-black); border: 2px solid var(--cp-red); border-width: 0 0 2px 0; border-radius: 0; }
+
+/* Chat: the dark end of the wine fade. */
+#chat-pane { background: var(--cp-chat); }
+#chat-messages-document, #chat-messages-section, #chat-messages { background-tint: #00000000; }
+
+/* Chat bar: the wine panel, a red line under it, the cut corner. */
+/* Not the third child, the empty slot of the typing row. */
+#composer-area > div:not([id]):not(:nth-child(3)) { background: var(--cp-wine); border: 1px solid var(--cp-red); border-width: 0 0 1px 0; border-radius: 0 0 var(--cp-cut) 0; }
+#composer-area ColorLayer::box { border-width: 0; border-radius: 0 0 var(--cp-cut) 0; }
+
+/* Messages and embeds square with the cut corner, pictures square. */
+#msg::box { border-radius: 0 0 var(--cp-cut) 0; }
+#embed-article-* { border-radius: 0 0 var(--cp-cut) 0; }
+#chat-image-drag::image { border-radius: 0; }
+
+/* New-messages bar: dark green, square. */
+#new-messages-bar-controls::box { background: var(--cp-green-dark); border-radius: 0; }
+
+/* Member list and the DM profile: the wine panel, a faint red line to their left; member rows
+   with the cut corner. */
+#member-list-aside, #dm-profile-aside { background: var(--cp-wine); border: 1px solid var(--cp-red-half); border-width: 0 0 0 1px; border-radius: 0; }
+#member-list { background-tint: #00000000; }
+#member::box { border-radius: 0 0 var(--cp-cut) 0; }
+
+/* Friends: the chat's colour and the wine panel. */
+#friends-main { background-tint: #00000000; }
+#friends-tab-panel { background: var(--cp-chat); }
+#friends-active-now { background: var(--cp-wine); border: 1px solid var(--cp-red-half); border-width: 0 0 0 1px; }
+
+/* Tooltips (server names and the like): black with a red frame, the arrow red. */
+#layers-tips ScaleFade > div > div > div > div:nth-child(1) { background: var(--cp-black); border: 1px solid var(--cp-red); border-radius: 0; }
+#layers-tips ScaleFade > div > div > div > div:nth-child(2) svg { color: var(--cp-red); }
+
+/* User settings: a black sidebar with a red line to its right. */
+#user-settings-sidebar { background: var(--cp-black); border: 1px solid var(--cp-red-half); border-width: 0 1px 0 0; }
+'''

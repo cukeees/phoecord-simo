@@ -1,0 +1,20 @@
+# Settings tab labels
+setting-codec-video = Preferred video codec (needs a client restart)
+setting-codec-fallback = Fallback video codec
+setting-codec-audio = Preferred audio codec
+setting-codec-force = Offer only your choices when the client can encode them (keeps decoding of the others)
+setting-codec-video-option-auto = Auto
+setting-codec-video-option-AV1 = AV1
+setting-codec-video-option-H265 = H265
+setting-codec-video-option-H264 = H264
+setting-codec-video-option-VP9 = VP9
+setting-codec-video-option-VP8 = VP8
+setting-codec-fallback-option-none = None
+setting-codec-fallback-option-AV1 = AV1
+setting-codec-fallback-option-H265 = H265
+setting-codec-fallback-option-H264 = H264
+setting-codec-fallback-option-VP9 = VP9
+setting-codec-fallback-option-VP8 = VP8
+setting-codec-audio-option-auto = Auto
+setting-codec-audio-option-opus = Opus
+setting-codec-audio-option-G722 = G.722

@@ -1,0 +1,560 @@
+# Modern Glass Light (built-in theme, light version): one flat light grey base under the bars and lists, the chat a rounded
+# card on it, a round message box, a floating dock for the user panel, a near-black accent.
+#
+# Inspired by Alexis Modern by AlexisJonsson
+# (https://github.com/AlexisJonsson/AlexisJonsson.github.io) and its Revamped version by
+# hxntxihero (https://github.com/hxntxihero/Alexis-Modern-Theme-Revamped). Those themes have no
+# licence, so nothing of them is copied: this file is PhoeCord's own, written by hand for Phoenix
+# after their look. What matches, what differs and what cannot be done is
+# docs/themes/modern-glass.md.
+#
+# Needs Discord's Light appearance (Settings > Appearance): a Nitro colour theme paints its own
+# backgrounds over any PhoeCord palette.
+#
+# Settings: the accent and the surfaces are in [colors] (the accent is #1c1c21, its ink #f5f5f7);
+# sizes, corners and the banner are the variables at the top of [elements].
+# The dark version is modern-glass.toml; the rules under "Rules" are the same in both.
+
+name = "Modern Glass Light"
+
+[colors]
+# Surfaces: one flat base for the top bar, server list, channel list, headers and member list; the
+# chat (and every card, menu and window) one step off it; the message box one more.
+app-frame-background = "#f2f3f5"
+background-base-lowest = "#f2f3f5"
+background-base-lower = "#f2f3f5"
+background-base-low = "#f2f3f5"
+background-secondary-alt = "#f2f3f5"
+channel-background-default = "#f2f3f5"
+app-frame-border = "#00000000"
+chat-background = "#ffffff"
+chat-background-default = "#ffffff"
+home-background = "#ffffff"
+modal-background = "#ffffff"
+modal-footer-background = "#f6f6f8"
+background-surface-high = "#ffffff"
+bg-surface-raised = "#ffffff"
+card-background-default = "#ffffff"
+background-surface-higher = "#ffffff"
+background-surface-highest = "#ffffff"
+card-secondary-bg = "#f6f6f8"
+panel-bg = "#fafafc"
+user-profile-overlay-background = "#fafafc"
+user-profile-toolbar-background = "#f6f6f8"
+user-profile-note-background-focus = "#ffffff"
+background-scrim = "#18182859"
+background-scrim-lightbox = "#000000d9"
+background-accent = "#16161e0f"
+background-mod-subtle = "#16161e0d"
+background-mod-muted = "#16161e0d"
+guild-folder-background = "#16161e0d"
+background-mod-normal = "#16161e14"
+background-mod-strong = "#16161e1f"
+background-code = "#f4f4f7"
+embed-background = "#f7f7f9"
+embed-background-alternate = "#f7f7f9"
+
+# Lines: hairlines of the ink colour.
+border-muted = "#16161e0f"
+border-subtle = "#16161e1a"
+border-normal = "#16161e1a"
+chat-border = "#16161e1a"
+user-profile-border = "#16161e1a"
+user-profile-toolbar-border = "#16161e1a"
+border-strong = "#16161e33"
+border-focus = "#1c1c21"
+
+# Text and icons. Links stay blue, so they read as links.
+text-default = "#2e3338"
+input-text-default = "#2e3338"
+text-code = "#2e3338"
+text-strong = "#060607"
+redesign-channel-name-text = "#060607"
+text-subtle = "#4f5660"
+app-message-embed-secondary-text = "#4f5660"
+text-muted = "#63666e"
+chat-text-muted = "#63666e"
+textbox-markdown-syntax = "#63666e"
+text-status-offline = "#63666e"
+redesign-channel-name-muted-text = "#63666e"
+channels-default = "#4f5660"
+icon-default = "#4f5660"
+icon-subtle = "#4f5660"
+interactive-text-default = "#4f5660"
+interactive-icon-default = "#4f5660"
+control-icon-only-icon-default = "#4f5660"
+input-icon-default = "#4f5660"
+channel-icon = "#72757d"
+icon-muted = "#72757d"
+interactive-muted = "#72757d"
+icon-strong = "#060607"
+interactive-text-active = "#060607"
+interactive-icon-active = "#060607"
+control-icon-only-icon-active = "#060607"
+interactive-text-hover = "#2e3338"
+interactive-icon-hover = "#2e3338"
+control-icon-only-icon-hover = "#2e3338"
+text-link = "#0068c9"
+icon-link = "#0068c9"
+text-brand = "#1c1c21"
+channel-text-area-placeholder = "#63666e"
+input-placeholder-text-default = "#63666e"
+text-voice-connected = "#137a43"
+text-voice-speaking = "#137a43"
+icon-voice-connected = "#137a43"
+icon-voice-speaking = "#137a43"
+status-speaking = "#1f9d59"
+
+# Rows: a faint wash of ink on hover, a stronger one on what is open.
+interactive-background-hover = "#16161e0d"
+user-profile-background-hover = "#16161e0d"
+user-profile-overlay-background-hover = "#16161e0d"
+control-icon-only-background-hover = "#16161e0d"
+interactive-background-selected = "#16161e14"
+interactive-background-active = "#16161e1f"
+control-icon-only-background-active = "#16161e1f"
+control-icon-only-border-hover = "#00000000"
+control-icon-only-border-active = "#00000000"
+message-background-hover = "#16161e08"
+
+# The accent, on what is on, selected or the main button; the accent's ink on top of it. A plain
+# grey stands for Discord's blurple where white is drawn on it (Home, badges, tags).
+control-brand-foreground = "#1c1c21"
+control-brand-foreground-new = "#1c1c21"
+redesign-input-control-selected = "#1c1c21"
+progressbar-indicator-background = "#1c1c21"
+slider-indicator-background = "#1c1c21"
+activity-timebar-progress-background = "#1c1c21"
+togglebutton-border-selected = "#1c1c21"
+chat-input-send-button-active-background = "#1c1c21"
+button-outline-brand-background-hover = "#1c1c21"
+button-outline-brand-border-active = "#1c1c21"
+control-primary-background-default = "#1c1c21"
+checkbox-background-selected-default = "#1c1c21"
+radio-background-selected-default = "#1c1c21"
+switch-background-selected-default = "#1c1c21"
+control-primary-background-hover = "#36363b"
+checkbox-background-selected-hover = "#36363b"
+radio-background-selected-hover = "#36363b"
+switch-background-selected-hover = "#36363b"
+control-primary-background-active = "#47474b"
+control-primary-border-default = "#00000000"
+control-primary-border-hover = "#00000000"
+control-primary-border-active = "#00000000"
+checkbox-border-selected-default = "#00000000"
+checkbox-border-selected-hover = "#00000000"
+radio-border-selected-default = "#00000000"
+radio-border-selected-hover = "#00000000"
+switch-border-selected-default = "#00000000"
+switch-border-selected-hover = "#00000000"
+control-primary-text-default = "#f5f5f7"
+control-primary-text-hover = "#f5f5f7"
+control-primary-text-active = "#f5f5f7"
+control-primary-icon-default = "#f5f5f7"
+control-primary-icon-hover = "#f5f5f7"
+control-primary-icon-active = "#f5f5f7"
+checkbox-icon-active = "#f5f5f7"
+radio-thumb-background-active = "#f5f5f7"
+switch-thumb-background-selected-default = "#f5f5f7"
+chat-input-send-button-icon-active-tint = "#f5f5f7"
+switch-thumb-icon-active = "#1c1c21"
+radio-foreground-active = "#1c1c21"
+togglebutton-background-selected = "#1c1c211f"
+togglebutton-background-selected-hover = "#1c1c212e"
+background-brand = "#3a3a42"
+interactive-accent-background-selected = "#3a3a42"
+interactive-accent-background-hover = "#3a3a42"
+badge-primary-background = "#3a3a42"
+badge-primary-border = "#00000000"
+badge-primary-text = "#ffffff"
+
+# Quiet buttons and what is off: translucent wells.
+control-secondary-background-default = "#16161e0f"
+reaction-background-default = "#16161e0f"
+control-secondary-background-hover = "#16161e1a"
+reaction-background-hover = "#16161e1a"
+control-secondary-background-active = "#16161e24"
+reaction-background-active = "#16161e24"
+control-secondary-border-default = "#16161e14"
+control-secondary-border-hover = "#16161e14"
+control-secondary-border-active = "#16161e14"
+reaction-border-default = "#16161e14"
+control-secondary-text-default = "#2e3338"
+control-secondary-text-hover = "#2e3338"
+control-secondary-text-active = "#2e3338"
+control-secondary-icon-default = "#2e3338"
+control-secondary-icon-hover = "#2e3338"
+control-secondary-icon-active = "#2e3338"
+button-outline-primary-text = "#2e3338"
+reaction-text-default = "#2e3338"
+reaction-text-hover = "#2e3338"
+reaction-text-active = "#2e3338"
+reaction-border-hover = "#16161e33"
+reaction-border-active = "#16161e33"
+reaction-background-reacted-default = "#1c1c2126"
+reaction-background-reacted-hover = "#1c1c2133"
+reaction-border-reacted-default = "#1c1c2180"
+reaction-text-reacted-default = "#060607"
+checkbox-background-default = "#16161e0a"
+checkbox-background-hover = "#16161e0a"
+radio-background-default = "#16161e0a"
+radio-background-hover = "#16161e0a"
+checkbox-border-default = "#16161e40"
+radio-border-default = "#16161e40"
+switch-border-default = "#16161e40"
+checkbox-border-hover = "#16161e66"
+radio-border-hover = "#16161e66"
+switch-border-hover = "#16161e66"
+switch-background-default = "#16161e1f"
+switch-background-hover = "#16161e1f"
+switch-thumb-background-default = "#63666e"
+slider-track-background = "#16161e1f"
+progressbar-track-background = "#16161e1f"
+
+# Inputs, and the message box.
+input-background-default = "#16161e0a"
+input-border-default = "#16161e1f"
+input-border-hover = "#16161e33"
+input-border-active = "#1c1c21"
+chat-input-background = "#eeeef2"
+redesign-chat-input-background = "#eeeef2"
+channeltextarea-background = "#eeeef2"
+
+# Mentions: a pill of the accent; a message that mentions you gets the open row's wash, no amber.
+mention-foreground = "#1c1c21"
+mention-background = "#1c1c211f"
+message-mentioned-background-default = "#16161e0d"
+message-highlight-background-default = "#16161e0d"
+message-mentioned-background-hover = "#16161e14"
+# The bar at the left of a message that mentions you (2.0.101989); warning icons take it too.
+icon-feedback-warning = "#1c1c21"
+message-highlight-background-hover = "#16161e14"
+# Solid, so what is under them stays hidden.
+spoiler-hidden-background = "#dcdce0"
+spoiler-hidden-background-hover = "#cfcfd4"
+spoiler-revealed-background = "#16161e0f"
+
+# Scrollbars: a thin thumb on no track.
+scrollbar-auto-thumb = "#16161e38"
+scrollbar-auto-scrollbar-color-thumb = "#16161e38"
+scrollbar-thin-thumb = "#16161e38"
+scrollbar-auto-track = "#00000000"
+scrollbar-thin-track = "#00000000"
+
+[elements]
+# The layout, as element rules (docs/element-rules.md). Selectors name element IDs recorded on
+# Windows Stable 2.0.101989 and 2.0.101652 (crates/phoecord-loader/src/theme/modern_glass/element-paths.txt; a
+# test holds every selector to them, and the two versions' rules to each other).
+css = '''
+/* ==== Settings ==== */
+:root {
+    /* Surfaces the rules paint themselves; the rest are palette tokens ([colors]). */
+    --mg-base: var(--background-base-lower);
+    --mg-card: var(--chat-background);
+    --mg-message-box: var(--chat-input-background);
+    --mg-dock: var(--panel-bg);
+    --mg-menu: #fafafc;
+    --mg-group: #00000008;
+    --mg-tooltip: #fafafc;
+    --mg-new-messages: #3a3a42;
+    --mg-picker-side: #0000000a;
+    --mg-well: #16161e12;
+    /* The chat card's hairline, its rows' faint one, and the icons of the header and the message
+       box. */
+    --mg-card-line: #0000001f;
+    --mg-row-line: #0000000d;
+    --mg-icons: #3a3a3f;
+    --mg-accent: var(--control-brand-foreground);
+    --mg-line: #16161e1f;
+
+    /* Room under and beside the message box, and under the dock. */
+    --mg-safe-zone: 12px;
+    /* Room beside and under the chat card; under the header it starts at once. */
+    --mg-card-gap: 8px;
+    /* Room between two servers in the server list. */
+    --mg-server-gap: 10px;
+
+    /* Corners: the chat card, the message box, the dock, menus, rows. */
+    --mg-card-radius: 12px;
+    --mg-message-box-radius: 22px;
+    --mg-dock-radius: 16px;
+    --mg-menu-radius: 14px;
+    --mg-popout-radius: 14px;
+    --mg-row-radius: 8px;
+
+    /* The server's banner: Discord's own here, since Discord keeps the name over it white.
+       53px, 12px, 8px and 14px make it a card under the server's name; 0 in all four is
+       Discord's own banner. */
+    --mg-banner-top: 0;
+    --mg-banner-side: 0;
+    --mg-banner-bottom: 0;
+    --mg-banner-radius: 0;
+}
+/* ==== Rules ==== */
+
+/* Segoe UI for Discord's text where it is installed (Windows has it); elsewhere, and where the
+   FontChanger plugin sets a font, this does nothing. */
+@font-face { font-family: "gg sans"; src: local("Segoe UI"); }
+
+/* The base: one colour behind the title bar, the server list, the channel list, the headers and
+   the member list, with no line between them, so they read as one piece. The containers that only
+   hold them lose their own background and lines, and Phoenix's frame around the column right of
+   the server list goes too. */
+#workspace { background: var(--mg-base); }
+#app-body,
+#app-body > div:not([id]),
+#app-body > div:not([id]) > div:not([id]) { background-tint: #00000000; border-width: 0; }
+#app-body > ::box { border-width: 0; }
+#app-body > div:not([id]) > div:not([id]) > SurfaceFill > div { display: none; }
+
+/* Title bar: on the base, the inbox a round well. The page title, the two arrows and the help
+   button are hidden, as in the original; delete a selector here to have one back. The window
+   controls and PhoeCord's own buttons keep their places. */
+#workspace > #app-title, #title-bar { background: var(--mg-base); border-width: 0; }
+#title-bar #app-title, #nav-back, #nav-forward, #bug-reporter { display: none; }
+#inbox { background: var(--mg-well); border-radius: 12px; }
+
+/* Server list: on the base, its own fill, the backing of its bottom fade and its scrollbar strip
+   hidden (the wheel scrolls it); a fixed gap over each server; Home and a folder on a rounded tile
+   of a server's size, Add and Discover round; the open server's mark 24px long. */
+#rail-nav, #rail, #rail-list { background-tint: #00000000; border-width: 0; }
+#rail-nav > SurfaceFill > div,
+#rail-nav > div:not([id]) > SurfaceFill > div,
+#rail-nav > div:nth-child(2):not([id]) { display: none; }
+#rail-nav > div:nth-child(4) { background: #00000000; }
+#rail-list > div > div:nth-child(1) { padding-top: var(--mg-server-gap); }
+#home-face { background: var(--mg-well); border-radius: 12px; }
+#folder > div:nth-child(3) {
+    width: 40px;
+    height: 40px;
+    background: var(--mg-well);
+    border: 1px solid var(--mg-line);
+    border-radius: 12px;
+}
+#folder > div:nth-child(3) > div:nth-child(1) { margin: -5px; }
+#rail-add::box, #rail-discover::box { border-radius: 20px; }
+#home NativeHalfPill > div > div:nth-child(1),
+#guild NativeHalfPill > div > div:nth-child(1),
+#folder NativeHalfPill > div > div:nth-child(1) { max-height: 24px; }
+
+/* Channel list: on the base, no line under the server's name. Rows rounded, with a faint hairline
+   where Discord paints one (the open and the hovered row: a rule on ::box reaches painted boxes
+   only); category names quieter than the channels; the DM search a pill with its words at the left;
+   name plates in the DM list hidden. */
+#sidebar-nav { background-tint: #00000000; border-width: 0; }
+#sidebar-nav > SurfaceFill > div { display: none; }
+#guild-header-row, #dm-header { border-width: 0; }
+#ch-wrap ListItem > #el, #dm-wrap ListItem > #el, #dm-top-item #el { border-radius: var(--mg-row-radius); }
+#ch-wrap ListItem > #el::box, #dm-wrap ListItem > #el::box { border: 1px solid var(--mg-row-line); }
+#channel-list-box #mh.*.kcat-*::text { color: var(--text-muted); }
+#vu-row { border-radius: var(--mg-row-radius); }
+#dm-header > #el > #el { background: var(--mg-well); border: 1px solid var(--mg-line); border-radius: 16px; }
+#dm-header > #el > #el > div:not([id]) { justify-content: flex-start; padding-left: 14px; }
+#dm-plate { display: none; }
+
+/* Server banner: padding inside Phoenix's own box makes the picture a card under the server's
+   name; the box's place and height stay Phoenix's, which moves it as the list scrolls. */
+#guild-banner { padding: var(--mg-banner-top) var(--mg-banner-side) var(--mg-banner-bottom) var(--mg-banner-side); }
+#guild-banner::image { border-radius: var(--mg-banner-radius); }
+
+/* The dock: one card for all that Phoenix and PhoeCord stack at the window's foot (the
+   SpotifyControls card, the voice panel, the account row). The host of the stack is painted, with
+   one hairline drawn last (::after); Phoenix's own fill and frame of the panel are hidden, and the
+   Spotify card gives up its own, with a line where it meets the panel. The account row's name
+   plate is taken away, picture and colour, as in the lists. */
+#user-panels-host { bottom: var(--mg-safe-zone); background: var(--mg-dock); border-radius: var(--mg-dock-radius); }
+#user-panels { background: #00000000; border-width: 0; }
+#user-panels > SurfaceFill > div { display: none; }
+#user-panels > #el { background: #00000000; border-width: 0; }
+#user-panels-host::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--mg-line);
+    border-radius: var(--mg-dock-radius);
+}
+#account-row > #el { background: #00000000; border-width: 0; }
+#account-row > #el > #el { display: none; }
+#phoecord-spotify-card {
+    background: #00000000;
+    border-color: var(--mg-line);
+    border-width: 0 0 1px 0;
+    border-radius: 0;
+}
+#phoecord-spotify-card::image { border-radius: 8px; }
+#phoecord-spotify-title { color: var(--text-strong); }
+#phoecord-spotify-artist { color: var(--text-subtle); }
+#phoecord-spotify-times { color: var(--text-muted); }
+#phoecord-spotify-buttons { justify-content: space-between; }
+#phoecord-spotify-buttons::icon { color: var(--mg-icons); }
+#spotify-shuffle, #spotify-previous, #spotify-toggle, #spotify-next, #spotify-repeat { border-radius: 13px; }
+#spotify-shuffle:hover, #spotify-previous:hover, #spotify-toggle:hover, #spotify-next:hover, #spotify-repeat:hover { background: var(--mg-well); }
+#phoecord-spotify-track { background: var(--slider-track-background); }
+#phoecord-spotify-progress { background: var(--mg-accent); }
+#settings ColorLayer > div, #activity-panel-go-live ColorLayer > div { border-radius: 16px; }
+
+/* Headers: on the base, no line under them; what is painted in them round (the search
+   field a pill, the buttons' wells circles), the icons near the text's colour. */
+#channel-header, #thread-header, #friends-main > #el { background: var(--mg-base); border-width: 0; }
+#channel-header::box, #thread-header::box { border-radius: 16px; }
+#tb-threads::icon, #tb-bell::icon, #tb-pins::icon, #tb-members::icon { color: var(--mg-icons); }
+#friends-tab-panel SearchBar::box { border-radius: 16px; }
+
+/* The chat, a forum and the friends list: a card on the base, right under the header, with a gap
+   beside and under it, round corners and a hairline. The friends list is as high as what holds
+   it, which therefore keeps the gap; a forum fills its place, with no gap. */
+#chat-pane, #forum-page, #friends-tab-panel {
+    background: var(--mg-card);
+    border: 1px solid var(--mg-card-line);
+    border-radius: var(--mg-card-radius);
+}
+#chat-pane { margin: 0 var(--mg-card-gap) var(--mg-card-gap) var(--mg-card-gap); }
+#friends-tab-panel { margin: 0 var(--mg-card-gap); }
+#friends-main > div:not([id]) { padding-bottom: var(--mg-card-gap); }
+#chat-messages-document, #chat-messages-section, #chat-messages, #friends-main { background-tint: #00000000; }
+
+/* Message box: a pill with the safe zone around it, one hairline, round button wells; the apps
+   button hidden, as in the original (delete the rule to have it back). */
+#composer-area { padding: 0 var(--mg-safe-zone) var(--mg-safe-zone) var(--mg-safe-zone); }
+#composer-area > div:not([id]):not(:nth-child(3)) { background: var(--mg-message-box); border-radius: var(--mg-message-box-radius); }
+#composer-area > div:not([id]) > div:not([id]),
+#composer-area > div:not([id]) > SurfaceFill > div,
+#composer-area > div:not([id]) > ColorLayer > div { border-radius: var(--mg-message-box-radius); }
+#composer-area > div:not([id]) > SurfaceFill > div,
+#composer-area > div:not([id]) > div:not([id]) > SurfaceFill > div { background: var(--mg-message-box); border-radius: var(--mg-message-box-radius); }
+/* The colour layer lies over the box: since 2.0.101989, which has no SurfaceFill over it any more,
+   it is what shows. Leaf holds it while its colour changes. */
+#composer-area > div:not([id]) > ColorLayer > div,
+#composer-area > div:not([id]) > ColorLayer > Leaf > * {
+    background: var(--mg-message-box);
+    border-color: var(--mg-line);
+    border-radius: var(--mg-message-box-radius);
+}
+#composer-area > div:not([id]) > div:not([id]), #composer-scroller { background-tint: var(--mg-message-box); }
+#composer-scroller #attach::icon, #composer-scroller #gif::icon, #composer-scroller #sticker::icon, #composer-scroller #emoji::icon { color: var(--mg-icons); }
+#composer-scroller #attach ColorLayer > div,
+#composer-scroller #gif ColorLayer > div,
+#composer-scroller #sticker ColorLayer > div,
+#composer-scroller #emoji ColorLayer > div { border-radius: 16px; }
+#composer-scroller #apps { display: none; }
+
+/* Messages: rounded rows, the mark of one that mentions you in the accent, not amber; rounded
+   embeds and pictures; reactions as pills; the new-messages bar a pill inside the card's top. */
+#msg { border-radius: var(--mg-row-radius); }
+/* The mark: a strip of its own up to Stable 2.0.101652 (the third child); 2.0.101989 paints it
+   with icon-feedback-warning, set in [colors]. */
+#msg Lowered > * > #el > div:nth-child(3) { background-tint: var(--mg-accent); }
+#embed-article-* { border-radius: 14px; }
+#chat-image-drag::image { border-radius: 12px; }
+#reaction-*, #reaction-* > div { border-radius: 14px; }
+#new-messages-bar-controls { top: 8px; }
+#new-messages-bar-controls::box { background: var(--mg-new-messages); border-radius: 14px; }
+
+/* Member list: flat on the base, no line; rows rounded; name plates taken away, picture
+   and colour; the activity cards in the chat card's colour. */
+#member-list-aside { background: var(--mg-base); border-width: 0; }
+#member-list { background-tint: #00000000; }
+#member { border-radius: var(--mg-row-radius); }
+/* The plate's colour is a gradient a container's background does not reach: cleared as painted. */
+#member > #el > #el::box { background: #00000000; }
+#member > #el > div:not([id]) { display: none; }
+#member-list div:not([id]) > #el > #el { background-tint: var(--mg-card); border-color: var(--mg-line); border-radius: 12px; }
+#member-list div > #el > #el > #el > SurfaceFill > div { background: var(--mg-card); border: 1px solid var(--mg-line); border-radius: 12px; }
+#member-list div > #el > #el > #el > #el > SurfaceFill > div { background: var(--mg-card); border-width: 0; border-radius: 11px; }
+
+/* Friends: rounded rows; Active Now on the base, its entries cards; forum posts cards. */
+#friend { border-radius: 10px; }
+#friends-active-now { background: var(--mg-base); border-width: 0; }
+#friends-active-now-list #active { background: var(--mg-card); border: 1px solid var(--mg-line); border-radius: 16px; }
+#forum-list-post #post { border-radius: 14px; }
+
+/* Menus (over the window, over a dialog, and the small menus of the panels) and the threads
+   popout: rounded, a hairline, rounded items. */
+#workspace Floating > * > div > #el > #el,
+#workspace Floating > div > * > div > div > div > #el > #el,
+#overlay-trap-* > div > #el > #el,
+#active-threads-popout {
+    background: var(--mg-menu);
+    border: 1px solid var(--mg-line);
+    border-radius: var(--mg-menu-radius);
+}
+#active-threads-popout > div:nth-child(3) { border-radius: var(--mg-menu-radius); }
+#workspace Floating > * > div > #el > #el > #el,
+#workspace Floating > * > div > #el > #el > #mh.* > #el,
+#overlay-trap-* > div > #el > #el > #el { border-radius: 8px; }
+
+/* Profile popout: rounded, a hairline, the banner's top corners with it, the cards and buttons in
+   it rounder. A profile with colours of its own keeps them, so nothing here fills it. */
+#profile-popout > ProfileThemeSurface > #profile-reveal > #profile-card-reveal > #profile {
+    background: var(--mg-menu);
+    border: 1px solid var(--mg-line);
+    border-radius: var(--mg-popout-radius);
+}
+#profile-popout > ProfileThemeSurface > #profile-theme,
+#profile-popout > ProfileThemeSurface > #profile-theme > div:nth-child(1),
+#profile-popout #account-card-hover { border-radius: var(--mg-popout-radius); }
+#profile-popout > ProfileThemeSurface > #profile-theme > div:nth-child(1) > div:nth-child(1),
+#profile-popout #profile-banner { border-radius: var(--mg-popout-radius) var(--mg-popout-radius) 0 0; }
+#profile-popout > ProfileThemeSurface > #profile-theme > div:nth-child(1) > div:nth-child(2) { border-radius: 0 0 var(--mg-popout-radius) var(--mg-popout-radius); }
+#profile-popout #profile-banner::image { border-radius: var(--mg-popout-radius) var(--mg-popout-radius) 0 0; }
+#account-checkpoint-menu, #account-inventory-menu, #account-menu { border: 1px solid var(--mg-line); border-radius: 12px; }
+#acct-checkpoint, #acct-badges, #acct-orbs, #acct-clips, #acct-copy, #acct-status, #acct-switch { border-radius: 8px; }
+#acct-edit::box, #prof-bot-add-app::box { border-radius: 10px; }
+
+/* Emoji, GIF and sticker picker: a rounded panel, its category list a shade off it, tabs and
+   search fields as pills, rounder tiles. The parts in its bottom corners are rounded with it. */
+#emoji-picker-trap > div > #el, #emoji-picker {
+    background: var(--mg-menu);
+    border-color: var(--mg-line);
+    border-radius: var(--mg-popout-radius);
+}
+#emoji-rail { background: var(--mg-picker-side); border-radius: 0 0 0 var(--mg-popout-radius); }
+#emoji-picker-tab-panel > #el > #el > #el { border-radius: 0 0 var(--mg-popout-radius) 0; }
+#sticker-picker-tab-panel > #el > #el { border-radius: 0 0 var(--mg-popout-radius) var(--mg-popout-radius); }
+#expression-picker-tabs > #el, #expression-picker-tab, #expression-picker-tab ColorLayer > div { border-radius: 12px; }
+#emoji-picker-tab-panel #mana-reveal-target > div,
+#gif-picker-tab-panel #mana-reveal-target > div,
+#sticker-picker-tab-panel #mana-reveal-target > div,
+#emoji-picker-tab-panel > #el > #el > #el > #el > div,
+#gif-picker-tab-panel > #el > #el > #el > #el > #el > div,
+#sticker-picker-tab-panel > #el > #el > #el > #el > div { border-radius: 19px; }
+#emoji-button { border-radius: 10px; }
+#gif-results::image, #gif-results > #el > * > * > #el, #gif-results > #el > * > * > #el > #el { border-radius: 12px; }
+#sticker-list > * > * > div > #el > #el > #el > #el { border-radius: 12px; }
+
+/* Pinned messages: the panel as a menu, each message a card. */
+#overlay-trap-* > #el { border-color: var(--mg-line); border-radius: var(--mg-popout-radius); }
+#pins-rows > div > div > #pin-* > div { border: 1px solid var(--mg-line); border-radius: 12px; }
+
+/* Tooltips: a small rounded chip with a hairline, no arrow. */
+#layers-tips ScaleFade > div > div > div > div:nth-child(1) { background: var(--mg-tooltip); border: 1px solid var(--mg-line); border-radius: 8px; }
+#layers-tips ScaleFade > div > div > div > div:nth-child(2) { display: none; }
+
+/* Dialogs rounder. */
+#mana-modal-content > div > div > #el { border-radius: 16px; }
+
+/* Settings: the list of pages and the title row on the base, the page a card with a round corner
+   where they meet, its groups cards of their own; tabs rounded, with a faint hairline on the open
+   and the hovered one; your profile a card; the close button round, red under the pointer. */
+#user-settings-sidebar-landmark, #user-settings-sidebar { background: var(--mg-base); }
+#user-settings-content {
+    background: var(--mg-card);
+    border-color: var(--mg-line);
+    border-width: 1px 0 0 1px;
+    border-radius: var(--mg-card-radius) 0 var(--mg-card-radius) 0;
+}
+#user-settings-content-anchor > #el > #*-category-anchor-* {
+    margin: -18px -24px;
+    padding: 18px 24px;
+    background: var(--mg-group);
+    border: 1px solid var(--mg-line);
+    border-radius: 20px;
+}
+#us-profile-card { background: var(--mg-group); border: 1px solid var(--mg-line); border-radius: 16px; }
+#user-settings-search > #el { border-radius: 12px; }
+ButtonBase > #us-*, ButtonBase > #phoecord-sidebar-* { border-radius: 10px; }
+#user-settings-sidebar-scroller ActiveFill > div { border-radius: 10px; }
+ButtonBase > #us-*::box, ButtonBase > #phoecord-sidebar-*::box { border: 1px solid var(--mg-row-line); }
+#user-settings-close { background: var(--mg-well); border-radius: 16px; }
+#user-settings-close:hover { background: #d83c3e; color: #ffffff; }
+'''

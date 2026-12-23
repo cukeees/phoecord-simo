@@ -1,0 +1,1634 @@
+{
+  "d": {
+    "country_code": "redacted-country_code-66",
+    "user_settings_proto": "redacted-user_settings_proto-67",
+    "friend_suggestion_count": 0,
+    "read_state": {
+      "entries": [
+        {
+          "flags": 1,
+          "id": 100000000000000030,
+          "last_message_id": 1000000000000000031,
+          "last_pin_timestamp": "2020-01-01T00:00:08+00:00",
+          "last_viewed": 1,
+          "mention_count": 0
+        },
+        {
+          "flags": 1,
+          "id": 100000000000000032,
+          "last_message_id": 1000000000000000033,
+          "last_pin_timestamp": "2020-01-01T00:00:09+00:00",
+          "last_viewed": 1,
+          "mention_count": 0
+        }
+      ],
+      "partial": false,
+      "version": 103453
+    },
+    "session_type": "redacted-session_type-70",
+    "user_guild_settings": {
+      "entries": [
+        {
+          "channel_overrides": [
+            {
+              "channel_id": 1000000000000000034,
+              "collapsed": false,
+              "flags": 4096,
+              "message_notifications": 3,
+              "mute_config": null,
+              "muted": false
+            },
+            {
+              "channel_id": 1000000000000000035,
+              "collapsed": false,
+              "flags": 4096,
+              "message_notifications": 3,
+              "mute_config": null,
+              "muted": false
+            }
+          ],
+          "flags": 0,
+          "guild_id": 1000000000000000036,
+          "hide_muted_channels": false,
+          "message_notifications": 1,
+          "mobile_push": true,
+          "mute_config": null,
+          "mute_scheduled_events": false,
+          "muted": false,
+          "notify_highlights": 0,
+          "suppress_everyone": false,
+          "suppress_roles": false,
+          "version": 935
+        },
+        {
+          "channel_overrides": [],
+          "flags": 0,
+          "guild_id": 1000000000000000037,
+          "hide_muted_channels": false,
+          "message_notifications": 0,
+          "mobile_push": true,
+          "mute_config": null,
+          "mute_scheduled_events": false,
+          "muted": true,
+          "notify_highlights": 0,
+          "suppress_everyone": false,
+          "suppress_roles": false,
+          "version": 515
+        }
+      ],
+      "partial": false,
+      "version": 2576
+    },
+    "api_code_version": 1,
+    "guild_experiments": [
+      [
+        944104242,
+        null
+      ],
+      [
+        2462216785,
+        null
+      ]
+    ],
+    "swp_message_promotion_locked": false,
+    "sessions": [
+      {
+        "active": true,
+        "activities": [
+          {
+            "content_classification": {
+              "data": null,
+              "loaded": true
+            },
+            "created_at": 1577836800000,
+            "emoji": {
+              "animated": true,
+              "id": 1000000000000000038,
+              "name": "redacted-name-71"
+            },
+            "id": "redacted-id-72",
+            "name": "redacted-name-73",
+            "official_game_id": null,
+            "state": "redacted-state-74",
+            "type": 4
+          },
+          {
+            "application_id": 100000000000000039,
+            "content_classification": {
+              "data": {
+                "agency_ratings": {
+                  "esrb": {
+                    "descriptors": [
+                      11,
+                      3
+                    ],
+                    "rating": 3
+                  },
+                  "pegi": {
+                    "descriptors": [],
+                    "rating": 4
+                  }
+                }
+              },
+              "loaded": true
+            },
+            "created_at": 1577836800000,
+            "id": "redacted-id-75",
+            "name": "redacted-name-76",
+            "official_game_id": 1000000000000000040,
+            "session_id": "scrubbed-session_id-77",
+            "timestamps": {
+              "start": 1577836800000
+            },
+            "type": 0
+          },
+          {
+            "application_id": 1000000000000000040,
+            "assets": {
+              "invite_cover_image": "1000000000000000041",
+              "large_image": "1000000000000000042"
+            },
+            "content_classification": {
+              "data": null,
+              "loaded": true
+            },
+            "created_at": 1577836800000,
+            "details": "redacted-details-78",
+            "flags": 1026,
+            "id": "redacted-id-79",
+            "name": "redacted-name-80",
+            "official_game_id": 100000000000000039,
+            "parent_application_id": 1000000000000000043,
+            "party": {
+              "id": "redacted-id-81",
+              "size": [
+                2,
+                5
+              ]
+            },
+            "platform": "redacted-platform-82",
+            "session_id": "scrubbed-session_id-83",
+            "timestamps": {
+              "start": 1577836800000
+            },
+            "type": 0
+          }
+        ],
+        "client_info": {
+          "client": "redacted-client-84",
+          "os": "redacted-os-85",
+          "version": 0
+        },
+        "hidden_activities": [],
+        "session_id": "scrubbed-session_id-86",
+        "status": "dnd"
+      },
+      {
+        "activities": [
+          {
+            "content_classification": {
+              "data": null,
+              "loaded": true
+            },
+            "created_at": 1577836800000,
+            "emoji": {
+              "animated": true,
+              "id": 1000000000000000038,
+              "name": "redacted-name-87"
+            },
+            "id": "redacted-id-88",
+            "name": "redacted-name-89",
+            "official_game_id": null,
+            "state": "redacted-state-90",
+            "type": 4
+          },
+          {
+            "application_id": 100000000000000039,
+            "content_classification": {
+              "data": {
+                "agency_ratings": {
+                  "esrb": {
+                    "descriptors": [
+                      11,
+                      3
+                    ],
+                    "rating": 3
+                  },
+                  "pegi": {
+                    "descriptors": [],
+                    "rating": 4
+                  }
+                }
+              },
+              "loaded": true
+            },
+            "created_at": 1577836800000,
+            "id": "redacted-id-91",
+            "name": "redacted-name-92",
+            "official_game_id": 1000000000000000040,
+            "session_id": "scrubbed-session_id-93",
+            "timestamps": {
+              "start": 1577836800000
+            },
+            "type": 0
+          }
+        ],
+        "client_info": {
+          "client": "redacted-client-94",
+          "os": "redacted-os-95",
+          "version": 0
+        },
+        "hidden_activities": [],
+        "processed_at_timestamp": 1577836800000,
+        "session_id": "scrubbed-session_id-96",
+        "status": "dnd"
+      }
+    ],
+    "pending_payments": null,
+    "guild_join_requests": [],
+    "ad_personalization_toggles_disabled": false,
+    "session_id": "scrubbed-session_id-97",
+    "regional_feature_config": {
+      "age_gated_features": 1,
+      "app_store_consent_revoked_android": false,
+      "app_store_consent_revoked_ios": false,
+      "media_takedown_regulation": null,
+      "should_collect_app_store_signal": false,
+      "teen_by_default_settings": 0
+    },
+    "resume_gateway_url": "scrubbed-resume_gateway_url-98",
+    "qos_token": "scrubbed-qos_token-99",
+    "explicit_content_scan_version": 4,
+    "v": 9,
+    "subdivision_code": "redacted-subdivision_code-100",
+    "linked_users": [],
+    "private_channels": [
+      {
+        "flags": 0,
+        "id": 1000000000000000044,
+        "is_message_request": false,
+        "is_message_request_timestamp": null,
+        "is_spam": false,
+        "last_message_id": 1000000000000000045,
+        "recipient_flags": 0,
+        "recipient_ids": [
+          1000000000000000046
+        ],
+        "safety_warnings": [],
+        "type": 1
+      },
+      {
+        "flags": 0,
+        "id": 1000000000000000047,
+        "is_message_request": false,
+        "is_message_request_timestamp": null,
+        "is_spam": false,
+        "last_message_id": 1000000000000000048,
+        "recipient_flags": 0,
+        "recipient_ids": [
+          1000000000000000049
+        ],
+        "safety_warnings": [],
+        "type": 1
+      }
+    ],
+    "experiments": [
+      [
+        3013881204,
+        5
+      ],
+      [
+        1438986391,
+        0
+      ]
+    ],
+    "analytics_token": "scrubbed-analytics_token-101",
+    "user": {
+      "nsfw_allowed": false,
+      "banner_color": "redacted-banner_color-102",
+      "phone": "+1-555-0103",
+      "discriminator": "redacted-discriminator-104",
+      "verified": true,
+      "store_country": {
+        "country": "redacted-country-105",
+        "is_locked": false,
+        "set_at": "2020-01-01T00:00:46.000000Z"
+      },
+      "perks": {
+        "active_perks_bitmask": [
+          1
+        ],
+        "config_by_perk": {
+          "13": {
+            "kind": {
+              "max_size": 1073741824,
+              "type": 0
+            }
+          },
+          "14": {
+            "kind": {
+              "max_guilds": 200,
+              "type": 1
+            }
+          },
+          "17": {
+            "source": [
+              1,
+              4
+            ]
+          },
+          "27": {
+            "source": [
+              1,
+              4
+            ]
+          },
+          "32": {
+            "source": [
+              4
+            ]
+          }
+        }
+      },
+      "banner": "0000000000000000000000000000006b",
+      "premium_usage_flags": 1,
+      "typing_indicator_style": {
+        "animation": 1,
+        "emojis": [
+          {
+            "unicode_emoji": "redacted-unicode_emoji-108"
+          },
+          {
+            "animated": false,
+            "custom_emoji_id": 1000000000000000050
+          }
+        ],
+        "typing_suggestion": 1
+      },
+      "id": 1000000000000000008,
+      "avatar_decoration_data": {
+        "asset": "redacted-asset-109",
+        "expires_at": null,
+        "sku_id": 1000000000000000006
+      },
+      "premium_state": {
+        "premium_source": 1,
+        "premium_subscription_group_role": 0,
+        "premium_subscription_type": 4
+      },
+      "bot": false,
+      "mobile": true,
+      "labs": {},
+      "pronouns": "redacted-pronouns-110",
+      "flags": 16,
+      "accent_color": 5793266,
+      "email": "user111@example.invalid",
+      "desktop": true,
+      "username": "Alex112",
+      "display_name_styles": {
+        "colors": [
+          5793266,
+          5793266
+        ],
+        "effect_id": 2,
+        "font_id": 15
+      },
+      "global_name": "Sam113",
+      "premium_type": 1,
+      "avatar": "00000000000000000000000000000072",
+      "clan": {
+        "badge": "redacted-badge-115",
+        "identity_enabled": true,
+        "identity_guild_id": 1000000000000000009,
+        "tag": "Riley116"
+      },
+      "mfa_enabled": false,
+      "premium": true,
+      "purchased_flags": 1,
+      "collectibles": {
+        "nameplate": {
+          "asset": "redacted-asset-117",
+          "expires_at": null,
+          "label": "redacted-label-118",
+          "palette": "redacted-palette-119",
+          "sku_id": 1000000000000000007
+        }
+      },
+      "app_transaction_ids": [
+        "100000000000000051"
+      ],
+      "bio": "lorem ipsum fixture text 120",
+      "primary_guild": {
+        "badge": "redacted-badge-121",
+        "identity_enabled": true,
+        "identity_guild_id": 1000000000000000009,
+        "tag": "Jordan122"
+      },
+      "age_verification_status": 1
+    },
+    "swp_message_promotion_default_opted_out": false,
+    "apex_experiments": {
+      "assignments": {
+        "1": {
+          "1000000000000000008": {
+            "assignments": [
+              [
+                4240376458,
+                0
+              ],
+              [
+                2595752971,
+                0
+              ]
+            ],
+            "evaluation_id": "redacted-evaluation_id-123"
+          }
+        }
+      }
+    },
+    "auth_session_id_hash": "0000000000000000000000000000007c",
+    "notification_settings": {
+      "flags": 0
+    },
+    "guilds": [
+      {
+        "application_command_counts": {},
+        "channel_settings": {},
+        "channels": [
+          {
+            "application_id": null,
+            "bitrate": 384000,
+            "flags": 0,
+            "id": 1000000000000000052,
+            "last_message_id": 1000000000000000053,
+            "name": "redacted-name-125",
+            "nsfw": false,
+            "parent_id": 1000000000000000054,
+            "permission_overwrites": [
+              {
+                "allow": "1000000000000055",
+                "deny": "redacted-deny-126",
+                "id": 100000000000000056,
+                "type": 1
+              },
+              {
+                "allow": "redacted-allow-127",
+                "deny": "redacted-deny-128",
+                "id": 100000000000000057,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-129",
+                "deny": "redacted-deny-130",
+                "id": 1000000000000000058,
+                "type": 0
+              }
+            ],
+            "position": 86,
+            "rate_limit_per_user": 0,
+            "rtc_region": "redacted-rtc_region-131",
+            "status": null,
+            "type": 2,
+            "user_limit": 0
+          },
+          {
+            "application_id": null,
+            "available_tags": [],
+            "default_reaction_emoji": null,
+            "default_sort_order": null,
+            "default_tag_setting": null,
+            "flags": 131072,
+            "game_id": null,
+            "hd_streaming_buyer_id": null,
+            "hd_streaming_until": null,
+            "icon_emoji": null,
+            "id": 1000000000000000059,
+            "last_message_id": null,
+            "last_pin_timestamp": null,
+            "linked_lobby": null,
+            "name": "redacted-name-132",
+            "nsfw": false,
+            "parent_id": 1000000000000000060,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-133",
+                "deny": "redacted-deny-134",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 31,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "status": null,
+            "theme_color": null,
+            "topic": null,
+            "type": 0,
+            "voice_background_display": null,
+            "voice_hangout": null
+          },
+          {
+            "application_id": null,
+            "available_tags": [],
+            "default_reaction_emoji": null,
+            "default_sort_order": null,
+            "default_tag_setting": null,
+            "flags": 131072,
+            "game_id": null,
+            "hd_streaming_buyer_id": null,
+            "hd_streaming_until": null,
+            "icon_emoji": null,
+            "id": 1000000000000000061,
+            "last_message_id": null,
+            "last_pin_timestamp": null,
+            "linked_lobby": null,
+            "name": "redacted-name-135",
+            "nsfw": false,
+            "parent_id": 1000000000000000062,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-136",
+                "deny": "redacted-deny-137",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 78,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "status": null,
+            "theme_color": null,
+            "topic": null,
+            "type": 0,
+            "voice_background_display": null,
+            "voice_hangout": null
+          },
+          {
+            "bitrate": 64000,
+            "flags": 0,
+            "id": 1000000000000000063,
+            "last_message_id": null,
+            "name": "redacted-name-138",
+            "nsfw": false,
+            "parent_id": null,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-139",
+                "deny": "1000000000000064",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 0,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "topic": null,
+            "type": 13,
+            "user_limit": 10000
+          },
+          {
+            "application_id": null,
+            "available_tags": [],
+            "bitrate": 384000,
+            "default_reaction_emoji": null,
+            "default_sort_order": null,
+            "default_tag_setting": null,
+            "flags": 131072,
+            "game_id": null,
+            "hd_streaming_buyer_id": null,
+            "hd_streaming_until": null,
+            "icon_emoji": null,
+            "id": 1000000000000000065,
+            "last_message_id": null,
+            "last_pin_timestamp": null,
+            "linked_lobby": null,
+            "name": "redacted-name-140",
+            "nsfw": false,
+            "parent_id": 1000000000000000066,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-141",
+                "deny": "redacted-deny-142",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 3,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "status": null,
+            "theme_color": null,
+            "topic": null,
+            "type": 2,
+            "user_limit": 0,
+            "voice_background_display": null,
+            "voice_hangout": null
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000062,
+            "name": "redacted-name-143",
+            "parent_id": null,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-144",
+                "deny": "redacted-deny-145",
+                "id": 100000000000000067,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-146",
+                "deny": "redacted-deny-147",
+                "id": 1000000000000000068,
+                "type": 0
+              }
+            ],
+            "position": 25,
+            "type": 4
+          },
+          {
+            "application_id": null,
+            "available_tags": [],
+            "default_reaction_emoji": null,
+            "default_sort_order": null,
+            "default_tag_setting": null,
+            "flags": 131072,
+            "game_id": null,
+            "hd_streaming_buyer_id": null,
+            "hd_streaming_until": null,
+            "icon_emoji": null,
+            "id": 1000000000000000069,
+            "last_message_id": null,
+            "last_pin_timestamp": null,
+            "linked_lobby": null,
+            "name": "redacted-name-148",
+            "nsfw": false,
+            "parent_id": null,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-149",
+                "deny": "redacted-deny-150",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 6,
+            "rtc_region": null,
+            "status": null,
+            "theme_color": null,
+            "topic": null,
+            "type": 4,
+            "voice_background_display": null,
+            "voice_hangout": null
+          },
+          {
+            "default_thread_rate_limit_per_user": 0,
+            "flags": 0,
+            "icon_emoji": {
+              "id": null,
+              "name": "redacted-name-151"
+            },
+            "id": 100000000000000070,
+            "last_message_id": 1000000000000000071,
+            "last_pin_timestamp": "2020-01-01T00:00:32.000000+00:00",
+            "name": "redacted-name-153",
+            "nsfw": false,
+            "parent_id": 1000000000000000072,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-154",
+                "deny": "redacted-deny-155",
+                "id": 100000000000000073,
+                "type": 0
+              },
+              {
+                "allow": "100000000000074",
+                "deny": "redacted-deny-156",
+                "id": 100000000000000075,
+                "type": 1
+              },
+              {
+                "allow": "redacted-allow-157",
+                "deny": "redacted-deny-158",
+                "id": 100000000000000076,
+                "type": 0
+              }
+            ],
+            "position": 7,
+            "rate_limit_per_user": 0,
+            "theme_color": null,
+            "topic": null,
+            "type": 5
+          },
+          {
+            "default_thread_rate_limit_per_user": 0,
+            "flags": 50331653,
+            "icon_emoji": {
+              "id": null,
+              "name": "redacted-name-159"
+            },
+            "id": 100000000000000077,
+            "last_message_id": 1000000000000000078,
+            "name": "redacted-name-160",
+            "nsfw": false,
+            "parent_id": 1000000000000000072,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-161",
+                "deny": "redacted-deny-162",
+                "id": 100000000000000076,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-163",
+                "deny": "redacted-deny-164",
+                "id": 100000000000000079,
+                "type": 0
+              }
+            ],
+            "position": 10,
+            "rate_limit_per_user": 0,
+            "theme_color": null,
+            "topic": "lorem ipsum fixture text 165",
+            "type": 5
+          },
+          {
+            "application_id": null,
+            "available_tags": [],
+            "default_auto_archive_duration": 10080,
+            "default_forum_layout": 2,
+            "default_reaction_emoji": null,
+            "default_sort_order": null,
+            "default_tag_setting": null,
+            "flags": 131088,
+            "game_id": null,
+            "hd_streaming_buyer_id": null,
+            "hd_streaming_until": null,
+            "icon_emoji": null,
+            "id": 1000000000000000080,
+            "last_message_id": null,
+            "last_pin_timestamp": null,
+            "linked_lobby": null,
+            "name": "redacted-name-166",
+            "nsfw": false,
+            "parent_id": 100000000000000081,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-167",
+                "deny": "redacted-deny-168",
+                "id": 100000000000000057,
+                "type": 0
+              }
+            ],
+            "position": 37,
+            "rate_limit_per_user": 21600,
+            "rtc_region": null,
+            "status": null,
+            "template": "redacted-template-169",
+            "theme_color": null,
+            "topic": null,
+            "type": 15,
+            "voice_background_display": null,
+            "voice_hangout": null
+          },
+          {
+            "available_tags": [
+              {
+                "color": null,
+                "emoji_id": null,
+                "emoji_name": null,
+                "id": 1000000000000000082,
+                "moderated": false,
+                "name": "redacted-name-170"
+              },
+              {
+                "color": null,
+                "emoji_id": null,
+                "emoji_name": null,
+                "id": 1000000000000000083,
+                "moderated": false,
+                "name": "redacted-name-171"
+              }
+            ],
+            "default_auto_archive_duration": 10080,
+            "default_forum_layout": 1,
+            "default_reaction_emoji": null,
+            "default_sort_order": 0,
+            "default_tag_setting": "redacted-default_tag_setting-172",
+            "default_thread_rate_limit_per_user": 0,
+            "flags": 50331665,
+            "icon_emoji": {
+              "id": null,
+              "name": "redacted-name-173"
+            },
+            "id": 1000000000000000084,
+            "last_message_id": 1000000000000000085,
+            "name": "redacted-name-174",
+            "nsfw": false,
+            "parent_id": 100000000000000086,
+            "permission_overwrites": [
+              {
+                "allow": "1000000000000087",
+                "deny": "redacted-deny-175",
+                "id": 100000000000000088,
+                "type": 0
+              },
+              {
+                "allow": "1000000000000089",
+                "deny": "redacted-deny-176",
+                "id": 100000000000000090,
+                "type": 0
+              }
+            ],
+            "position": 36,
+            "rate_limit_per_user": 0,
+            "template": "redacted-template-177",
+            "theme_color": null,
+            "topic": "lorem ipsum fixture text 178",
+            "type": 15
+          }
+        ],
+        "data_mode": "full",
+        "emojis": [
+          {
+            "animated": false,
+            "available": true,
+            "id": 100000000000000091,
+            "managed": false,
+            "name": "redacted-name-179",
+            "require_colons": true,
+            "roles": []
+          },
+          {
+            "animated": false,
+            "available": true,
+            "id": 100000000000000092,
+            "managed": false,
+            "name": "redacted-name-180",
+            "require_colons": true,
+            "roles": []
+          }
+        ],
+        "experiments": {
+          "assignments": [
+            [
+              4034054128,
+              1
+            ],
+            [
+              1658838297,
+              1
+            ]
+          ],
+          "evaluation_id": "redacted-evaluation_id-181"
+        },
+        "guild_scheduled_events": [],
+        "id": 100000000000000057,
+        "joined_at": "2020-01-01T00:00:02.000000+00:00",
+        "large": true,
+        "lazy": true,
+        "member_count": 1,
+        "premium_subscription_count": 1,
+        "properties": {
+          "owner_configured_content_level": 0,
+          "mfa_level": 1,
+          "rules_channel_id": 100000000000000093,
+          "latest_onboarding_question_id": 1000000000000000094,
+          "profile": {
+            "badge": "redacted-badge-183",
+            "tag": "Alex184"
+          },
+          "banner": "000000000000000000000000000000b9",
+          "theme": null,
+          "premium_progress_bar_enabled": false,
+          "id": 100000000000000057,
+          "official_message_color": null,
+          "guild_space_settings": {
+            "enabled": true,
+            "publish_status": 0
+          },
+          "name": "redacted-name-186",
+          "afk_timeout": 900,
+          "icon": "000000000000000000000000000000bb",
+          "max_members": 25000000,
+          "premium_tier": 3,
+          "system_channel_flags": 13,
+          "vanity_url_code": "redacted-vanity_url_code-188",
+          "splash": "000000000000000000000000000000bd",
+          "safety_alerts_channel_id": 100000000000000095,
+          "nsfw_level": 0,
+          "preferred_locale": "redacted-preferred_locale-190",
+          "moderator_reporting": null,
+          "nsfw": false,
+          "max_video_channel_users": 25,
+          "public_updates_channel_id": 100000000000000096,
+          "default_message_notifications": 1,
+          "afk_channel_id": 100000000000000097,
+          "description": "lorem ipsum fixture text 191",
+          "features": [
+            "redacted-features-192",
+            "redacted-features-193"
+          ],
+          "verification_role_id": null,
+          "home_header": "redacted-home_header-194",
+          "game_application_ids": null,
+          "linked_game_organization": null,
+          "max_stage_video_channel_users": 9090,
+          "verification_level": 3,
+          "system_channel_id": 100000000000000098,
+          "premium_features": {
+            "additional_emoji_slots": 200,
+            "additional_sound_slots": 40,
+            "additional_sticker_slots": 55,
+            "features": [
+              "redacted-features-195",
+              "redacted-features-196"
+            ]
+          },
+          "owner_id": 100000000000000099,
+          "application_id": null,
+          "explicit_content_filter": 2,
+          "hub_type": null,
+          "incidents_data": null,
+          "premium_progress_bar_enabled_user_updated_at": "2020-01-01T00:00:17.000000+00:00",
+          "discovery_splash": "000000000000000000000000000000c6"
+        },
+        "roles": [
+          {
+            "color": 0,
+            "colors": {
+              "primary_color": 0,
+              "secondary_color": null,
+              "tertiary_color": null
+            },
+            "flags": 0,
+            "hoist": false,
+            "icon": null,
+            "id": 100000000000000057,
+            "managed": false,
+            "mentionable": false,
+            "name": "redacted-name-199",
+            "permissions": "1000000000000100",
+            "position": 0,
+            "tags": {},
+            "unicode_emoji": null
+          },
+          {
+            "color": 5793266,
+            "colors": {
+              "primary_color": 5793266,
+              "secondary_color": null,
+              "tertiary_color": null
+            },
+            "flags": 0,
+            "hoist": true,
+            "icon": null,
+            "id": 100000000000000101,
+            "managed": false,
+            "mentionable": true,
+            "name": "redacted-name-200",
+            "permissions": "1000000000000102",
+            "position": 159,
+            "tags": {},
+            "unicode_emoji": null
+          }
+        ],
+        "stage_instances": [],
+        "stickers": [
+          {
+            "asset": "redacted-asset-201",
+            "available": true,
+            "description": null,
+            "format_type": 1,
+            "guild_id": 100000000000000057,
+            "id": 100000000000000103,
+            "name": "redacted-name-202",
+            "tags": "redacted-tags-203",
+            "type": 2
+          },
+          {
+            "asset": "redacted-asset-204",
+            "available": true,
+            "description": null,
+            "format_type": 1,
+            "guild_id": 100000000000000057,
+            "id": 100000000000000104,
+            "name": "redacted-name-205",
+            "tags": "redacted-tags-206",
+            "type": 2
+          }
+        ],
+        "threads": [
+          {
+            "flags": 0,
+            "guild_id": 100000000000000057,
+            "id": 1000000000000000105,
+            "last_message_id": 1000000000000000106,
+            "member": {
+              "flags": 1,
+              "join_timestamp": "2020-01-01T00:00:27.000000+00:00",
+              "mute_config": null,
+              "muted": false
+            },
+            "member_count": 1,
+            "member_ids_preview": [
+              100000000000000107,
+              100000000000000108
+            ],
+            "message_count": 1,
+            "name": "redacted-name-208",
+            "owner_id": 100000000000000108,
+            "parent_id": 100000000000000109,
+            "rate_limit_per_user": 120,
+            "thread_metadata": {
+              "archive_timestamp": "2020-01-01T00:00:29.000000+00:00",
+              "archived": false,
+              "auto_archive_duration": 10080,
+              "create_timestamp": "2020-01-01T00:00:30.000000+00:00",
+              "locked": false
+            },
+            "total_message_sent": 1,
+            "type": 11
+          }
+        ],
+        "version": 1577836800000
+      },
+      {
+        "application_command_counts": {},
+        "channel_settings": {},
+        "channels": [
+          {
+            "flags": 128,
+            "icon_emoji": {
+              "id": null,
+              "name": "redacted-name-211"
+            },
+            "id": 1000000000000000110,
+            "last_message_id": 1000000000000000111,
+            "name": "redacted-name-212",
+            "nsfw": false,
+            "parent_id": 1000000000000000112,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-213",
+                "deny": "redacted-deny-214",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-215",
+                "deny": "1000000000000114",
+                "id": 1000000000000000009,
+                "type": 0
+              }
+            ],
+            "position": 1,
+            "rate_limit_per_user": 0,
+            "theme_color": null,
+            "topic": null,
+            "type": 0
+          },
+          {
+            "application_id": null,
+            "bitrate": 64000,
+            "flags": 0,
+            "id": 1000000000000000115,
+            "last_message_id": null,
+            "name": "redacted-name-216",
+            "nsfw": false,
+            "parent_id": 1000000000000000116,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-217",
+                "deny": "redacted-deny-218",
+                "id": 100000000000000117,
+                "type": 1
+              },
+              {
+                "allow": "redacted-allow-219",
+                "deny": "1000000000000118",
+                "id": 1000000000000000119,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-220",
+                "deny": "redacted-deny-221",
+                "id": 1000000000000000113,
+                "type": 0
+              }
+            ],
+            "position": 0,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "status": null,
+            "type": 2,
+            "user_limit": 0
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000120,
+            "last_message_id": 1000000000000000121,
+            "name": "redacted-name-222",
+            "nsfw": false,
+            "parent_id": 1000000000000000122,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-223",
+                "deny": "redacted-deny-224",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-225",
+                "deny": "1000000000000123",
+                "id": 1000000000000000009,
+                "type": 0
+              }
+            ],
+            "position": 16,
+            "rate_limit_per_user": 0,
+            "topic": null,
+            "type": 0
+          },
+          {
+            "application_id": null,
+            "bitrate": 64000,
+            "flags": 0,
+            "id": 1000000000000000124,
+            "last_message_id": 1000000000000000125,
+            "name": "redacted-name-226",
+            "nsfw": false,
+            "parent_id": 1000000000000000122,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-227",
+                "deny": "redacted-deny-228",
+                "id": 1000000000000000126,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-229",
+                "deny": "redacted-deny-230",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "1000000000000127",
+                "deny": "redacted-deny-231",
+                "id": 1000000000000000128,
+                "type": 1
+              },
+              {
+                "allow": "1000000000000127",
+                "deny": "redacted-deny-232",
+                "id": 100000000000000129,
+                "type": 1
+              }
+            ],
+            "position": 6,
+            "rate_limit_per_user": 0,
+            "rtc_region": null,
+            "status": null,
+            "type": 2,
+            "user_limit": 0
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000130,
+            "name": "redacted-name-233",
+            "parent_id": null,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-234",
+                "deny": "redacted-deny-235",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-236",
+                "deny": "redacted-deny-237",
+                "id": 1000000000000000131,
+                "type": 0
+              }
+            ],
+            "position": 3,
+            "type": 4
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000132,
+            "last_message_id": 1000000000000000133,
+            "last_pin_timestamp": "2020-01-01T00:00:58.000000+00:00",
+            "name": "redacted-name-239",
+            "nsfw": false,
+            "parent_id": 1000000000000000112,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-240",
+                "deny": "redacted-deny-241",
+                "id": 1000000000000000009,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-242",
+                "deny": "1000000000000134",
+                "id": 1000000000000000119,
+                "type": 0
+              }
+            ],
+            "position": 2,
+            "rate_limit_per_user": 0,
+            "topic": null,
+            "type": 5
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000135,
+            "name": "redacted-name-243",
+            "parent_id": null,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-244",
+                "deny": "redacted-deny-245",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-246",
+                "deny": "redacted-deny-247",
+                "id": 1000000000000000009,
+                "type": 0
+              }
+            ],
+            "position": 10,
+            "type": 4
+          },
+          {
+            "flags": 0,
+            "id": 1000000000000000136,
+            "last_message_id": 1000000000000000137,
+            "last_pin_timestamp": "2020-01-01T00:00:08.000000+00:00",
+            "name": "redacted-name-249",
+            "nsfw": false,
+            "parent_id": 1000000000000000135,
+            "permission_overwrites": [
+              {
+                "allow": "redacted-allow-250",
+                "deny": "redacted-deny-251",
+                "id": 1000000000000000113,
+                "type": 0
+              },
+              {
+                "allow": "redacted-allow-252",
+                "deny": "redacted-deny-253",
+                "id": 1000000000000000009,
+                "type": 0
+              }
+            ],
+            "position": 39,
+            "rate_limit_per_user": 0,
+            "topic": null,
+            "type": 5
+          }
+        ],
+        "data_mode": "full",
+        "emojis": [
+          {
+            "animated": false,
+            "available": true,
+            "id": 1000000000000000138,
+            "managed": false,
+            "name": "redacted-name-254",
+            "require_colons": true,
+            "roles": []
+          },
+          {
+            "animated": true,
+            "available": true,
+            "id": 1000000000000000139,
+            "managed": false,
+            "name": "redacted-name-255",
+            "require_colons": true,
+            "roles": []
+          }
+        ],
+        "experiments": {
+          "assignments": [
+            [
+              4034054128,
+              1
+            ],
+            [
+              1658838297,
+              1
+            ]
+          ],
+          "evaluation_id": "redacted-evaluation_id-256"
+        },
+        "guild_scheduled_events": [],
+        "id": 1000000000000000009,
+        "joined_at": "2020-01-01T00:00:17.000000+00:00",
+        "large": true,
+        "lazy": true,
+        "member_count": 1,
+        "premium_subscription_count": 1,
+        "properties": {
+          "owner_configured_content_level": 0,
+          "mfa_level": 1,
+          "rules_channel_id": 1000000000000000140,
+          "latest_onboarding_question_id": 1000000000000000141,
+          "profile": {
+            "badge": "redacted-badge-258",
+            "tag": "Taylor259"
+          },
+          "banner": "00000000000000000000000000000104",
+          "theme": null,
+          "premium_progress_bar_enabled": true,
+          "id": 1000000000000000009,
+          "official_message_color": null,
+          "guild_space_settings": {
+            "enabled": true,
+            "publish_status": 0
+          },
+          "name": "redacted-name-261",
+          "afk_timeout": 900,
+          "icon": "00000000000000000000000000000106",
+          "max_members": null,
+          "premium_tier": 3,
+          "system_channel_flags": 4,
+          "vanity_url_code": "redacted-vanity_url_code-263",
+          "splash": "00000000000000000000000000000108",
+          "safety_alerts_channel_id": 1000000000000000142,
+          "nsfw_level": 0,
+          "preferred_locale": "redacted-preferred_locale-265",
+          "moderator_reporting": null,
+          "nsfw": false,
+          "max_video_channel_users": 25,
+          "public_updates_channel_id": 1000000000000000142,
+          "default_message_notifications": 1,
+          "afk_channel_id": null,
+          "description": "lorem ipsum fixture text 266",
+          "features": [
+            "redacted-features-267",
+            "redacted-features-268"
+          ],
+          "verification_role_id": null,
+          "home_header": "redacted-home_header-269",
+          "game_application_ids": null,
+          "linked_game_organization": null,
+          "max_stage_video_channel_users": 870,
+          "verification_level": 2,
+          "system_channel_id": 1000000000000000143,
+          "premium_features": {
+            "additional_emoji_slots": 200,
+            "additional_sound_slots": 40,
+            "additional_sticker_slots": 55,
+            "features": [
+              "redacted-features-270",
+              "redacted-features-271"
+            ]
+          },
+          "owner_id": 100000000000000144,
+          "application_id": null,
+          "explicit_content_filter": 2,
+          "hub_type": null,
+          "incidents_data": null,
+          "premium_progress_bar_enabled_user_updated_at": null,
+          "discovery_splash": "00000000000000000000000000000110"
+        },
+        "roles": [
+          {
+            "color": 0,
+            "colors": {
+              "primary_color": 0,
+              "secondary_color": null,
+              "tertiary_color": null
+            },
+            "flags": 0,
+            "hoist": false,
+            "icon": null,
+            "id": 1000000000000000145,
+            "managed": false,
+            "mentionable": false,
+            "name": "redacted-name-273",
+            "permissions": "redacted-permissions-274",
+            "position": 12,
+            "tags": {},
+            "unicode_emoji": null
+          },
+          {
+            "color": 5793266,
+            "colors": {
+              "primary_color": 5793266,
+              "secondary_color": 5793266,
+              "tertiary_color": 5793266
+            },
+            "flags": 0,
+            "hoist": false,
+            "icon": null,
+            "id": 1000000000000000146,
+            "managed": true,
+            "mentionable": false,
+            "name": "redacted-name-275",
+            "permissions": "redacted-permissions-276",
+            "position": 83,
+            "tags": {
+              "bot_id": 1000000000000000147
+            },
+            "unicode_emoji": null
+          }
+        ],
+        "stage_instances": [],
+        "stickers": [
+          {
+            "asset": "redacted-asset-277",
+            "available": true,
+            "description": "lorem ipsum fixture text 278",
+            "format_type": 1,
+            "guild_id": 1000000000000000009,
+            "id": 1000000000000000148,
+            "name": "redacted-name-279",
+            "tags": "redacted-tags-280",
+            "type": 2
+          },
+          {
+            "asset": "redacted-asset-281",
+            "available": true,
+            "description": "lorem ipsum fixture text 282",
+            "format_type": 2,
+            "guild_id": 1000000000000000009,
+            "id": 1000000000000000149,
+            "name": "redacted-name-283",
+            "tags": "redacted-tags-284",
+            "type": 2
+          }
+        ],
+        "threads": [],
+        "version": 1577836800000
+      }
+    ],
+    "relationships": [
+      {
+        "id": 100000000000000150,
+        "is_spam_request": false,
+        "nickname": null,
+        "since": "2020-01-01T00:00:45.000000+00:00",
+        "type": 1,
+        "user_id": 100000000000000150,
+        "user_ignored": false
+      },
+      {
+        "id": 100000000000000144,
+        "is_spam_request": false,
+        "nickname": null,
+        "since": "2020-01-01T00:00:46.000000+00:00",
+        "type": 1,
+        "user_id": 100000000000000144,
+        "user_ignored": false
+      },
+      {
+        "id": 100000000000000151,
+        "is_spam_request": false,
+        "nickname": null,
+        "since": "2020-01-01T00:00:47.000000+00:00",
+        "type": 2,
+        "user_id": 100000000000000151,
+        "user_ignored": false
+      }
+    ],
+    "auth": {
+      "authenticator_types": [
+        1
+      ]
+    },
+    "consents": {
+      "personalization": {
+        "consented": true
+      }
+    },
+    "broadcaster_user_ids": [],
+    "connected_accounts": [
+      {
+        "friend_sync": false,
+        "id": "redacted-id-288",
+        "metadata_visibility": 1,
+        "name": "redacted-name-289",
+        "revoked": false,
+        "show_activity": true,
+        "two_way_link": false,
+        "type": "github",
+        "verified": true,
+        "visibility": 1
+      }
+    ],
+    "static_client_session_id": "redacted-static_client_session_id-290",
+    "tutorial": null,
+    "_trace": [
+      "redacted-_trace-291"
+    ],
+    "geo_ordered_rtc_regions": [
+      "redacted-geo_ordered_rtc_regions-292",
+      "redacted-geo_ordered_rtc_regions-293"
+    ],
+    "merged_members": [
+      [
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "deaf": false,
+          "flags": 522,
+          "joined_at": "2020-01-01T00:00:54.000000+00:00",
+          "mute": false,
+          "nick": "Drew295",
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            100000000000000152,
+            100000000000000153
+          ],
+          "user_id": 1000000000000000008
+        }
+      ],
+      [
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "deaf": false,
+          "flags": 106,
+          "joined_at": "2020-01-01T00:00:56.000000+00:00",
+          "mute": false,
+          "nick": "Sam297",
+          "pending": false,
+          "premium_since": "2020-01-01T00:00:58.000000+00:00",
+          "roles": [
+            1000000000000000154,
+            1000000000000000155
+          ],
+          "user_id": 1000000000000000008
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "deaf": false,
+          "flags": 106,
+          "joined_at": "2020-01-01T00:00:59.000000+00:00",
+          "mute": false,
+          "nick": "Riley300",
+          "pending": false,
+          "premium_since": "2020-01-01T00:00:01.000000+00:00",
+          "roles": [
+            1000000000000000154,
+            1000000000000000155
+          ],
+          "user_id": 1000000000000000008
+        }
+      ]
+    ],
+    "game_relationships": [],
+    "users": [
+      {
+        "avatar": "0000000000000000000000000000012e",
+        "avatar_decoration_data": null,
+        "bot": true,
+        "collectibles": null,
+        "discriminator": "redacted-discriminator-303",
+        "display_name": null,
+        "display_name_styles": null,
+        "global_name": null,
+        "id": 100000000000000156,
+        "primary_guild": null,
+        "public_flags": 1,
+        "username": "Alex304"
+      },
+      {
+        "avatar": "00000000000000000000000000000131",
+        "avatar_decoration_data": null,
+        "bot": false,
+        "collectibles": null,
+        "discriminator": "redacted-discriminator-306",
+        "display_name": "Taylor307",
+        "display_name_styles": {
+          "colors": [],
+          "effect_id": 1,
+          "font_id": 17
+        },
+        "global_name": "Riley308",
+        "id": 100000000000000157,
+        "primary_guild": {
+          "badge": "redacted-badge-309",
+          "identity_enabled": true,
+          "identity_guild_id": 100000000000000158,
+          "tag": "Casey310"
+        },
+        "public_flags": 1,
+        "username": "Drew311"
+      }
+    ]
+  },
+  "op": 0,
+  "s": 1,
+  "t": "READY"
+}

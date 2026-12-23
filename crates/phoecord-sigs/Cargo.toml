@@ -1,0 +1,26 @@
+[package]
+name = "phoecord-sigs"
+description = "Structural locators: finds Phoenix's functions and field offsets from code flow, not from one build's bytes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+# The structural locators are EUPL-1.2 code (licence text in LICENSES/), which lists GPL-3.0
+# as a compatible licence; the crate as a whole is distributed under the workspace's GPL-3.0.
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[features]
+# Executables read from disk (`object`), for `phoecord sigs` and offline checks. The loader leaves
+# it off and builds its image view from its own mapped sections.
+file = ["dep:object"]
+
+[dependencies]
+memchr = "2"
+iced-x86 = { version = "1.21", default-features = false, features = ["decoder", "instr_info", "intel", "std"] }
+object = { version = "0.41", default-features = false, features = ["elf", "macho", "pe", "read_core", "std"], optional = true }
+serde.workspace = true
+
+[lints]
+workspace = true

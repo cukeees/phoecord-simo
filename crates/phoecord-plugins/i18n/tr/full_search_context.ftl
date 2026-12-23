@@ -1,0 +1,27 @@
+# FullSearchContext: the button under Home and its window (P.77).
+fsc-button = Arama sonuçları
+fsc-title = Arama sonuçları ({ $count })
+fsc-no-search = Önce mesajlarda arama yap: bu pencere son aramanın sonuçlarını listeler.
+fsc-no-window = Bu sürüm pencereyi çizemiyor.
+fsc-no-text = (metin yok)
+fsc-empty = Sonuç kalmadı.
+fsc-attachments = Ekler: { $count }
+fsc-copy-text = Metni kopyala
+fsc-copy-link = Mesaj bağlantısını kopyala
+fsc-copy-id = Mesaj ID'sini kopyala
+fsc-copy-author-id = Yazar ID'sini kopyala
+fsc-copy-channel-id = Kanal ID'sini kopyala
+fsc-pin = Mesajı sabitle
+fsc-unpin = Mesajın sabitlemesini kaldır
+fsc-delete = Mesajı sil
+fsc-delete-really = Silmek için tekrar tıkla
+fsc-delete-confirm = Bu mesajı herkes için silmek üzere "Silmek için tekrar tıkla" düğmesine tıkla.
+fsc-copied = Kopyalandı.
+fsc-shown = Bildirimde gösterildi: bu sürüm kopyalayamıyor.
+fsc-pinned = Sabitlendi.
+fsc-unpinned = Sabitlemesi kaldırıldı.
+fsc-deleted = Silindi.
+fsc-no-permission = Discord reddetti (403): bunun için iznin yok.
+fsc-refused = Discord'un yanıtı: { $status }.
+fsc-failed = Discord'a ulaşılamadı: { $error }
+fsc-close = Kapat

@@ -1,0 +1,89 @@
+# Element paths recorded on Discord Phoenix Stable 2.0.101989 on Windows (phoecord theme
+# elements dump, 2026-12-22) that the selectors of midnight, system24, clearvision and
+# cyberpunk.toml match; see theme/builtin_101989.rs.
+app-body > div > chat-pane > div:nth-child(3) > composer-area > div:nth-child(3)
+app-body > div > rail-nav > div:nth-child(2)
+app-body > div > rail-nav > div:nth-child(3)
+app-body > div > rail-nav > div:nth-child(4)
+page-language > root
+page-language > root > div > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(1) > workspace > app-body > mana_gpui::components::resize_handle::ResizeHandle > channel-sidebar-resize
+page-language > root > div > div:nth-child(2) > div > div:nth-child(1) > div:nth-child(1) > workspace > app-title > title-bar-strip
+page-language > root > div > window-controls > div:nth-child(1) > div:nth-child(1)
+page-language > root > div > window-controls > div:nth-child(1) > win-close
+page-language > root > div > window-controls > div:nth-child(1) > win-maximize
+page-language > root > div > window-controls > div:nth-child(1) > win-minimize
+page-language > root > mana_foundation::leaf::Leaf > layers-tips > div > div:nth-child(2) > mana_gpui::components::motion::effects::ScaleFade > div > mana-tooltip-of:{} > div > div:nth-child(1)
+page-language > root > mana_foundation::leaf::Leaf > layers-tips > div > div:nth-child(2) > mana_gpui::components::motion::effects::ScaleFade > div > mana-tooltip-of:{} > div > div:nth-child(2)
+page-language > root > workspace > app-body > channel-header > tb-pins
+page-language > root > workspace > app-body > chat-pane > chat-messages-document > chat-messages-section > chat-messages > chat-rows > chat-item
+page-language > root > workspace > app-body > chat-pane > chat-messages-document > chat-messages-section > chat-messages > chat-rows > chat-item > div > div > div > msg
+page-language > root > workspace > app-body > chat-pane > chat-messages-document > chat-messages-section > chat-messages > chat-rows > chat-item > div > div > div > msg > div > chat-visit-{} > discord_desktop_message_row::chat::row_body::Lowered > {}/reveal > el > el > chat-image-drag
+page-language > root > workspace > app-body > chat-pane > composer-area > mana_gpui::components::motion::effects::ColorLayer > mana_foundation::leaf::Leaf > {}-{} > div
+page-language > root > workspace > app-body > chat-pane > div
+page-language > root > workspace > app-body > chat-pane > div > div > chat-messages-document
+page-language > root > workspace > app-body > chat-pane > div > div > chat-messages-document > chat-messages-section
+page-language > root > workspace > app-body > chat-pane > div > div:nth-child(1)
+page-language > root > workspace > app-body > div
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(2)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > composer-backing
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > div:nth-child(2)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > div:nth-child(2) > composer-scroller
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > mana_gpui::components::motion::effects::ColorLayer > div
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > mana_gpui::components::motion::effects::ColorLayer > mana_foundation::leaf::Leaf > {}-{}
+page-language > root > workspace > app-body > div > div
+page-language > root > workspace > app-body > div > div > friends-main
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(2)
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(2) > friends-tab-panel
+page-language > root > workspace > app-body > div > div > member-list-aside
+page-language > root > workspace > app-body > div > div:nth-child(1) > div:nth-child(1) > div > div:nth-child(1) > side-panel-members
+page-language > root > workspace > app-body > div > rail-nav
+page-language > root > workspace > app-body > div > rail-nav > div:nth-child(2)
+page-language > root > workspace > app-body > div > rail-nav > div:nth-child(3)
+page-language > root > workspace > app-body > div > rail-nav > div:nth-child(4)
+page-language > root > workspace > app-body > div > rail-nav > rail
+page-language > root > workspace > app-body > div > sidebar-nav
+page-language > root > workspace > app-body > div > sidebar-nav > channels
+page-language > root > workspace > app-body > div > sidebar-nav > channels > channel-list-drop
+page-language > root > workspace > app-body > div > sidebar-nav > channels > dm-list-box
+page-language > root > workspace > app-body > div > user-panels-host
+page-language > root > workspace > app-body > div > user-panels-host > user-panels
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > account-row
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > account-row > el
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > account-row > el > el
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > div
+page-language > root > workspace > app-body > friends-main > el > el
+page-language > root > workspace > app-body > friends-main > friends-active-now > friends-active-now-list > div
+page-language > root > workspace > app-body > member-list-aside > member-list > div
+page-language > root > workspace > app-body > member-list-aside > member-list > {}/scroller > {} > el > {}/reveal > member
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > guild
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > home
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > home > leyline::half_pill::NativeHalfPill > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > home > mana-tooltip-hover
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > home > mana_gpui::components::blob_mask::rail::HoverRegion > hover
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > folder
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > rail-add
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > rail-discover
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > folder-items > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > home > mana_foundation::leaf::Leaf > home-face > div
+page-language > root > workspace > app-body > sidebar-nav > channels > channel-list-drop > channel-list-box > {}/scroller
+page-language > root > workspace > app-body > sidebar-nav > channels > channel-list-drop > channel-list-box > {}/scroller > {} > ch-dnd > ch-li > ch-outer > ch-reveal > ch-wrap > leyline::hosted::list_item::ListItem > el > ch > div
+page-language > root > workspace > app-body > sidebar-nav > channels > dm-list-box > dm-list > div
+page-language > root > workspace > app-body > sidebar-nav > channels > dm-list-box > dm-list > dm-item > div > dm-wrap
+page-language > root > workspace > app-body > sidebar-nav > div
+page-language > root > workspace > app-body > sidebar-nav > div > dm-header
+page-language > root > workspace > app-body > sidebar-nav > div > guild-header-row
+page-language > root > workspace > app-body > sidebar-nav > div > guild-header-row > mana_gpui::components::clickable::Clickable > guild-header > div:nth-child(3)
+page-language > root > workspace > app-title > div
+page-language > root > workspace > app-title > div > title-bar
+page-language > root > workspace > app-title > div > title-bar > div:nth-child(3)
+page-language > root > workspace > app-title > div > title-bar > div:nth-child(3) > app-title
+page-language > root > workspace > app-title > div > title-bar > div:nth-child(4) > div:nth-child(1) > nav-back
+page-language > root > workspace > app-title > div > title-bar > div:nth-child(4) > div:nth-child(1) > nav-forward
+page-language > root > workspace > div
+page-language > root > workspace > layer > layer-trap-user-settings
+page-language > root > workspace > layer > layer-trap-user-settings > {}-scrim > {} > el > el > div > user-settings-sidebar-landmark > div:nth-child(3) > user-settings-sidebar

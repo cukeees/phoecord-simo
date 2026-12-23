@@ -1,0 +1,29 @@
+---
+// fig. 1: what the local proxy does with four real requests and real verdicts from the code
+// (pass; rewrite = Verdict::Changed, ClearURLs' own test case; drop = Verdict::Reply, answered
+// locally). Under reduced motion it is drawn in its final state.
+import { t, type Lang } from "../i18n";
+
+interface Props { lang: Lang; head?: boolean }
+const { lang, head = true } = Astro.props;
+const f = t(lang).fig;
+---
+<figure class="wire">
+  {head && (
+    <div class="wire-head" aria-hidden="true"><span>{f.you}</span><span>PhoeCord</span><span>{f.discord}</span></div>
+  )}
+  <ol class="lanes">
+    {f.lanes.map((l) => (
+      <li class="lane" data-v={l.verdict}>
+        <span class="pkt">{l.request}<em>{l.body}</em></span>
+        <span class="node" aria-hidden="true"><img src="/favicon.svg" alt="" width="32" height="32" /></span>
+        <span class="res">
+          <span class="pkt">{l.result}</span>
+          <span class="verdict"><b>{f.verdict[l.verdict]}</b><span>{l.plugin}</span> {l.note}</span>
+        </span>
+        <i class="spark" aria-hidden="true"></i>
+      </li>
+    ))}
+  </ol>
+  <figcaption class="wire-foot">{f.caption}</figcaption>
+</figure>

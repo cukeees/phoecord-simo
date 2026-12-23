@@ -1,0 +1,8 @@
+---
+import Base from "../../layouts/Base.astro";
+import Plugins from "../../components/Plugins.astro";
+import { t } from "../../i18n";
+---
+<Base lang="ru" path="/plugins" title={t("ru").pluginsPage.title} description={t("ru").pluginsPage.lead}>
+  <Plugins lang="ru" />
+</Base>

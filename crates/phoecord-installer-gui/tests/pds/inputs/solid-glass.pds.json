@@ -1,0 +1,30 @@
+{
+  "app": "PDSTheme",
+  "format": 1,
+  "settings": {
+    "themeName": "Glass */ Pane\n  two\tlines",
+    "themeDescription": "Стеклянная тема для проверки",
+    "themeAuthor": "ken",
+    "themeVersion": "2.1.0",
+    "fontFamily": " \"Inter\" ",
+    "codeFont": "Fira\\Code",
+    "baseSize": 13,
+    "messageSize": 17,
+    "fontWeight": 600,
+    "letterSpacing": 0.35,
+    "accent": "#E5E7EB",
+    "bgType": "solid",
+    "bgColor": "#101010",
+    "surfaceOpacity": 64,
+    "radius": 9,
+    "buttonStyle": "glass",
+    "avatarShape": "square",
+    "messageStyle": "flat",
+    "scrollbarStyle": "minimal",
+    "glassBlur": 0,
+    "hoverAnimations": false,
+    "animationSpeed": "slow",
+    "accentGlow": false,
+    "customCss": "\n  .x { color: red; }\n/* {$name} $$ */\n\n"
+  }
+}

@@ -1,0 +1,12 @@
+menu-zoom-image = Zoom image
+zoom-reset = Reset
+zoom-close = Close
+zoom-level = Zoom: { $percent }%
+notice-no-image = This message has no image of a known size to zoom.
+setting-save-zoom-values = Keep the zoom and the lens size for the next picture (until Discord restarts)
+setting-invert-scroll = Invert the wheel (wheel up zooms in)
+setting-nearest-neighbour = Sharp pixels in the lens (no smoothing)
+setting-square = Square lens
+setting-zoom = Lens magnification (1 to 50)
+setting-size = Lens size in pixels (50 to 1000)
+setting-zoom-speed = How far one wheel notch zooms (0.1 to 5)

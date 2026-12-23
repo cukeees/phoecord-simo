@@ -1,0 +1,12 @@
+menu-zoom-image = Ampliar imagen
+zoom-reset = Restablecer
+zoom-close = Cerrar
+zoom-level = Zoom: { $percent }%
+notice-no-image = Este mensaje no tiene ninguna imagen de tamaño conocido que ampliar.
+setting-save-zoom-values = Mantener el zoom y el tamaño de la lente para la siguiente imagen (hasta que se reinicie Discord)
+setting-invert-scroll = Invertir la rueda (rueda hacia arriba amplía)
+setting-nearest-neighbour = Píxeles nítidos en la lente (sin suavizado)
+setting-square = Lente cuadrada
+setting-zoom = Aumento de la lente (1 a 50)
+setting-size = Tamaño de la lente en píxeles (50 a 1000)
+setting-zoom-speed = Cuánto amplía cada muesca de la rueda (0.1 a 5)

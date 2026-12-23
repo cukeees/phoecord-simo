@@ -1,0 +1,137 @@
+[package]
+name = "phoecord-loader"
+description = "PhoeCord native loader: proxy DLL (version.dll / winhttp.dll) on Windows, LD_PRELOAD shared object on Linux, AOB scanner, GPUI hooks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+phoecord-core.workspace = true
+# The bypass's settings, status file and recipe names (`voice_flow`, `docs/BYPASS.md`).
+phoecord-bypass.workspace = true
+phoecord-transport = { workspace = true, optional = true }
+phoecord-plugin-runtime = { workspace = true, optional = true }
+phoecord-plugins = { workspace = true, optional = true }
+phoecord-i18n = { path = "../phoecord-i18n", optional = true }
+# The package store for installing and removing WASM packages from the settings tab (2.3.3).
+phoecord-catalog = { path = "../phoecord-catalog", optional = true }
+serde.workspace = true
+serde_json.workspace = true
+memchr = "2"
+# The structural locators (2.4.22): hook targets and layouts found from code flow, per build.
+# `file`: the Linux loader and `phoecord launch` read the client's ELF from disk (3.4.3).
+phoecord-sigs = { path = "../phoecord-sigs", features = ["file"] }
+sha2 = "0.11"
+toml = "1.2"
+# The in-process `Network` (`net`): HTTPS for plugins' `rest` and `fetch` inside the client.
+ureq = { version = "3", default-features = false, features = ["rustls"], optional = true }
+# oneko's sprite sheet (P.79), a GIF decoded once per run.
+image = { workspace = true, optional = true }
+
+# `mprotect`, `process_vm_readv`, the stop-the-world signal (`linux`) and the IPC socket's peer
+# check (`pipe` on Unix, which the proxy uses too).
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# The Linux detours (`linux::detour`, 3.4.3): `retour` no longer builds for x86-64 Linux (its
+# `stdcall` / `fastcall` impls are rejected there), so the prologue is relocated with iced's block
+# encoder, the decoder `phoecord-sigs` already uses. `instr_info`: the profile's footer call is
+# found by following a stack slot through the render (3.4.4). On Windows the decoder alone, for
+# the same call (`hooks::profile`).
+[target.'cfg(all(target_os = "linux", target_arch = "x86_64"))'.dependencies]
+iced-x86 = { version = "1.21", default-features = false, features = ["std", "decoder", "block_encoder", "instr_info"], optional = true }
+
+[target.'cfg(all(windows, target_arch = "x86_64"))'.dependencies]
+iced-x86 = { version = "1.21", default-features = false, features = ["std", "decoder", "instr_info"], optional = true }
+
+[target.'cfg(windows)'.dependencies]
+retour = { version = "0.3", default-features = false, optional = true }
+windows-sys = { version = "0.101", features = [
+    "Win32_Foundation",
+    # `MultiByteToWideChar`: an ANSI environment block a portable client passes on.
+    "Win32_Globalization",
+    # A window class's background brush type; PictureInPicture's window (2.3.18).
+    "Win32_Graphics_Gdi",
+    # Whether a window is hidden by Windows (`hooks::go_live_source`).
+    "Win32_Graphics_Dwm",
+    # `ScreenToClient`: ImageZoom's wheel hook turns a taken wheel into a mouse move (2.3.18).
+    "Win32_Graphics_Gdi",
+    # The types of the socket calls the voice engine makes (`hooks::voice_flow`).
+    "Win32_Networking_WinSock",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    # `CREDENTIALW`: portable mode's credential redirect (M8).
+    "Win32_Security_Credentials",
+    # The microphone for VoiceMessages' recording (P.14): winmm's waveIn.
+    "Win32_Media",
+    "Win32_Media_Audio",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Environment",
+    "Win32_System_Com",
+    # The Phoenix window's relaunch properties, so a taskbar pin starts through PhoeCord (#416).
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Variant",
+    "Win32_UI_Shell_PropertiesSystem",
+    # The clipboard, for the texts menu entries copy (CopyUserURLs, 2.4.14).
+    "Win32_System_DataExchange",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_IO",
+    "Win32_System_Memory",
+    "Win32_System_Pipes",
+    # Finding the WebView2 runtime for PictureInPicture's window (2.3.18).
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+    # The time zone's offset on the day a shown time is of (`ui::clock`).
+    "Win32_System_Time",
+    # Types and constants only: the two dialog libraries are loaded at run time (2.3.3).
+    "Win32_UI_Controls_Dialogs",
+    # The window's height in logical pixels, for the settings modal.
+    "Win32_UI_HiDpi",
+    # Opening a picture's link in the browser (ViewIcons, 2.4.9).
+    "Win32_UI_Shell",
+    # Showing an exported file in its folder (ExportMessages).
+    "Win32_UI_Shell_Common",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+
+[features]
+# The DLL itself: `DllMain`, export forwarding, hooks. The proxy depends on this crate without it,
+# for the IPC protocol and the pipe server only.
+default = ["dll"]
+dll = [
+    "dep:retour",
+    "dep:iced-x86",
+    "dep:phoecord-transport",
+    "dep:phoecord-plugin-runtime",
+    "dep:phoecord-plugins",
+    "dep:phoecord-i18n",
+    "dep:phoecord-catalog",
+    "dep:ureq",
+    "dep:image",
+]
+# What menu entries do outside the client without the DLL (`shell`, `download`, `video_window`):
+# the CLI's proxy runs the plugins on the proxy transport.
+player = ["dep:phoecord-plugins", "dep:phoecord-transport", "dep:ureq"]
+
+[dev-dependencies]
+phoecord-plugin-runtime.workspace = true
+phoecord-plugins.workspace = true
+tempfile = "3"
+
+[lints]
+workspace = true

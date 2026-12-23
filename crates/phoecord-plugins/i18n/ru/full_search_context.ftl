@@ -1,0 +1,27 @@
+# FullSearchContext: кнопка под Home и её окно (P.77).
+fsc-button = Результаты поиска
+fsc-title = Результаты поиска ({ $count })
+fsc-no-search = Сначала найдите сообщения: это окно показывает результаты последнего поиска.
+fsc-no-window = Эта сборка не умеет рисовать окно.
+fsc-no-text = (без текста)
+fsc-empty = Результатов не осталось.
+fsc-attachments = Вложения: { $count }
+fsc-copy-text = Копировать текст
+fsc-copy-link = Копировать ссылку на сообщение
+fsc-copy-id = Копировать ID сообщения
+fsc-copy-author-id = Копировать ID автора
+fsc-copy-channel-id = Копировать ID канала
+fsc-pin = Закрепить сообщение
+fsc-unpin = Открепить сообщение
+fsc-delete = Удалить сообщение
+fsc-delete-really = Нажмите ещё раз, чтобы удалить
+fsc-delete-confirm = Нажмите «Нажмите ещё раз, чтобы удалить», чтобы удалить сообщение у всех.
+fsc-copied = Скопировано.
+fsc-shown = Показано в уведомлении: эта сборка не умеет копировать.
+fsc-pinned = Закреплено.
+fsc-unpinned = Откреплено.
+fsc-deleted = Удалено.
+fsc-no-permission = Discord отказал (403): у вас нет на это права.
+fsc-refused = Discord ответил { $status }.
+fsc-failed = Не удалось связаться с Discord: { $error }
+fsc-close = Закрыть

@@ -1,0 +1,25 @@
+# VoiceChannelLog: settings, the channel menu entry, its window and lines.
+setting-voice-log-join-leave = Записывать входы, выходы и переходы
+setting-voice-log-mute-deafen = Записывать отключение микрофона и звука сервером
+setting-voice-log-video = Записывать включение и выключение камеры
+setting-voice-log-stream = Записывать начало и конец стримов
+setting-voice-log-ignore-blocked = Не записывать тех, кого вы заблокировали
+setting-voice-log-keep = Хранить журнал на диске после перезапуска
+menu-voice-channel-log = Журнал голосового канала
+voice_channel_log-title = Журнал голоса: { $channel }
+voice_channel_log-empty = Пока пусто. Изменения записываются с этого момента.
+voice_channel_log-clear = Очистить журнал
+voice_channel_log-refresh = Обновить
+voice_channel_log-close = Закрыть
+voice_channel_log-join = { $user }: теперь в канале
+voice_channel_log-leave = { $user }: больше не в канале
+voice_channel_log-to = { $user }: теперь в { $channel }
+voice_channel_log-from = { $user }: теперь здесь (из { $channel })
+voice_channel_log-mute = { $user }: микрофон выключен сервером
+voice_channel_log-unmute = { $user }: микрофон снова разрешён сервером
+voice_channel_log-deafen = { $user }: звук выключен сервером
+voice_channel_log-undeafen = { $user }: звук снова разрешён сервером
+voice_channel_log-video-on = { $user }: камера включена
+voice_channel_log-video-off = { $user }: камера выключена
+voice_channel_log-stream-on = { $user }: стрим начат
+voice_channel_log-stream-off = { $user }: стрим закончен

@@ -1,0 +1,224 @@
+{
+  "d": {
+    "activity_instances": [],
+    "application_command_counts": {},
+    "channel_settings": {},
+    "channels": [
+      {
+        "flags": 0,
+        "id": 1000000000000000001,
+        "name": "redacted-name-1",
+        "parent_id": null,
+        "permission_overwrites": [],
+        "position": 0,
+        "type": 4
+      },
+      {
+        "flags": 0,
+        "id": 1000000000000000002,
+        "name": "redacted-name-2",
+        "parent_id": null,
+        "permission_overwrites": [],
+        "position": 0,
+        "type": 4
+      },
+      {
+        "flags": 0,
+        "icon_emoji": {
+          "id": null,
+          "name": "redacted-name-3"
+        },
+        "id": 1000000000000000003,
+        "last_message_id": null,
+        "name": "redacted-name-4",
+        "nsfw": false,
+        "parent_id": 1000000000000000001,
+        "permission_overwrites": [],
+        "position": 0,
+        "rate_limit_per_user": 0,
+        "theme_color": null,
+        "topic": null,
+        "type": 0
+      },
+      {
+        "application_id": null,
+        "bitrate": 64000,
+        "flags": 0,
+        "icon_emoji": {
+          "id": null,
+          "name": "redacted-name-5"
+        },
+        "id": 1000000000000000004,
+        "last_message_id": null,
+        "name": "redacted-name-6",
+        "nsfw": false,
+        "parent_id": 1000000000000000002,
+        "permission_overwrites": [],
+        "position": 0,
+        "rate_limit_per_user": 0,
+        "rtc_region": null,
+        "theme_color": null,
+        "type": 2,
+        "user_limit": 0,
+        "voice_background_display": null,
+        "voice_hangout": null
+      }
+    ],
+    "data_mode": "full",
+    "embedded_activities": [],
+    "emojis": [],
+    "experiments": {
+      "assignments": [
+        [
+          1658838297,
+          0
+        ],
+        [
+          3423600723,
+          1
+        ]
+      ],
+      "evaluation_id": "redacted-evaluation_id-7"
+    },
+    "guild_scheduled_events": [],
+    "id": 1000000000000000005,
+    "joined_at": "2020-01-01T00:00:08.000000+00:00",
+    "large": false,
+    "lazy": true,
+    "member_count": 1,
+    "members": [
+      {
+        "avatar": null,
+        "banner": null,
+        "communication_disabled_until": null,
+        "deaf": false,
+        "flags": 0,
+        "joined_at": "2020-01-01T00:00:09.000000+00:00",
+        "mute": false,
+        "nick": null,
+        "pending": false,
+        "premium_since": null,
+        "roles": [],
+        "user": {
+          "avatar": "0000000000000000000000000000000a",
+          "avatar_decoration_data": {
+            "asset": "redacted-asset-11",
+            "expires_at": null,
+            "sku_id": 1000000000000000006
+          },
+          "bot": false,
+          "collectibles": {
+            "nameplate": {
+              "asset": "redacted-asset-12",
+              "expires_at": null,
+              "label": "redacted-label-13",
+              "palette": "redacted-palette-14",
+              "sku_id": 1000000000000000007
+            }
+          },
+          "discriminator": "redacted-discriminator-15",
+          "display_name": "Alex16",
+          "display_name_styles": {
+            "colors": [
+              5793266,
+              5793266
+            ],
+            "effect_id": 2,
+            "font_id": 15
+          },
+          "global_name": "Sam17",
+          "id": 1000000000000000008,
+          "primary_guild": {
+            "badge": "redacted-badge-18",
+            "identity_enabled": true,
+            "identity_guild_id": 1000000000000000009,
+            "tag": "Taylor19"
+          },
+          "public_flags": 0,
+          "username": "Riley20"
+        }
+      }
+    ],
+    "premium_subscription_count": 0,
+    "presences": [],
+    "properties": {
+      "owner_configured_content_level": 0,
+      "mfa_level": 0,
+      "rules_channel_id": null,
+      "latest_onboarding_question_id": null,
+      "profile": null,
+      "banner": null,
+      "theme": null,
+      "premium_progress_bar_enabled": false,
+      "id": 1000000000000000005,
+      "official_message_color": null,
+      "guild_space_settings": {
+        "enabled": true,
+        "publish_status": 0
+      },
+      "name": "redacted-name-21",
+      "afk_timeout": 300,
+      "icon": null,
+      "max_members": null,
+      "premium_tier": 0,
+      "system_channel_flags": 0,
+      "vanity_url_code": null,
+      "splash": null,
+      "safety_alerts_channel_id": null,
+      "nsfw_level": 0,
+      "preferred_locale": "redacted-preferred_locale-22",
+      "moderator_reporting": null,
+      "nsfw": false,
+      "max_video_channel_users": 25,
+      "public_updates_channel_id": null,
+      "default_message_notifications": 0,
+      "afk_channel_id": null,
+      "description": null,
+      "features": [],
+      "verification_role_id": null,
+      "home_header": null,
+      "game_application_ids": null,
+      "linked_game_organization": null,
+      "max_stage_video_channel_users": 50,
+      "verification_level": 0,
+      "system_channel_id": 1000000000000000003,
+      "premium_features": null,
+      "owner_id": 1000000000000000008,
+      "application_id": null,
+      "explicit_content_filter": 0,
+      "hub_type": null,
+      "incidents_data": null,
+      "premium_progress_bar_enabled_user_updated_at": null,
+      "discovery_splash": null
+    },
+    "roles": [
+      {
+        "color": 0,
+        "colors": {
+          "primary_color": 0,
+          "secondary_color": null,
+          "tertiary_color": null
+        },
+        "flags": 0,
+        "hoist": false,
+        "icon": null,
+        "id": 1000000000000000005,
+        "managed": false,
+        "mentionable": false,
+        "name": "redacted-name-23",
+        "permissions": "1000000000000010",
+        "position": 0,
+        "tags": {},
+        "unicode_emoji": null
+      }
+    ],
+    "stage_instances": [],
+    "stickers": [],
+    "threads": [],
+    "version": 1577836800000,
+    "voice_states": []
+  },
+  "op": 0,
+  "s": 3363,
+  "t": "GUILD_CREATE"
+}

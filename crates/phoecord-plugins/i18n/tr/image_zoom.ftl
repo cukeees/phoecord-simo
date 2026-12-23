@@ -1,0 +1,12 @@
+menu-zoom-image = Görseli yakınlaştır
+zoom-reset = Sıfırla
+zoom-close = Kapat
+zoom-level = Yakınlaştırma: %{ $percent }
+notice-no-image = Bu mesajda yakınlaştırılacak, boyutu bilinen bir görsel yok.
+setting-save-zoom-values = Yakınlaştırmayı ve mercek boyutunu sonraki görsel için koru (Discord yeniden başlayana kadar)
+setting-invert-scroll = Tekerleği ters çevir (yukarı kaydırmak yakınlaştırır)
+setting-nearest-neighbour = Mercekte keskin pikseller (yumuşatma yok)
+setting-square = Kare mercek
+setting-zoom = Mercek büyütmesi (1 ile 50 arası)
+setting-size = Piksel olarak mercek boyutu (50 ile 1000 arası)
+setting-zoom-speed = Tekerleğin bir kademesi ne kadar yakınlaştırsın (0.1 ile 5 arası)

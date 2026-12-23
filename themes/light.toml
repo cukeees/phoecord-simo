@@ -1,0 +1,64 @@
+# Built-in light theme (task 2.3.2, on real tokens since 2.3.1).
+#
+# Discord's published light surface colours.
+# The keys are Phoenix's own palette tokens (`crates/phoecord-loader/src/theme/tokens_data.txt`), so
+# they are read by the real client. On Phoenix Stable 2.0.101321 `background-base-lower` paints the
+# chat and the member list, and `background-base-lowest` the server rail, the channel list, the
+# title bar and the chat header (confirmed from a screenshot of the high-contrast theme); the chat
+# input, the selected row and the menus have their own tokens, set below (guessed, not checked
+# live yet; a wrong guess shows up as the wrong panel changing colour, never as a crash).
+
+name = "Discord Light"
+
+[colors]
+background-base-low = "#ffffff"
+background-base-lower = "#ffffff"
+background-base-lowest = "#f2f3f5"
+background-surface-high = "#ffffff"
+text-default = "#313338"
+text-muted = "#5c5e66"
+text-link = "#006ce7"
+background-brand = "#5865f2"
+status-online = "#23a55a"
+status-warning = "#f0b232"
+status-danger = "#f23f43"
+background-surface-higher = "#ffffff"
+background-surface-highest = "#ffffff"
+bg-surface-raised = "#ffffff"
+background-secondary-alt = "#f2f3f5"
+channel-background-default = "#f2f3f5"
+chat-background = "#ffffff"
+chat-background-default = "#ffffff"
+panel-bg = "#f2f3f5"
+app-frame-background = "#f2f3f5"
+modal-background = "#ffffff"
+modal-footer-background = "#f2f3f5"
+tab-bar-background = "#f2f3f5"
+card-background-default = "#f2f3f5"
+chat-input-background = "#ebedef"
+channeltextarea-background = "#ebedef"
+input-background-default = "#ebedef"
+interactive-background-hover = "#ebedef"
+interactive-background-selected = "#e0e1e5"
+# Names, headings, channels, icons, inputs and code: without these Discord's own colours stay
+# (not checked live yet).
+text-strong = "#060607"
+text-subtle = "#4e5058"
+chat-text-muted = "#5c5e66"
+channels-default = "#4e5058"
+redesign-channel-name-text = "#4e5058"
+interactive-text-default = "#4e5058"
+interactive-text-hover = "#060607"
+interactive-text-active = "#060607"
+interactive-icon-default = "#4e5058"
+interactive-icon-hover = "#060607"
+interactive-icon-active = "#060607"
+icon-default = "#4e5058"
+icon-strong = "#060607"
+icon-subtle = "#4e5058"
+channel-icon = "#4e5058"
+input-text-default = "#313338"
+input-placeholder-text-default = "#5c5e66"
+channel-text-area-placeholder = "#5c5e66"
+text-code = "#313338"
+background-code = "#f2f3f5"

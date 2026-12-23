@@ -1,0 +1,12 @@
+menu-zoom-image = Увеличить изображение
+zoom-reset = Сбросить
+zoom-close = Закрыть
+zoom-level = Масштаб: { $percent }%
+notice-no-image = В этом сообщении нет изображения известного размера для увеличения.
+setting-save-zoom-values = Сохранять масштаб и размер лупы для следующего изображения (до перезапуска Discord)
+setting-invert-scroll = Инвертировать колесо (колесо вверх приближает)
+setting-nearest-neighbour = Чёткие пиксели в лупе (без сглаживания)
+setting-square = Квадратная лупа
+setting-zoom = Увеличение лупы (от 1 до 50)
+setting-size = Размер лупы в пикселях (от 50 до 1000)
+setting-zoom-speed = Шаг масштаба на одно деление колеса (от 0,1 до 5)

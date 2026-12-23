@@ -1,0 +1,52 @@
+# Element paths recorded on Discord Phoenix Stable 2.0.101652 on Windows (phoecord theme
+# elements dump, 2026-12-18) that themes/system24.toml's selectors match; see
+# theme/system24_elements.rs.
+page-language > root
+page-language > root > workspace > app-body > chat-pane > chat-messages-document > chat-messages-section > chat-messages > chat-rows > chat-item
+page-language > root > workspace > app-body > chat-pane > div
+page-language > root > workspace > app-body > chat-pane > div > div > new-messages-bar-controls
+page-language > root > workspace > app-body > chat-pane > div > div:nth-child(1)
+page-language > root > workspace > app-body > div
+page-language > root > workspace > app-body > div > channel-header
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(2)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > div:nth-child(3)
+page-language > root > workspace > app-body > div > chat-pane > div:nth-child(3) > composer-area > div > mana_gpui::components::motion::effects::ColorLayer > div
+page-language > root > workspace > app-body > div > div > friends-main
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(3)
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(3) > friends-active-now
+page-language > root > workspace > app-body > div > div > friends-main > div:nth-child(3) > friends-tab-panel
+page-language > root > workspace > app-body > div > div > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > div > member-list-aside
+page-language > root > workspace > app-body > div > div:nth-child(1) > div:nth-child(2) > div > div:nth-child(1) > side-panel-dm-profile
+page-language > root > workspace > app-body > div > dm-profile-aside
+page-language > root > workspace > app-body > div > rail-nav
+page-language > root > workspace > app-body > div > rail-nav > div > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > rail-nav > div:nth-child(3)
+page-language > root > workspace > app-body > div > rail-nav > div:nth-child(4)
+page-language > root > workspace > app-body > div > rail-nav > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > rail-nav > rail
+page-language > root > workspace > app-body > div > sidebar-nav
+page-language > root > workspace > app-body > div > sidebar-nav > channels
+page-language > root > workspace > app-body > div > sidebar-nav > channels > channel-list-drop
+page-language > root > workspace > app-body > div > sidebar-nav > channels > dm-list-box
+page-language > root > workspace > app-body > div > sidebar-nav > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > div > user-panels-host > user-panels
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > account-row
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > div
+page-language > root > workspace > app-body > div > user-panels-host > user-panels > mana_gpui::gradient_theme::SurfaceFill > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > guild
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > div:nth-child(1) > home
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > folder
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > rail-add
+page-language > root > workspace > app-body > rail-nav > rail > rail-list > div > div:nth-child(1) > rail-discover
+page-language > root > workspace > app-body > sidebar-nav > div > div
+page-language > root > workspace > app-body > sidebar-nav > div > div > guild-header-row > mana_gpui::components::clickable::Clickable > guild-header > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > mana_gpui::components::text::Text > mana-text
+page-language > root > workspace > app-body > sidebar-nav > div > guild-header-row
+page-language > root > workspace > app-body > sidebar-nav > div > guild-header-row > mana_gpui::components::clickable::Clickable > guild-header > div:nth-child(3)
+page-language > root > workspace > app-title > div > title-bar
+page-language > root > workspace > div

@@ -1,0 +1,21 @@
+# A guest written with the SDK the way an author would (tests/sdk_guest.rs builds it).
+# Not a workspace member: it has its own workspace root and lockfile.
+[package]
+name = "phoecord-sdk-guest"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+phoecord = { package = "phoecord-plugin-sdk", path = "../../../phoecord-plugin-sdk" }
+# For the one test that real randomness stays refused.
+wasip2 = "1.0.4"
+
+[workspace]
+
+[profile.release]
+opt-level = 1

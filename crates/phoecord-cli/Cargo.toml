@@ -1,0 +1,60 @@
+[package]
+name = "phoecord-cli"
+description = "PhoeCord command line: phoecord run / launch / setup / plugins"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[build-dependencies]
+winresource.workspace = true
+
+[dependencies]
+phoecord-catalog = { path = "../phoecord-catalog" }
+phoecord-core.workspace = true
+phoecord-i18n = { path = "../phoecord-i18n" }
+phoecord-proxy.workspace = true
+phoecord-transport.workspace = true
+phoecord-plugin-runtime.workspace = true
+phoecord-plugins.workspace = true
+serde_json.workspace = true
+phoecord-installer = { path = "../phoecord-installer" }
+# The launcher-injection module (2.1.7) and what menu entries do outside the client; without the DLL
+# itself.
+phoecord-loader = { path = "../phoecord-loader", default-features = false, features = ["player"] }
+# The structural locators, reading exes from disk (`phoecord sigs`, 2.4.22).
+phoecord-sigs = { path = "../phoecord-sigs", features = ["file"] }
+# AppIcon: the client's own icon, recoloured.
+image.workspace = true
+anyhow.workspace = true
+dirs.workspace = true
+clap = { version = "4", features = ["derive"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+http-body-util = "0.1"
+# PE parsing for `phoecord dev inspect-pe`; already in the tree through wasmtime.
+object = { version = "0.41", default-features = false, features = ["read_core", "pe", "std"] }
+hyper = { version = "1", features = ["client", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+rustls.workspace = true
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12", "logging"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["connect", "handshake"] }
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_System_Console", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"] }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["test-util"] }
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "phoecord"
+path = "src/main.rs"

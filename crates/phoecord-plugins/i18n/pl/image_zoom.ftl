@@ -1,0 +1,12 @@
+menu-zoom-image = Powiększ obraz
+zoom-reset = Resetuj
+zoom-close = Zamknij
+zoom-level = Powiększenie: { $percent }%
+notice-no-image = Ta wiadomość nie ma obrazu o znanym rozmiarze do powiększenia.
+setting-save-zoom-values = Zachowaj powiększenie i rozmiar lupy dla następnego obrazu (do ponownego uruchomienia Discorda)
+setting-invert-scroll = Odwróć kółko (kółko w górę przybliża)
+setting-nearest-neighbour = Ostre piksele w lupie (bez wygładzania)
+setting-square = Kwadratowa lupa
+setting-zoom = Powiększenie lupy (od 1 do 50)
+setting-size = Rozmiar lupy w pikselach (od 50 do 1000)
+setting-zoom-speed = Jak mocno przybliża jeden ząbek kółka (od 0,1 do 5)

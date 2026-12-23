@@ -1,0 +1,61 @@
+[package]
+name = "phoecord-proxy"
+description = "PhoeCord network layer: local MITM proxy, gateway codecs, local CA"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+phoecord-bypass.workspace = true
+phoecord-core.workspace = true
+phoecord-i18n = { path = "../phoecord-i18n" }
+# The IPC protocol and the pipe server; without the DLL itself.
+phoecord-loader = { path = "../phoecord-loader", default-features = false }
+phoecord-plugin-runtime.workspace = true
+phoecord-plugins.workspace = true
+phoecord-transport.workspace = true
+anyhow.workspace = true
+dirs.workspace = true
+flate2.workspace = true
+rcgen.workspace = true
+ring = "0.17"
+rustls.workspace = true
+time.workspace = true
+zstd.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+http-body-util = "0.1"
+hyper = { version = "1", features = ["server", "client", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+notify-rust = "4"
+serde = { workspace = true }
+# A TTL and an urgent byte on one connection (`bypass::conn`).
+socket2 = "0.6"
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12", "logging"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["connect", "handshake"] }
+toml = "1"
+webpki-roots = "1"
+
+[target.'cfg(windows)'.dependencies]
+# What Spotify's app plays (`media`); the version `notify-rust` brings.
+windows = { version = "0.61", features = ["Foundation_Collections", "Media_Control"] }
+# Which client a connection comes from (`peer`); the bypass's network, processes and service.
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinSock", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Pipes", "Win32_System_Registry", "Win32_System_Services"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+criterion = { version = "0.8", default-features = false }
+tokio = { version = "1", features = ["test-util"] }
+
+[[bench]]
+name = "chain"
+harness = false

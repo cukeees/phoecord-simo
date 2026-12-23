@@ -1,0 +1,25 @@
+# VoiceChannelLog: settings, the channel menu entry, its window and lines.
+setting-voice-log-join-leave = Registrar entradas, salidas y cambios de canal
+setting-voice-log-mute-deafen = Registrar silencios y ensordecimientos del servidor
+setting-voice-log-video = Registrar cámaras encendidas o apagadas
+setting-voice-log-stream = Registrar transmisiones iniciadas o terminadas
+setting-voice-log-ignore-blocked = Omitir a quienes bloqueaste
+setting-voice-log-keep = Guardar el registro en el disco tras reiniciar
+menu-voice-channel-log = Ver registro del canal de voz
+voice_channel_log-title = Registro de voz: { $channel }
+voice_channel_log-empty = Nada todavía. Los cambios se anotan desde ahora.
+voice_channel_log-clear = Borrar registro
+voice_channel_log-refresh = Actualizar
+voice_channel_log-close = Cerrar
+voice_channel_log-join = { $user } entró
+voice_channel_log-leave = { $user } salió
+voice_channel_log-to = { $user } se movió a { $channel }
+voice_channel_log-from = { $user } vino aquí desde { $channel }
+voice_channel_log-mute = { $user } fue silenciado por el servidor
+voice_channel_log-unmute = { $user } ya no está silenciado por el servidor
+voice_channel_log-deafen = { $user } fue ensordecido por el servidor
+voice_channel_log-undeafen = { $user } ya no está ensordecido por el servidor
+voice_channel_log-video-on = { $user } encendió la cámara
+voice_channel_log-video-off = { $user } apagó la cámara
+voice_channel_log-stream-on = { $user } empezó a transmitir
+voice_channel_log-stream-off = { $user } dejó de transmitir

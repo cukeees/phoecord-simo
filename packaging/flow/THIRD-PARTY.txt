@@ -1,0 +1,38 @@
+PhoeCord Flow: what is in this folder and where it comes from
+=============================================================
+
+phoecord-flow.exe    PhoeCord's own service. GPL-3.0-or-later (licenses/PhoeCord-GPL-3.0.txt).
+                     Source: https://github.com/nanda070/phoecord (crates/phoecord-flow).
+
+winws2.exe, zapret-lib.lua, zapret-antidpi.lua
+                     zapret2 v1.0.9 by bol-van. MIT (licenses/zapret2-MIT.txt).
+                     Source: https://github.com/bol-van/zapret2/tree/v1.0.9
+                     winws2.exe has LuaJIT (licenses/luajit-MIT.txt) and zlib (licenses/zlib.txt)
+                     built in.
+
+*.bin, and the strategies the service knows
+                     zapret-discord-youtube by Flowseal, cut down to Discord by PhoeCord.
+                     MIT (licenses/flowseal-MIT.txt).
+                     Source: https://github.com/Flowseal/zapret-discord-youtube
+                     The strategies TR1, TR3 and TR4 are from SplitWire-Turkey by Çağrı Taşkın (MIT,
+                     licenses/splitwire-turkey-MIT.txt), TR2 from zapret-turkey-configs by erdometo
+                     (MIT, licenses/zapret-turkey-configs-MIT.txt).
+
+WinDivert.dll, WinDivert64.sys
+                     WinDivert 2.2.2 by basil00, unmodified, from the author's release
+                     WinDivert-2.2.2-A.zip. LGPL-3.0 or GPL-2.0, your choice
+                     (licenses/WinDivert-LGPL-3.0-or-GPL-2.0.txt).
+                     Source: https://github.com/basil00/WinDivert/archive/refs/tags/v2.2.2.zip
+
+cygwin1.dll          The Cygwin DLL 3.4.10, unmodified. LGPL-3.0-or-later with a linking exception
+                     (licenses/cygwin-LGPL-3.0.txt; the GPL-3.0 it refers to is in
+                     licenses/PhoeCord-GPL-3.0.txt).
+                     Source: https://github.com/cygwin/cygwin/tree/cygwin-3.4.10
+
+filter.txt, hosts.txt
+                     Made by PhoeCord (scripts/gen_flow.py).
+
+The LGPL libraries are separate files that winws2.exe loads. The service starts winws2.exe only
+with the files of this package (it checks their hashes, since it runs them as SYSTEM). To run
+winws2.exe with your own build of a library, copy this folder and start winws2.exe yourself, or
+build the service from its source with your file's hash in packaging/flow/flow.json.

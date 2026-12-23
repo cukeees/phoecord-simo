@@ -1,0 +1,16 @@
+/target/
+*.pdb
+
+# Never commit: local CA, tokens, traffic dumps, client binaries
+ca.key
+ca.pem
+*.pcap
+*.har
+.env
+dumps/
+local_dumps/
+
+# Website build output and dependencies (site/)
+site/node_modules/
+site/.astro/
+site/dist/

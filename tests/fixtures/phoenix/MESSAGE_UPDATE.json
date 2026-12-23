@@ -1,0 +1,80 @@
+{
+  "t": "MESSAGE_UPDATE",
+  "s": 51,
+  "op": 0,
+  "d": {
+    "webhook_id": "1000000000000000021",
+    "type": 0,
+    "tts": false,
+    "timestamp": "2020-01-01T00:00:40.000000+00:00",
+    "pinned": false,
+    "mentions": [],
+    "mention_roles": [],
+    "mention_everyone": false,
+    "id": "1000000000000000022",
+    "flags": 0,
+    "embeds": [
+      {
+        "url": "https://example.invalid/url/41",
+        "type": "rich",
+        "title": "redacted-title-42",
+        "thumbnail": {
+          "width": 256,
+          "url": "https://example.invalid/url/43",
+          "proxy_url": "https://example.invalid/proxy_url/44",
+          "placeholder_version": 1,
+          "placeholder": "redacted-placeholder-45",
+          "height": 256,
+          "flags": 0,
+          "content_type": "redacted-content_type-46"
+        },
+        "image": {
+          "width": 1920,
+          "url": "https://example.invalid/url/47",
+          "proxy_url": "https://example.invalid/proxy_url/48",
+          "placeholder_version": 1,
+          "placeholder": "redacted-placeholder-49",
+          "height": 622,
+          "flags": 0,
+          "content_type": "redacted-content_type-50"
+        },
+        "id": "1000000000000000023",
+        "description": "lorem ipsum fixture text 51",
+        "color": 5793266,
+        "author": {
+          "name": "redacted-name-52"
+        }
+      },
+      {
+        "url": "https://example.invalid/url/53",
+        "type": "rich",
+        "title": "redacted-title-54",
+        "id": "1000000000000000024",
+        "footer": {
+          "text": "redacted-text-55"
+        },
+        "description": "lorem ipsum fixture text 56",
+        "color": 5793266,
+        "author": {
+          "name": "redacted-name-57"
+        }
+      }
+    ],
+    "edited_timestamp": null,
+    "content": "lorem ipsum fixture text 58",
+    "components": [],
+    "channel_type": 0,
+    "channel_id": "1000000000000000025",
+    "author": {
+      "username": "Taylor59",
+      "id": "1000000000000000021",
+      "global_name": null,
+      "discriminator": "redacted-discriminator-60",
+      "bot": true,
+      "avatar": "0000000000000000000000000000003d"
+    },
+    "attachments": [],
+    "application_id": "100000000000000026",
+    "guild_id": "1000000000000000027"
+  }
+}

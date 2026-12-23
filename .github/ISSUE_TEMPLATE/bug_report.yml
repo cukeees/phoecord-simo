@@ -1,0 +1,81 @@
+name: Bug
+description: Something does not work as expected
+title: "fix: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A leak of personal data or secrets, or a vulnerability? **Do not open an issue**: DM `nandak070` on Discord (user ID 1219803151180370021), see [SECURITY.md](https://github.com/Nanda070/phoecord/blob/main/SECURITY.md).
+        Never paste Discord tokens, `ca.key` or private messages into logs.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. phoecord launch\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Layer
+      options:
+        - Network (proxy, REST, Gateway)
+        - UI (loader, themes, hooks)
+        - Plugin
+        - Installer / CLI
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin
+      description: The plugin id, if the bug is in one (`phoecord plugins`).
+      placeholder: message_logger
+  - type: input
+    id: version
+    attributes:
+      label: PhoeCord version
+      description: "`phoecord --version` or a commit."
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Discord client
+      options:
+        - Stable
+        - PTB
+        - Canary
+        - Phoenix Canary
+        - Other (say below)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 11 24H2 / Ubuntu 24.04 / macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: App language
+      options:
+        - English
+        - Russian
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Run with `PHOECORD_LOG=phoecord=debug`. Remove tokens and personal data."
+      render: text

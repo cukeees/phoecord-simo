@@ -1,0 +1,58 @@
+[package]
+name = "phoecord-installer"
+description = "PhoeCord installer: finds the client, trusts the CA, installs the loader"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+phoecord-core.workspace = true
+# The flow service (docs/BYPASS.md): its package check and its elevated step.
+phoecord-bypass.workspace = true
+phoecord-flow.workspace = true
+# Signature files only (2.2.10); without the DLL itself.
+phoecord-loader = { path = "../phoecord-loader", default-features = false }
+phoecord-proxy.workspace = true
+anyhow.workspace = true
+regex.workspace = true
+time.workspace = true
+dirs.workspace = true
+semver = "1"
+serde.workspace = true
+serde_json.workspace = true
+# `[update] auto` lives in the config's extra keys (a `toml::Table`).
+toml = "1"
+tracing.workspace = true
+# Automatic updates from GitHub Releases (2.4.5): the same client and TLS as the plugin catalog.
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+minisign-verify = "0.3"
+# The supported Discord build (2.4.22): Discord's `full.distro` is a brotli-compressed tar, checked
+# by its SHA-256 while it downloads. Decompression and reading only.
+brotli-decompressor = "6"
+sha2 = "0.11"
+tar = { version = "0.4", default-features = false }
+# The "Collect logs" zip.
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+# The lock around an update being installed (`apply_lock`): `flock`.
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs"] }
+
+# The "Flow" workflow installs a package it signed itself; never in a release.
+[features]
+flow-test-key = ["phoecord-flow/test-key"]
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# Builds small `full.distro` packages for the unpack tests.
+brotli = "9"
+base64 = "0.23"
+blake2 = "0.11"
+ed25519-dalek = "3"
+tempfile = "3"

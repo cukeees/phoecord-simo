@@ -1,0 +1,226 @@
+# ClearVision (built-in theme): a picture behind the whole client, see-through panels over it, a
+# blue accent.
+#
+# ClearVision v7 by the ClearVision Team (Apache License 2.0),
+# https://github.com/ClearVision/ClearVision-v7, commit d64ed981ad133cd9fce606b32d835d6cffdcf57e
+# (7.0.1). The licence is LICENSES/Apache-2.0-clearvision.txt. This file is a port of its default
+# settings (ClearVision-v7-Vencord.css) and its main.css (src/theme), written by hand: what is the
+# same and what differs is docs/themes/clearvision.md.
+#
+# The background picture is ClearVision's own default, "Sapphire": art by Kuldar Leement
+# ("Stellar collision", https://www.deviantart.com/kuldarleement/art/Stellar-collision-397866757),
+# loaded from ClearVision's site as ClearVision itself does. PhoeCord does not ship the picture.
+# Put any https link or a picture file here (next to the theme file, or an absolute path) to use
+# your own; delete [background] for none (the panels then sit on Phoenix's window colour).
+#
+# Needs Discord's Dark appearance (Settings > Appearance): ClearVision's "Ash" shading is ported;
+# a Nitro colour theme paints its own backgrounds over any PhoeCord palette.
+
+name = "ClearVision"
+
+[background]
+image = "https://clearvision.github.io/images/sapphire.jpg"
+
+[colors]
+# ClearVision's settings (:root of ClearVision-v7-Vencord.css), default values:
+#   --main-color #2780e6, --hover-color #1e63b3, --success-color #43b581, --danger-color #982929,
+#   --online-color #43b581, --idle-color #faa61a, --dnd-color #982929, --offline-color #808080;
+# Ash (.theme-dark): --normal-text #d8d8db, --muted-text #aeaeb4, --popout-shading
+#   rgba(0, 0, 0, 0.6), --modal-shading rgba(0, 0, 0, 0.4), --card-shading rgba(0, 0, 0, 0.2),
+#   --input-shading rgba(255, 255, 255, 0.05).
+
+# The surfaces Phoenix fills the window with are see-through, so the picture shows; each panel's
+# own shading is an element rule below (ClearVision shades each panel, not Discord's variables).
+app-frame-background = "#00000000"
+app-frame-border = "#00000000"
+background-base-low = "#00000000"
+background-base-lower = "#00000000"
+background-base-lowest = "#00000000"
+background-secondary-alt = "#00000000"
+chat-background = "#00000000"
+chat-background-default = "#00000000"
+home-background = "#00000000"
+panel-bg = "#00000000"
+
+# Popouts, menus and cards (--popout-shading, --card-shading), modals (--modal-shading).
+background-surface-high = "rgba(0, 0, 0, 0.6)"
+background-surface-higher = "rgba(0, 0, 0, 0.6)"
+background-surface-highest = "rgba(0, 0, 0, 0.6)"
+bg-surface-raised = "rgba(0, 0, 0, 0.6)"
+card-background-default = "rgba(0, 0, 0, 0.2)"
+card-secondary-bg = "rgba(0, 0, 0, 0.2)"
+modal-background = "rgba(0, 0, 0, 0.4)"
+modal-footer-background = "rgba(0, 0, 0, 0.4)"
+
+# Inputs (--input-shading; their border is the same colour at 0.1).
+channeltextarea-background = "rgba(255, 255, 255, 0.05)"
+chat-input-background = "rgba(255, 255, 255, 0.05)"
+input-background-default = "rgba(255, 255, 255, 0.05)"
+input-border-default = "rgba(255, 255, 255, 0.1)"
+input-border-hover = "rgba(255, 255, 255, 0.1)"
+input-border-active = "#2780e6"
+
+# Text (--text-default, --text-muted, --text-link, --text-brand, feedback colours). ClearVision
+# leaves the strong and subtle texts, the interactive texts and the icons to Discord's Dark; they
+# are written here in its light colours too, so no text is left dark on the shading (user
+# settings' titles and labels were dark grey on the settings layer).
+text-default = "#d8d8db"
+text-muted = "#aeaeb4"
+text-strong = "#fbfbfb"
+text-subtle = "#aeaeb4"
+channels-default = "#aeaeb4"
+interactive-text-default = "#aeaeb4"
+interactive-text-hover = "#d8d8db"
+interactive-text-active = "#fbfbfb"
+interactive-icon-default = "#aeaeb4"
+interactive-icon-hover = "#d8d8db"
+interactive-icon-active = "#fbfbfb"
+interactive-muted = "#75757e"
+icon-default = "#aeaeb4"
+icon-strong = "#fbfbfb"
+icon-subtle = "#aeaeb4"
+icon-muted = "#75757e"
+text-link = "#2780e6"
+text-brand = "#2780e6"
+text-feedback-critical = "#982929"
+text-feedback-positive = "#43b581"
+
+# The accent: buttons (.lookFilled colorBrand: --main-color, :hover --hover-color), the
+# selected channel (--channel-selected-bg), badges (.numberBadge, --badge-primary-*), focus
+# (--focus-color), switches and boxes, the speaking ring (--status-speaking), mentioned and
+# replied-to messages (--background-mentioned: the accent at 0.1).
+background-brand = "#2780e6"
+control-brand-foreground = "#2780e6"
+control-brand-foreground-new = "#2780e6"
+control-primary-background-default = "#2780e6"
+control-primary-background-hover = "#1e63b3"
+control-primary-background-active = "#1e63b3"
+control-primary-border-default = "#2780e6"
+control-primary-border-hover = "#1e63b3"
+control-primary-border-active = "#1e63b3"
+interactive-background-selected = "#2780e6"
+badge-notification-background = "#2780e6"
+badge-primary-background = "#2780e6"
+badge-primary-border = "#2780e6"
+border-focus = "#2780e6"
+checkbox-background-selected-default = "#2780e6"
+checkbox-background-selected-hover = "#1e63b3"
+radio-background-selected-default = "#2780e6"
+radio-background-selected-hover = "#1e63b3"
+switch-background-selected-default = "#2780e6"
+switch-background-selected-hover = "#1e63b3"
+status-speaking = "#2780e6"
+icon-voice-speaking = "#2780e6"
+message-mentioned-background-default = "rgba(39, 128, 230, 0.1)"
+message-mentioned-background-hover = "rgba(30, 99, 179, 0.1)"
+
+# Statuses and danger (--online-color, --idle-color, --dnd-color, --offline-color,
+# --danger-color).
+status-online = "#43b581"
+status-positive = "#43b581"
+status-danger = "#982929"
+text-status-online = "#43b581"
+text-status-idle = "#faa61a"
+text-status-dnd = "#982929"
+text-status-offline = "#808080"
+icon-status-online = "#43b581"
+icon-status-idle = "#faa61a"
+icon-status-dnd = "#982929"
+icon-status-offline = "#808080"
+control-critical-primary-background-default = "#982929"
+control-critical-primary-background-hover = "rgba(152, 41, 41, 0.8)"
+control-critical-primary-background-active = "rgba(152, 41, 41, 0.8)"
+
+[elements]
+# ClearVision's panels, as element rules (docs/element-rules.md). Selectors name element IDs
+# recorded on Stable 2.0.101652 and 2.0.101321 (crates/phoecord-loader/src/theme/clearvision/
+# element-paths.txt) and 2.0.101989 (theme/builtin_101989/element-paths.txt); tests hold the
+# selectors to them.
+#
+# ClearVision's shading (Ash): the whole app is --background-shading, rgba(0, 0, 0, 0.4); every
+# panel is its colour with the alpha --background-shading-percent (100%) times the panel's own
+# factor (`hsl(from var(--hsl-background-shading) h s l / calc(... * 0.4))` replaces the alpha,
+# it does not scale it), over the picture:
+#   the whole app (.appContainer)                        rgba(0, 0, 0, 0.4)
+#   the app's inside (.appInner)                         0.1
+#   channel list, DM list (.sidebar container)           0.2
+#   member list, DM profile (.members, profile sidebar)  0.3
+#   chat, friends (.chatContent, .peopleColumn)          0.4
+#   channel header, account panel (.themed, .panels)     0.5
+#   user settings: sidebar 0.3, content 0.4
+# Server list: no shading (.guilds wrapper: transparent).
+css = '''
+:root {
+    --main-color: #2780e6;
+    --hover-color: #1e63b3;
+    --app-shading: rgba(0, 0, 0, 0.4);
+    --inner-shading: rgba(0, 0, 0, 0.1);
+    --sidebar-shading: rgba(0, 0, 0, 0.2);
+    --members-shading: rgba(0, 0, 0, 0.3);
+    --chat-shading: rgba(0, 0, 0, 0.4);
+    --header-shading: rgba(0, 0, 0, 0.5);
+    --card-shading: rgba(0, 0, 0, 0.2);
+    --input-shading: rgba(255, 255, 255, 0.05);
+    --input-border: rgba(255, 255, 255, 0.1);
+}
+
+/* The whole window (the title bar included) over the picture, and the app's inside. */
+#workspace { background: var(--app-shading); }
+#app-body { background: var(--inner-shading); }
+
+/* The containers between the panels lose any background of their own, and Phoenix's frame
+   around the column right of the server list (a line with a rounded corner, drawn by its surface
+   fill) is hidden: ClearVision's list has no border. */
+#app-body > div:not([id]),
+#app-body > div:not([id]) > div:not([id]),
+#app-body > div:not([id]) > div:not([id]) > div:not([id]) { background-tint: #00000000; border-width: 0; }
+#app-body > div:not([id]) > div:not([id]) > SurfaceFill > div { display: none; }
+
+/* Server list: no panel of its own (the picture under the app's shading), no separator line.
+   Its containers' own backgrounds are cleared outright (`background`, not a tint, which leaves a
+   fill that is no solid colour): on Windows (Stable 2.0.101989) a grey strip showed at the
+   window's left edge by the rail. */
+#rail-nav, #rail, #rail-list { background: #00000000; border-width: 0; }
+#rail-nav > div:not([id]) { background: #00000000; border-width: 0; }
+#rail-nav > SurfaceFill > div, #rail-nav > div:not([id]) > SurfaceFill > div { display: none; }
+/* The DMs button on --card-shading, --hover-color under the pointer (.homeWrapper). */
+#home-face { background: var(--card-shading); }
+#home-face:hover { background: var(--hover-color); }
+
+/* Channel list and DM list (.sidebar container, .privateChannels): 0.2, the top-left corner
+   rounded 10px (.sidebarList), no border. Phoenix's own fill and frame for the list hidden. */
+#sidebar-nav { background: var(--sidebar-shading); border-width: 0; border-top-left-radius: 10px; }
+#sidebar-nav > SurfaceFill > div { display: none; }
+#sidebar-nav #channels, #channel-list-box, #dm-list-box, #dm-list, #guild-header-row, #dm-header { background-tint: #00000000; }
+
+/* Account panel (.panels): 0.5, no border. */
+#user-panels { background: var(--header-shading); border-width: 0; }
+#user-panels > SurfaceFill > div { display: none; }
+
+/* Channel header (.themed): 0.5, no border. */
+/* 2.0.101989 draws the Friends header as #friends-main's own child. */
+#channel-header, #friends-header, #friends-main > #el { background: var(--header-shading); border-width: 0; }
+
+/* Chat (.chatContent): 0.4. */
+#chat-pane { background: var(--chat-shading); border-width: 0; }
+#chat-messages-document, #chat-messages-section, #chat-messages { background-tint: #00000000; }
+
+/* Chat bar (.channelTextArea): --input-shading with a 2px ring of the same at 0.1. */
+/* Not the third child, the empty slot of the typing row. */
+#composer-area > div:not([id]):not(:nth-child(3)) { border: 2px solid var(--input-border); border-radius: 8px; }
+
+/* Member list (.members) and the DM profile (.user-profile-sidebar): 0.3. */
+#member-list-aside, #dm-profile-aside { background: var(--members-shading); border-width: 0; }
+#member-list { background-tint: #00000000; }
+
+/* Friends (.peopleColumn 0.4, the active now column 0.3). */
+#friends-main { background-tint: #00000000; }
+#friends-tab-panel { background: var(--chat-shading); }
+#friends-active-now { background: var(--members-shading); }
+
+/* User settings: the window under them is not known to be hidden while they are open, so the
+   layer gets a solid colour near the picture's under ClearVision's shading, and the sidebar
+   ClearVision's 0.3 (.sidebarContainer). Their text is the [colors] text tokens. */
+#layer-trap-user-settings { background: #0b111a; }
+#user-settings-sidebar { background: var(--members-shading); }
+'''

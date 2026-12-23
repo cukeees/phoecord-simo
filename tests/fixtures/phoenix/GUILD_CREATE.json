@@ -1,0 +1,224 @@
+{
+  "t": "GUILD_CREATE",
+  "s": 3517,
+  "op": 0,
+  "d": {
+    "voice_states": [],
+    "version": 1577836800000,
+    "threads": [],
+    "stickers": [],
+    "stage_instances": [],
+    "roles": [
+      {
+        "unicode_emoji": null,
+        "tags": {},
+        "position": 0,
+        "permissions": "1000000000000001",
+        "name": "redacted-name-1",
+        "mentionable": false,
+        "managed": false,
+        "id": "1000000000000000002",
+        "icon": null,
+        "hoist": false,
+        "flags": 0,
+        "colors": {
+          "tertiary_color": null,
+          "secondary_color": null,
+          "primary_color": 0
+        },
+        "color": 0
+      }
+    ],
+    "properties": {
+      "owner_configured_content_level": 0,
+      "premium_progress_bar_enabled_user_updated_at": null,
+      "icon": null,
+      "theme": null,
+      "rules_channel_id": null,
+      "profile": null,
+      "discovery_splash": null,
+      "features": [],
+      "application_id": null,
+      "max_stage_video_channel_users": 50,
+      "incidents_data": null,
+      "max_video_channel_users": 25,
+      "banner": null,
+      "id": "1000000000000000002",
+      "nsfw": false,
+      "name": "redacted-name-2",
+      "premium_progress_bar_enabled": false,
+      "home_header": null,
+      "splash": null,
+      "nsfw_level": 0,
+      "guild_space_settings": {
+        "publish_status": 0,
+        "enabled": true
+      },
+      "safety_alerts_channel_id": null,
+      "mfa_level": 0,
+      "verification_level": 0,
+      "vanity_url_code": null,
+      "preferred_locale": "redacted-preferred_locale-3",
+      "explicit_content_filter": 0,
+      "official_message_color": null,
+      "public_updates_channel_id": null,
+      "afk_channel_id": null,
+      "description": null,
+      "latest_onboarding_question_id": null,
+      "premium_features": null,
+      "default_message_notifications": 0,
+      "premium_tier": 0,
+      "max_members": null,
+      "system_channel_id": "1000000000000000003",
+      "owner_id": "1000000000000000004",
+      "afk_timeout": 300,
+      "moderator_reporting": null,
+      "verification_role_id": null,
+      "system_channel_flags": 0,
+      "hub_type": null,
+      "linked_game_organization": null,
+      "game_application_ids": null
+    },
+    "presences": [],
+    "premium_subscription_count": 0,
+    "members": [
+      {
+        "user": {
+          "username": "Riley4",
+          "public_flags": 0,
+          "primary_guild": {
+            "tag": "Morgan5",
+            "identity_guild_id": "1000000000000000005",
+            "identity_enabled": true,
+            "badge": "redacted-badge-6"
+          },
+          "id": "1000000000000000004",
+          "global_name": "Drew7",
+          "display_name_styles": {
+            "font_id": 15,
+            "effect_id": 2,
+            "colors": [
+              5793266,
+              5793266
+            ]
+          },
+          "display_name": "Alex8",
+          "discriminator": "redacted-discriminator-9",
+          "collectibles": {
+            "nameplate": {
+              "sku_id": "1000000000000000006",
+              "palette": "redacted-palette-10",
+              "label": "redacted-label-11",
+              "expires_at": null,
+              "asset": "redacted-asset-12"
+            }
+          },
+          "bot": false,
+          "avatar_decoration_data": {
+            "sku_id": "1000000000000000007",
+            "expires_at": null,
+            "asset": "redacted-asset-13"
+          },
+          "avatar": "0000000000000000000000000000000e"
+        },
+        "roles": [],
+        "premium_since": null,
+        "pending": false,
+        "nick": null,
+        "mute": false,
+        "joined_at": "2020-01-01T00:00:15.000000+00:00",
+        "flags": 0,
+        "deaf": false,
+        "communication_disabled_until": null,
+        "banner": null,
+        "avatar": null
+      }
+    ],
+    "member_count": 1,
+    "lazy": true,
+    "large": false,
+    "joined_at": "2020-01-01T00:00:16.000000+00:00",
+    "id": "1000000000000000002",
+    "guild_scheduled_events": [],
+    "experiments": {
+      "evaluation_id": "redacted-evaluation_id-17",
+      "assignments": [
+        [
+          1658838297,
+          0
+        ],
+        [
+          3423600723,
+          1
+        ]
+      ]
+    },
+    "emojis": [],
+    "embedded_activities": [],
+    "data_mode": "full",
+    "channels": [
+      {
+        "type": 4,
+        "position": 0,
+        "permission_overwrites": [],
+        "parent_id": null,
+        "name": "redacted-name-18",
+        "id": "1000000000000000008",
+        "flags": 0
+      },
+      {
+        "type": 4,
+        "position": 0,
+        "permission_overwrites": [],
+        "parent_id": null,
+        "name": "redacted-name-19",
+        "id": "1000000000000000009",
+        "flags": 0
+      },
+      {
+        "type": 0,
+        "topic": null,
+        "theme_color": null,
+        "rate_limit_per_user": 0,
+        "position": 0,
+        "permission_overwrites": [],
+        "parent_id": "1000000000000000008",
+        "nsfw": false,
+        "name": "redacted-name-20",
+        "last_message_id": null,
+        "id": "1000000000000000003",
+        "icon_emoji": {
+          "name": "redacted-name-21",
+          "id": null
+        },
+        "flags": 0
+      },
+      {
+        "voice_hangout": null,
+        "voice_background_display": null,
+        "user_limit": 0,
+        "type": 2,
+        "theme_color": null,
+        "rtc_region": null,
+        "rate_limit_per_user": 0,
+        "position": 0,
+        "permission_overwrites": [],
+        "parent_id": "1000000000000000009",
+        "nsfw": false,
+        "name": "redacted-name-22",
+        "last_message_id": null,
+        "id": "1000000000000000010",
+        "icon_emoji": {
+          "name": "redacted-name-23",
+          "id": null
+        },
+        "flags": 0,
+        "bitrate": 64000,
+        "application_id": null
+      }
+    ],
+    "channel_settings": {},
+    "application_command_counts": {},
+    "activity_instances": []
+  }
+}
