@@ -1,0 +1,28 @@
+# Simo's PhoeCord plugin list: SilentTyping, FollowUser, MessageLogger.
+# Import it on the Plugins page of PhoeCord's settings window, or with:
+#   phoecord plugins import phoecord-plugins.toml
+
+phoecord_plugins = 1
+
+# Nobody sees that you are typing. The chat bar button switches it on and off.
+[plugins.silent_typing]
+enabled = true
+isEnabled = true
+showIcon = true
+
+# Right-click a person, then "Follow / Unfollow User".
+[plugins.follow_user]
+enabled = true
+executeOnFollow = true    # join them as soon as you follow
+followLeave = false       # true: also leave voice when they leave
+autoMoveBack = false      # true: go back to them if someone moves you
+onlyManualTrigger = false
+
+# Deleted messages stay in the chat in red text.
+[plugins.message_logger]
+enabled = true
+deleteStyle = "text"      # "text" = red text, "overlay" = red background
+editHistory = "below"     # older versions of edited messages, under the message
+ignoreSelf = false
+ignoreBots = true
+keepAcrossRestarts = false # true: deleted messages are still there after a restart

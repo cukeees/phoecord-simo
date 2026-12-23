@@ -64,6 +64,12 @@ pub fn site_url() -> Option<String> {
     })
 }
 
+/// This fork: PhoeCord's self-update is compiled out. `false` puts every [`Updater`] made by
+/// [`Updater::system`] in the "never asks, downloads or installs" mode and makes
+/// [`auto_enabled`] ignore `[update] auto` in `config.toml`, so no setting can turn it back on.
+/// To update: merge a newer upstream tag and build again (see FORK.md).
+pub const SELF_UPDATE: bool = false;
+
 /// The version of this build.
 pub fn current_version() -> Version {
     Version::parse(env!("CARGO_PKG_VERSION")).expect("the crate version is semver")
@@ -622,7 +628,7 @@ impl<'a> Updater<'a> {
             site: site_url(),
             key: UPDATE_KEY.to_string(),
             fetch,
-            portable: phoecord_core::portable::current().is_some(),
+            portable: !SELF_UPDATE || phoecord_core::portable::current().is_some(),
         }
     }
 
@@ -1184,6 +1190,11 @@ fn replace_app(dmg: &Path, app: &Path) -> Result<()> {
 
 /// Is automatic updating on? `[update] auto` in `config.toml`, default on (ruling Q5).
 pub fn auto_enabled(extra: &toml::Table) -> bool {
+    SELF_UPDATE && auto_setting(extra)
+}
+
+/// What `[update] auto` says, whether or not this build can update itself.
+fn auto_setting(extra: &toml::Table) -> bool {
     extra
         .get("update")
         .and_then(|u| u.get("auto"))
@@ -2204,6 +2215,25 @@ mod tests {
     }
 
     #[test]
+    fn this_fork_never_updates_itself() {
+        let t = tempfile::tempdir().unwrap();
+        let f = github(b"setup", None);
+        // An official install may have left a verified download waiting: it must not go in.
+        let mut official = updater(t.path(), Kind::Nsis, &f);
+        assert!(matches!(official.check(1, true).unwrap(), Checked::Ready(_)));
+        assert!(official.ready().unwrap().is_some());
+        let asked = f.asked.borrow().len();
+        official.portable = Updater::system(t.path(), Path::new("phoecord.exe"), &f).portable;
+        assert!(official.portable);
+        assert_eq!(official.check(2, true).unwrap(), Checked::Portable);
+        assert!(official.ready().unwrap().is_none());
+        assert_eq!(f.asked.borrow().len(), asked, "no request was made");
+        // config.toml cannot switch it back on.
+        let on: toml::Table = toml::from_str("[update]\nauto = true").unwrap();
+        assert!(!auto_enabled(&on));
+    }
+
+    #[test]
     fn portable_mode_never_asks_downloads_or_applies() {
         let t = tempfile::tempdir().unwrap();
         let f = github(b"setup", None);
@@ -2525,12 +2555,12 @@ mod tests {
     #[test]
     fn the_setting_defaults_to_on() {
         let mut t = toml::Table::new();
-        assert!(auto_enabled(&t));
+        assert!(auto_setting(&t));
         set_auto(&mut t, false);
-        assert!(!auto_enabled(&t));
+        assert!(!auto_setting(&t));
         assert_eq!(t.to_string().trim(), "[update]\nauto = false");
         set_auto(&mut t, true);
-        assert!(auto_enabled(&t));
+        assert!(auto_setting(&t));
     }
 
     #[test]

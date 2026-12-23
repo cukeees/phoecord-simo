@@ -1,0 +1,59 @@
+name: Build Windows installer
+
+# Builds this repository's own code into a Windows setup .exe. Runs only when you start it:
+# Actions, "Build Windows installer", Run workflow. Uses only GitHub's own actions, and the exact
+# dependency versions of Cargo.lock (--locked). Publishes nothing: the installer is a private
+# artifact of the run.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  PACKAGER_VERSION: "0.11.8"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - name: Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable && rustc --version
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo-tools
+          key: cargo-${{ env.PACKAGER_VERSION }}-${{ hashFiles('Cargo.lock') }}
+      - name: Check that self-updating is off
+        run: cargo test --locked -p phoecord-installer --lib -- --exact update::tests::this_fork_never_updates_itself
+      - name: Build
+        run: cargo build --release --locked -p phoecord-installer-gui -p phoecord-cli -p phoecord-loader
+      - name: Install the packaging tool
+        run: test -x ~/.cargo-tools/bin/cargo-packager.exe || cargo install cargo-packager --locked --version "$PACKAGER_VERSION" --root ~/.cargo-tools
+      - name: Make the installer
+        working-directory: crates/phoecord-installer-gui
+        run: |
+          # Everything is built already: drop the line that makes the packager build again.
+          sed -i '/^before-packaging-command = /d' Cargo.toml
+          export PATH="$HOME/.cargo-tools/bin:$PATH"
+          cargo packager --release -f nsis
+      - name: Checksum
+        working-directory: target/packages
+        run: sha256sum *-setup.exe | tee SHA256SUMS.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: phoecord-windows-setup
+          path: |
+            target/packages/*-setup.exe
+            target/packages/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30

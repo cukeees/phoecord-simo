@@ -880,13 +880,13 @@ cli-upgrade-check-failed = the update check failed: { $why }
 
 # Updates of PhoeCord itself (task 2.4.5)
 gui-settings-update = Updates
-gui-settings-update-hint = PhoeCord checks GitHub for a new release once an hour, downloads it, checks it against the release's SHA256SUMS and installs it the next time this window opens. "Check for updates" does the same right now. The check tells GitHub your IP address.
+gui-settings-update-hint = This is your own build of PhoeCord. Self-updating is removed from it.
 gui-settings-update-check = Check for updates
 gui-settings-update-checking = Checking…
 gui-settings-update-uptodate = PhoeCord is up to date ({ $version }).
 gui-settings-update-available = PhoeCord { $version } is available.
 gui-settings-update-now = Update now
-gui-settings-update-portable = PhoeCord Portable is updated by its launcher, not from this window.
+gui-settings-update-portable = To update, merge a newer version into your fork, build it and install it. FORK.md says how.
 gui-portable-note = Portable mode: PhoeCord writes nothing to this PC, so this is off. Open Discord from this window or from the PhoeCord Portable launcher.
 gui-settings-update-check-failed = The check failed: { $why }
 gui-settings-update-switch = Install updates automatically
@@ -1624,7 +1624,7 @@ gui-settings-desktop-shortcut-switch = Keep a shortcut on the desktop
 
 cli-autostart-portable = Autostart is not available in portable mode: PhoeCord Portable writes nothing to this PC, so it does not open at sign-in.
 cli-uninstall-portable = Portable mode: nothing was installed on this PC, so there is nothing to uninstall. To remove PhoeCord Portable, close Discord and delete its folder.
-cli-upgrade-portable = Portable mode: PhoeCord does not update itself. Updates come from the PhoeCord Portable launcher.
+cli-upgrade-portable = This is your own build of PhoeCord: it does not update itself. FORK.md says how to update it.
 
 # The "PhoeCord themes" section of the themes tab: built-in and saved Phoenix themes.
 gui-pt-title = PhoeCord themes

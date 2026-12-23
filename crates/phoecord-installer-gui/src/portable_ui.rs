@@ -30,7 +30,7 @@ impl Actions {
             install: on,
             repair: on,
             uninstall: on,
-            self_update: on,
+            self_update: on && phoecord_installer::update::SELF_UPDATE,
             discord_autostart: on,
             flow_driver: on,
         }
@@ -51,7 +51,7 @@ mod tests {
     #[test]
     fn a_normal_window_offers_everything() {
         let a = Actions::new(false);
-        assert!(a.install && a.repair && a.uninstall && a.self_update && a.discord_autostart);
+        assert!(a.install && a.repair && a.uninstall && a.discord_autostart);
         assert!(a.flow_driver);
     }
 
